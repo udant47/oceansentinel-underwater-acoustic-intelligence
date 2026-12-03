@@ -3,6 +3,7 @@
 ![Python 3.11](https://img.shields.io/badge/python-3.11-3776AB?logo=python&logoColor=white)
 ![Streamlit 1.52](https://img.shields.io/badge/streamlit-1.52-FF4B4B?logo=streamlit&logoColor=white)
 ![Data licence: CC BY-NC-SA 4.0](https://img.shields.io/badge/data-CC%20BY--NC--SA%204.0-lightgrey)
+[![Open the live demo](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://oceansentinel.streamlit.app)
 
 **AI-assisted analysis of archived hydrophone recordings.** OceanSentinel detects Southern Resident killer
 whale (SRKW) calls, rejects sounds that are unfamiliar to its classifier, turns window scores into timed
@@ -228,7 +229,8 @@ need the full installation.
 
 ## Cloud demo
 
-A precomputed-results version of the dashboard is configured for Streamlit Community Cloud:
+**Live demo: https://oceansentinel.streamlit.app** (precomputed-results mode; verified on 2026-12-03, see
+[`docs/GITHUB_AND_CLOUD_DEPLOYMENT_REPORT.md`](docs/GITHUB_AND_CLOUD_DEPLOYMENT_REPORT.md)). Deployment settings:
 
 | Setting | Value |
 |---|---|

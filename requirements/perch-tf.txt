@@ -1,0 +1,8 @@
+# TensorFlow environment for Perch. NOT installed in Phase 0.
+# TensorFlow has no native-Windows GPU support after 2.10, so this environment is intended
+# for Kaggle/Colab (Linux, GPU) or WSL2. Local native Windows = CPU-only Perch inference.
+# Exact Perch package/version (perch-hoplite vs. Kaggle model + tensorflow_hub) is decided
+# in the backbone investigation phase; see docs/ARCHITECTURE.md.
+-r base.txt
+tensorflow>=2.15
+tensorflow-hub>=0.16

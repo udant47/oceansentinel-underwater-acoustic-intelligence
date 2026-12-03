@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "oceansentinel"
+version = "0.0.1"
+description = "Underwater acoustic intelligence and marine monitoring system"
+readme = "README.md"
+requires-python = ">=3.10,<3.13"
+# Base dependencies are deliberately framework-free so the same package installs
+# in the PyTorch environment, the TensorFlow (Perch) environment, and on Kaggle/Colab.
+dependencies = [
+    "numpy>=1.26,<3",
+    "scipy>=1.11",
+    "soundfile>=0.12",
+    "PyYAML>=6.0",
+    "h5py>=3.10",
+    "psutil>=5.9",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "pytest-cov>=5"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra --strict-markers"
+markers = [
+    "slow: tests that take more than a few seconds",
+]
+
+[tool.coverage.run]
+source = ["oceansentinel"]
+branch = true

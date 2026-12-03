@@ -1,0 +1,6374 @@
+{
+ "policy_version": "lp1.0",
+ "audit": {
+  "perch": {
+   "manifest_windows": 12107,
+   "splits": {
+    "train": {
+     "windows": 5997,
+     "recordings": 54,
+     "groups": 22,
+     "sites": {
+      "orcasound_lab": 54
+     },
+     "days_by_recording": {
+      "2019-07-05": 26,
+      "2021-10-28": 5,
+      "2017-09-27": 11,
+      "2017-08-31": 7,
+      "2017-08-30": 3,
+      "2017-08-29": 2
+     },
+     "label_status": {
+      "unannotated": 1588,
+      "positive": 2188,
+      "partial": 124,
+      "uncertain": 60,
+      "negative": 598,
+      "weak": 1439
+     },
+     "uncertain_flag": 235,
+     "labels": {
+      "": 2370,
+      "baleen_whale": 1308,
+      "toothed_whale": 880,
+      "vessel": 1439
+     },
+     "sources": {
+      "orcasound_humpback": 2974,
+      "orcasound_podcast": 1584,
+      "orcasound_vessels": 1439
+     },
+     "groups_by_source": {
+      "orcasound_humpback": 1,
+      "orcasound_podcast": 10,
+      "orcasound_vessels": 11
+     },
+     "tasks": {
+      "srkw_detection": {
+       "status": {
+        "not_applicable": 4413,
+        "negative": 598,
+        "partial_positive": 39,
+        "positive": 880,
+        "uncertain": 67
+       },
+       "trainable_classes": {
+        "no_toothed_whale": 598,
+        "toothed_whale": 880
+       },
+       "trainable_groups_by_class": {
+        "toothed_whale": 3,
+        "no_toothed_whale": 10
+       }
+      },
+      "call_species": {
+       "status": {
+        "unannotated": 1588,
+        "positive": 2023,
+        "partial_positive": 114,
+        "uncertain": 235,
+        "not_applicable": 2037
+       },
+       "trainable_classes": {
+        "baleen_whale": 1297,
+        "toothed_whale": 726
+       },
+       "trainable_groups_by_class": {
+        "baleen_whale": 1,
+        "toothed_whale": 3
+       }
+      },
+      "vessel_recording": {
+       "recordings": {
+        "negative:other": 42,
+        "positive:vessel": 12
+       },
+       "groups_by_label": {
+        "vessel": 11,
+        "other": 11
+       }
+      },
+      "humpback_detection": {
+       "status": {
+        "excluded": 5997
+       },
+       "trainable_classes": {},
+       "trainable_groups_by_class": {}
+      }
+     }
+    },
+    "val": {
+     "windows": 1608,
+     "recordings": 26,
+     "groups": 7,
+     "sites": {
+      "orcasound_lab": 26
+     },
+     "days_by_recording": {
+      "2019-07-05": 17,
+      "2017-09-27": 5,
+      "2021-10-03": 1,
+      "2017-08-31": 3
+     },
+     "label_status": {
+      "unannotated": 687,
+      "positive": 236,
+      "partial": 21,
+      "negative": 304,
+      "weak": 360
+     },
+     "uncertain_flag": 0,
+     "labels": {
+      "": 1012,
+      "baleen_whale": 31,
+      "toothed_whale": 205,
+      "vessel": 360
+     },
+     "sources": {
+      "orcasound_humpback": 720,
+      "orcasound_podcast": 528,
+      "orcasound_vessels": 360
+     },
+     "groups_by_source": {
+      "orcasound_humpback": 1,
+      "orcasound_podcast": 4,
+      "orcasound_vessels": 2
+     },
+     "tasks": {
+      "srkw_detection": {
+       "status": {
+        "not_applicable": 1080,
+        "negative": 304,
+        "partial_positive": 19,
+        "positive": 205
+       },
+       "trainable_classes": {
+        "no_toothed_whale": 304,
+        "toothed_whale": 205
+       },
+       "trainable_groups_by_class": {
+        "toothed_whale": 3,
+        "no_toothed_whale": 4
+       }
+      },
+      "call_species": {
+       "status": {
+        "unannotated": 687,
+        "positive": 236,
+        "partial_positive": 21,
+        "not_applicable": 664
+       },
+       "trainable_classes": {
+        "baleen_whale": 31,
+        "toothed_whale": 205
+       },
+       "trainable_groups_by_class": {
+        "baleen_whale": 1,
+        "toothed_whale": 3
+       }
+      },
+      "vessel_recording": {
+       "recordings": {
+        "negative:other": 23,
+        "positive:vessel": 3
+       },
+       "groups_by_label": {
+        "vessel": 2,
+        "other": 5
+       }
+      },
+      "humpback_detection": {
+       "status": {
+        "excluded": 1608
+       },
+       "trainable_classes": {},
+       "trainable_groups_by_class": {}
+      }
+     }
+    },
+    "test": {
+     "windows": 1847,
+     "recordings": 23,
+     "groups": 8,
+     "sites": {
+      "orcasound_lab": 23
+     },
+     "days_by_recording": {
+      "2019-07-05": 15,
+      "2017-09-27": 5,
+      "2021-10-26": 1,
+      "2017-08-31": 1,
+      "2017-08-30": 1
+     },
+     "label_status": {
+      "unannotated": 591,
+      "positive": 712,
+      "partial": 44,
+      "uncertain": 3,
+      "negative": 257,
+      "weak": 240
+     },
+     "uncertain_flag": 9,
+     "labels": {
+      "": 895,
+      "baleen_whale": 505,
+      "toothed_whale": 207,
+      "vessel": 240
+     },
+     "sources": {
+      "orcasound_humpback": 1127,
+      "orcasound_podcast": 480,
+      "orcasound_vessels": 240
+     },
+     "groups_by_source": {
+      "orcasound_humpback": 1,
+      "orcasound_podcast": 5,
+      "orcasound_vessels": 2
+     },
+     "tasks": {
+      "srkw_detection": {
+       "status": {
+        "not_applicable": 1367,
+        "negative": 257,
+        "positive": 207,
+        "partial_positive": 16
+       },
+       "trainable_classes": {
+        "no_toothed_whale": 257,
+        "toothed_whale": 207
+       },
+       "trainable_groups_by_class": {
+        "toothed_whale": 4,
+        "no_toothed_whale": 4
+       }
+      },
+      "call_species": {
+       "status": {
+        "unannotated": 591,
+        "positive": 708,
+        "uncertain": 9,
+        "partial_positive": 42,
+        "not_applicable": 497
+       },
+       "trainable_classes": {
+        "baleen_whale": 501,
+        "toothed_whale": 207
+       },
+       "trainable_groups_by_class": {
+        "baleen_whale": 1,
+        "toothed_whale": 4
+       }
+      },
+      "vessel_recording": {
+       "recordings": {
+        "negative:other": 21,
+        "positive:vessel": 2
+       },
+       "groups_by_label": {
+        "vessel": 2,
+        "other": 6
+       }
+      },
+      "humpback_detection": {
+       "status": {
+        "excluded": 1847
+       },
+       "trainable_classes": {},
+       "trainable_groups_by_class": {}
+      }
+     }
+    },
+    "unknown_eval": {
+     "windows": 743,
+     "recordings": 2,
+     "groups": 2,
+     "sites": {
+      "lime_kiln": 1,
+      "orcasound_lab": 1
+     },
+     "days_by_recording": {
+      "2018-04-01": 1,
+      "2018-03-31": 1
+     },
+     "label_status": {
+      "unknown_holdout": 743
+     },
+     "uncertain_flag": 0,
+     "labels": {
+      "sperm_whale_novel": 743
+     },
+     "sources": {
+      "orcasound_sperm_whale": 743
+     },
+     "groups_by_source": {
+      "orcasound_sperm_whale": 2
+     },
+     "tasks": {
+      "srkw_detection": {
+       "status": {
+        "unknown_eval": 743
+       },
+       "trainable_classes": {},
+       "trainable_groups_by_class": {}
+      },
+      "call_species": {
+       "status": {
+        "unknown_eval": 743
+       },
+       "trainable_classes": {},
+       "trainable_groups_by_class": {}
+      },
+      "vessel_recording": {
+       "recordings": {
+        "unknown_eval:": 2
+       },
+       "groups_by_label": {}
+      },
+      "humpback_detection": {
+       "status": {
+        "unknown_eval": 743
+       },
+       "trainable_classes": {},
+       "trainable_groups_by_class": {}
+      }
+     }
+    },
+    "unlabeled": {
+     "windows": 1912,
+     "recordings": 8,
+     "groups": 8,
+     "sites": {
+      "mars_monterey_bay": 8
+     },
+     "days_by_recording": {
+      "2016-04-15": 1,
+      "2019-02-15": 1,
+      "2016-08-15": 1,
+      "2019-09-15": 1,
+      "2022-06-15": 1,
+      "2016-11-15": 1,
+      "2024-03-15": 1,
+      "2016-01-15": 1
+     },
+     "label_status": {
+      "unlabeled": 1912
+     },
+     "uncertain_flag": 0,
+     "labels": {
+      "unlabeled": 1912
+     },
+     "sources": {
+      "mbari_pacific_sound": 1912
+     },
+     "groups_by_source": {
+      "mbari_pacific_sound": 8
+     },
+     "tasks": {
+      "srkw_detection": {
+       "status": {
+        "unlabeled_exploratory": 1912
+       },
+       "trainable_classes": {},
+       "trainable_groups_by_class": {}
+      },
+      "call_species": {
+       "status": {
+        "unlabeled_exploratory": 1912
+       },
+       "trainable_classes": {},
+       "trainable_groups_by_class": {}
+      },
+      "vessel_recording": {
+       "recordings": {
+        "unlabeled_exploratory:": 8
+       },
+       "groups_by_label": {}
+      },
+      "humpback_detection": {
+       "status": {
+        "unlabeled_exploratory": 1912
+       },
+       "trainable_classes": {},
+       "trainable_groups_by_class": {}
+      }
+     }
+    }
+   },
+   "checks": {
+    "embeddings_total": 12107,
+    "duplicate_window_ids": 0,
+    "manifest_windows_without_embedding": 0,
+    "groups_in_multiple_splits": [],
+    "examples": {},
+    "all_aligned": true
+   }
+  },
+  "ast": {
+   "manifest_windows": 5844,
+   "splits": {
+    "train": {
+     "windows": 2893,
+     "recordings": 54,
+     "groups": 22,
+     "sites": {
+      "orcasound_lab": 54
+     },
+     "days_by_recording": {
+      "2019-07-05": 26,
+      "2021-10-28": 5,
+      "2017-09-27": 11,
+      "2017-08-31": 7,
+      "2017-08-30": 3,
+      "2017-08-29": 2
+     },
+     "label_status": {
+      "unannotated": 688,
+      "positive": 1266,
+      "partial": 16,
+      "uncertain": 22,
+      "negative": 205,
+      "weak": 696
+     },
+     "uncertain_flag": 172,
+     "labels": {
+      "": 931,
+      "baleen_whale": 758,
+      "toothed_whale": 508,
+      "vessel": 696
+     },
+     "sources": {
+      "orcasound_humpback": 1450,
+      "orcasound_podcast": 747,
+      "orcasound_vessels": 696
+     },
+     "groups_by_source": {
+      "orcasound_humpback": 1,
+      "orcasound_podcast": 10,
+      "orcasound_vessels": 11
+     },
+     "tasks": {
+      "srkw_detection": {
+       "status": {
+        "not_applicable": 2146,
+        "negative": 205,
+        "positive": 508,
+        "uncertain": 25,
+        "partial_positive": 9
+       },
+       "trainable_classes": {
+        "no_toothed_whale": 205,
+        "toothed_whale": 508
+       },
+       "trainable_groups_by_class": {
+        "toothed_whale": 3,
+        "no_toothed_whale": 9
+       }
+      },
+      "call_species": {
+       "status": {
+        "unannotated": 688,
+        "positive": 1120,
+        "uncertain": 172,
+        "partial_positive": 12,
+        "not_applicable": 901
+       },
+       "trainable_classes": {
+        "baleen_whale": 747,
+        "toothed_whale": 373
+       },
+       "trainable_groups_by_class": {
+        "baleen_whale": 1,
+        "toothed_whale": 3
+       }
+      },
+      "vessel_recording": {
+       "recordings": {
+        "negative:other": 42,
+        "positive:vessel": 12
+       },
+       "groups_by_label": {
+        "vessel": 11,
+        "other": 11
+       }
+      },
+      "humpback_detection": {
+       "status": {
+        "excluded": 2893
+       },
+       "trainable_classes": {},
+       "trainable_groups_by_class": {}
+      }
+     }
+    },
+    "val": {
+     "windows": 767,
+     "recordings": 26,
+     "groups": 7,
+     "sites": {
+      "orcasound_lab": 26
+     },
+     "days_by_recording": {
+      "2019-07-05": 17,
+      "2017-09-27": 5,
+      "2021-10-03": 1,
+      "2017-08-31": 3
+     },
+     "label_status": {
+      "unannotated": 332,
+      "positive": 145,
+      "negative": 114,
+      "partial": 2,
+      "weak": 174
+     },
+     "uncertain_flag": 0,
+     "labels": {
+      "": 448,
+      "baleen_whale": 19,
+      "toothed_whale": 126,
+      "vessel": 174
+     },
+     "sources": {
+      "orcasound_humpback": 351,
+      "orcasound_podcast": 242,
+      "orcasound_vessels": 174
+     },
+     "groups_by_source": {
+      "orcasound_humpback": 1,
+      "orcasound_podcast": 4,
+      "orcasound_vessels": 2
+     },
+     "tasks": {
+      "srkw_detection": {
+       "status": {
+        "not_applicable": 525,
+        "negative": 114,
+        "positive": 126,
+        "partial_positive": 2
+       },
+       "trainable_classes": {
+        "no_toothed_whale": 114,
+        "toothed_whale": 126
+       },
+       "trainable_groups_by_class": {
+        "toothed_whale": 3,
+        "no_toothed_whale": 4
+       }
+      },
+      "call_species": {
+       "status": {
+        "unannotated": 332,
+        "positive": 145,
+        "not_applicable": 288,
+        "partial_positive": 2
+       },
+       "trainable_classes": {
+        "baleen_whale": 19,
+        "toothed_whale": 126
+       },
+       "trainable_groups_by_class": {
+        "baleen_whale": 1,
+        "toothed_whale": 3
+       }
+      },
+      "vessel_recording": {
+       "recordings": {
+        "negative:other": 23,
+        "positive:vessel": 3
+       },
+       "groups_by_label": {
+        "vessel": 2,
+        "other": 5
+       }
+      },
+      "humpback_detection": {
+       "status": {
+        "excluded": 767
+       },
+       "trainable_classes": {},
+       "trainable_groups_by_class": {}
+      }
+     }
+    },
+    "test": {
+     "windows": 886,
+     "recordings": 23,
+     "groups": 8,
+     "sites": {
+      "orcasound_lab": 23
+     },
+     "days_by_recording": {
+      "2019-07-05": 15,
+      "2017-09-27": 5,
+      "2021-10-26": 1,
+      "2017-08-31": 1,
+      "2017-08-30": 1
+     },
+     "label_status": {
+      "unannotated": 234,
+      "positive": 436,
+      "partial": 11,
+      "negative": 89,
+      "weak": 116
+     },
+     "uncertain_flag": 9,
+     "labels": {
+      "": 334,
+      "baleen_whale": 310,
+      "toothed_whale": 126,
+      "vessel": 116
+     },
+     "sources": {
+      "orcasound_humpback": 550,
+      "orcasound_podcast": 220,
+      "orcasound_vessels": 116
+     },
+     "groups_by_source": {
+      "orcasound_humpback": 1,
+      "orcasound_podcast": 5,
+      "orcasound_vessels": 2
+     },
+     "tasks": {
+      "srkw_detection": {
+       "status": {
+        "not_applicable": 666,
+        "negative": 89,
+        "positive": 126,
+        "partial_positive": 5
+       },
+       "trainable_classes": {
+        "no_toothed_whale": 89,
+        "toothed_whale": 126
+       },
+       "trainable_groups_by_class": {
+        "toothed_whale": 4,
+        "no_toothed_whale": 4
+       }
+      },
+      "call_species": {
+       "status": {
+        "unannotated": 234,
+        "positive": 427,
+        "uncertain": 9,
+        "partial_positive": 11,
+        "not_applicable": 205
+       },
+       "trainable_classes": {
+        "baleen_whale": 301,
+        "toothed_whale": 126
+       },
+       "trainable_groups_by_class": {
+        "baleen_whale": 1,
+        "toothed_whale": 4
+       }
+      },
+      "vessel_recording": {
+       "recordings": {
+        "negative:other": 21,
+        "positive:vessel": 2
+       },
+       "groups_by_label": {
+        "vessel": 2,
+        "other": 6
+       }
+      },
+      "humpback_detection": {
+       "status": {
+        "excluded": 886
+       },
+       "trainable_classes": {},
+       "trainable_groups_by_class": {}
+      }
+     }
+    },
+    "unknown_eval": {
+     "windows": 362,
+     "recordings": 2,
+     "groups": 2,
+     "sites": {
+      "lime_kiln": 1,
+      "orcasound_lab": 1
+     },
+     "days_by_recording": {
+      "2018-04-01": 1,
+      "2018-03-31": 1
+     },
+     "label_status": {
+      "unknown_holdout": 362
+     },
+     "uncertain_flag": 0,
+     "labels": {
+      "sperm_whale_novel": 362
+     },
+     "sources": {
+      "orcasound_sperm_whale": 362
+     },
+     "groups_by_source": {
+      "orcasound_sperm_whale": 2
+     },
+     "tasks": {
+      "srkw_detection": {
+       "status": {
+        "unknown_eval": 362
+       },
+       "trainable_classes": {},
+       "trainable_groups_by_class": {}
+      },
+      "call_species": {
+       "status": {
+        "unknown_eval": 362
+       },
+       "trainable_classes": {},
+       "trainable_groups_by_class": {}
+      },
+      "vessel_recording": {
+       "recordings": {
+        "unknown_eval:": 2
+       },
+       "groups_by_label": {}
+      },
+      "humpback_detection": {
+       "status": {
+        "unknown_eval": 362
+       },
+       "trainable_classes": {},
+       "trainable_groups_by_class": {}
+      }
+     }
+    },
+    "unlabeled": {
+     "windows": 936,
+     "recordings": 8,
+     "groups": 8,
+     "sites": {
+      "mars_monterey_bay": 8
+     },
+     "days_by_recording": {
+      "2016-04-15": 1,
+      "2019-02-15": 1,
+      "2016-08-15": 1,
+      "2019-09-15": 1,
+      "2022-06-15": 1,
+      "2016-11-15": 1,
+      "2024-03-15": 1,
+      "2016-01-15": 1
+     },
+     "label_status": {
+      "unlabeled": 936
+     },
+     "uncertain_flag": 0,
+     "labels": {
+      "unlabeled": 936
+     },
+     "sources": {
+      "mbari_pacific_sound": 936
+     },
+     "groups_by_source": {
+      "mbari_pacific_sound": 8
+     },
+     "tasks": {
+      "srkw_detection": {
+       "status": {
+        "unlabeled_exploratory": 936
+       },
+       "trainable_classes": {},
+       "trainable_groups_by_class": {}
+      },
+      "call_species": {
+       "status": {
+        "unlabeled_exploratory": 936
+       },
+       "trainable_classes": {},
+       "trainable_groups_by_class": {}
+      },
+      "vessel_recording": {
+       "recordings": {
+        "unlabeled_exploratory:": 8
+       },
+       "groups_by_label": {}
+      },
+      "humpback_detection": {
+       "status": {
+        "unlabeled_exploratory": 936
+       },
+       "trainable_classes": {},
+       "trainable_groups_by_class": {}
+      }
+     }
+    }
+   },
+   "checks": {
+    "embeddings_total": 5844,
+    "duplicate_window_ids": 0,
+    "manifest_windows_without_embedding": 0,
+    "groups_in_multiple_splits": [],
+    "examples": {},
+    "all_aligned": true
+   }
+  },
+  "panns_cnn14": {
+   "manifest_windows": 12107,
+   "splits": {
+    "train": {
+     "windows": 5997,
+     "recordings": 54,
+     "groups": 22,
+     "sites": {
+      "orcasound_lab": 54
+     },
+     "days_by_recording": {
+      "2019-07-05": 26,
+      "2021-10-28": 5,
+      "2017-09-27": 11,
+      "2017-08-31": 7,
+      "2017-08-30": 3,
+      "2017-08-29": 2
+     },
+     "label_status": {
+      "unannotated": 1588,
+      "positive": 2188,
+      "partial": 124,
+      "uncertain": 60,
+      "negative": 598,
+      "weak": 1439
+     },
+     "uncertain_flag": 235,
+     "labels": {
+      "": 2370,
+      "baleen_whale": 1308,
+      "toothed_whale": 880,
+      "vessel": 1439
+     },
+     "sources": {
+      "orcasound_humpback": 2974,
+      "orcasound_podcast": 1584,
+      "orcasound_vessels": 1439
+     },
+     "groups_by_source": {
+      "orcasound_humpback": 1,
+      "orcasound_podcast": 10,
+      "orcasound_vessels": 11
+     },
+     "tasks": {
+      "srkw_detection": {
+       "status": {
+        "not_applicable": 4413,
+        "negative": 598,
+        "partial_positive": 39,
+        "positive": 880,
+        "uncertain": 67
+       },
+       "trainable_classes": {
+        "no_toothed_whale": 598,
+        "toothed_whale": 880
+       },
+       "trainable_groups_by_class": {
+        "toothed_whale": 3,
+        "no_toothed_whale": 10
+       }
+      },
+      "call_species": {
+       "status": {
+        "unannotated": 1588,
+        "positive": 2023,
+        "partial_positive": 114,
+        "uncertain": 235,
+        "not_applicable": 2037
+       },
+       "trainable_classes": {
+        "baleen_whale": 1297,
+        "toothed_whale": 726
+       },
+       "trainable_groups_by_class": {
+        "baleen_whale": 1,
+        "toothed_whale": 3
+       }
+      },
+      "vessel_recording": {
+       "recordings": {
+        "negative:other": 42,
+        "positive:vessel": 12
+       },
+       "groups_by_label": {
+        "vessel": 11,
+        "other": 11
+       }
+      },
+      "humpback_detection": {
+       "status": {
+        "excluded": 5997
+       },
+       "trainable_classes": {},
+       "trainable_groups_by_class": {}
+      }
+     }
+    },
+    "val": {
+     "windows": 1608,
+     "recordings": 26,
+     "groups": 7,
+     "sites": {
+      "orcasound_lab": 26
+     },
+     "days_by_recording": {
+      "2019-07-05": 17,
+      "2017-09-27": 5,
+      "2021-10-03": 1,
+      "2017-08-31": 3
+     },
+     "label_status": {
+      "unannotated": 687,
+      "positive": 236,
+      "partial": 21,
+      "negative": 304,
+      "weak": 360
+     },
+     "uncertain_flag": 0,
+     "labels": {
+      "": 1012,
+      "baleen_whale": 31,
+      "toothed_whale": 205,
+      "vessel": 360
+     },
+     "sources": {
+      "orcasound_humpback": 720,
+      "orcasound_podcast": 528,
+      "orcasound_vessels": 360
+     },
+     "groups_by_source": {
+      "orcasound_humpback": 1,
+      "orcasound_podcast": 4,
+      "orcasound_vessels": 2
+     },
+     "tasks": {
+      "srkw_detection": {
+       "status": {
+        "not_applicable": 1080,
+        "negative": 304,
+        "partial_positive": 19,
+        "positive": 205
+       },
+       "trainable_classes": {
+        "no_toothed_whale": 304,
+        "toothed_whale": 205
+       },
+       "trainable_groups_by_class": {
+        "toothed_whale": 3,
+        "no_toothed_whale": 4
+       }
+      },
+      "call_species": {
+       "status": {
+        "unannotated": 687,
+        "positive": 236,
+        "partial_positive": 21,
+        "not_applicable": 664
+       },
+       "trainable_classes": {
+        "baleen_whale": 31,
+        "toothed_whale": 205
+       },
+       "trainable_groups_by_class": {
+        "baleen_whale": 1,
+        "toothed_whale": 3
+       }
+      },
+      "vessel_recording": {
+       "recordings": {
+        "negative:other": 23,
+        "positive:vessel": 3
+       },
+       "groups_by_label": {
+        "vessel": 2,
+        "other": 5
+       }
+      },
+      "humpback_detection": {
+       "status": {
+        "excluded": 1608
+       },
+       "trainable_classes": {},
+       "trainable_groups_by_class": {}
+      }
+     }
+    },
+    "test": {
+     "windows": 1847,
+     "recordings": 23,
+     "groups": 8,
+     "sites": {
+      "orcasound_lab": 23
+     },
+     "days_by_recording": {
+      "2019-07-05": 15,
+      "2017-09-27": 5,
+      "2021-10-26": 1,
+      "2017-08-31": 1,
+      "2017-08-30": 1
+     },
+     "label_status": {
+      "unannotated": 591,
+      "positive": 712,
+      "partial": 44,
+      "uncertain": 3,
+      "negative": 257,
+      "weak": 240
+     },
+     "uncertain_flag": 9,
+     "labels": {
+      "": 895,
+      "baleen_whale": 505,
+      "toothed_whale": 207,
+      "vessel": 240
+     },
+     "sources": {
+      "orcasound_humpback": 1127,
+      "orcasound_podcast": 480,
+      "orcasound_vessels": 240
+     },
+     "groups_by_source": {
+      "orcasound_humpback": 1,
+      "orcasound_podcast": 5,
+      "orcasound_vessels": 2
+     },
+     "tasks": {
+      "srkw_detection": {
+       "status": {
+        "not_applicable": 1367,
+        "negative": 257,
+        "positive": 207,
+        "partial_positive": 16
+       },
+       "trainable_classes": {
+        "no_toothed_whale": 257,
+        "toothed_whale": 207
+       },
+       "trainable_groups_by_class": {
+        "toothed_whale": 4,
+        "no_toothed_whale": 4
+       }
+      },
+      "call_species": {
+       "status": {
+        "unannotated": 591,
+        "positive": 708,
+        "uncertain": 9,
+        "partial_positive": 42,
+        "not_applicable": 497
+       },
+       "trainable_classes": {
+        "baleen_whale": 501,
+        "toothed_whale": 207
+       },
+       "trainable_groups_by_class": {
+        "baleen_whale": 1,
+        "toothed_whale": 4
+       }
+      },
+      "vessel_recording": {
+       "recordings": {
+        "negative:other": 21,
+        "positive:vessel": 2
+       },
+       "groups_by_label": {
+        "vessel": 2,
+        "other": 6
+       }
+      },
+      "humpback_detection": {
+       "status": {
+        "excluded": 1847
+       },
+       "trainable_classes": {},
+       "trainable_groups_by_class": {}
+      }
+     }
+    },
+    "unknown_eval": {
+     "windows": 743,
+     "recordings": 2,
+     "groups": 2,
+     "sites": {
+      "lime_kiln": 1,
+      "orcasound_lab": 1
+     },
+     "days_by_recording": {
+      "2018-04-01": 1,
+      "2018-03-31": 1
+     },
+     "label_status": {
+      "unknown_holdout": 743
+     },
+     "uncertain_flag": 0,
+     "labels": {
+      "sperm_whale_novel": 743
+     },
+     "sources": {
+      "orcasound_sperm_whale": 743
+     },
+     "groups_by_source": {
+      "orcasound_sperm_whale": 2
+     },
+     "tasks": {
+      "srkw_detection": {
+       "status": {
+        "unknown_eval": 743
+       },
+       "trainable_classes": {},
+       "trainable_groups_by_class": {}
+      },
+      "call_species": {
+       "status": {
+        "unknown_eval": 743
+       },
+       "trainable_classes": {},
+       "trainable_groups_by_class": {}
+      },
+      "vessel_recording": {
+       "recordings": {
+        "unknown_eval:": 2
+       },
+       "groups_by_label": {}
+      },
+      "humpback_detection": {
+       "status": {
+        "unknown_eval": 743
+       },
+       "trainable_classes": {},
+       "trainable_groups_by_class": {}
+      }
+     }
+    },
+    "unlabeled": {
+     "windows": 1912,
+     "recordings": 8,
+     "groups": 8,
+     "sites": {
+      "mars_monterey_bay": 8
+     },
+     "days_by_recording": {
+      "2016-04-15": 1,
+      "2019-02-15": 1,
+      "2016-08-15": 1,
+      "2019-09-15": 1,
+      "2022-06-15": 1,
+      "2016-11-15": 1,
+      "2024-03-15": 1,
+      "2016-01-15": 1
+     },
+     "label_status": {
+      "unlabeled": 1912
+     },
+     "uncertain_flag": 0,
+     "labels": {
+      "unlabeled": 1912
+     },
+     "sources": {
+      "mbari_pacific_sound": 1912
+     },
+     "groups_by_source": {
+      "mbari_pacific_sound": 8
+     },
+     "tasks": {
+      "srkw_detection": {
+       "status": {
+        "unlabeled_exploratory": 1912
+       },
+       "trainable_classes": {},
+       "trainable_groups_by_class": {}
+      },
+      "call_species": {
+       "status": {
+        "unlabeled_exploratory": 1912
+       },
+       "trainable_classes": {},
+       "trainable_groups_by_class": {}
+      },
+      "vessel_recording": {
+       "recordings": {
+        "unlabeled_exploratory:": 8
+       },
+       "groups_by_label": {}
+      },
+      "humpback_detection": {
+       "status": {
+        "unlabeled_exploratory": 1912
+       },
+       "trainable_classes": {},
+       "trainable_groups_by_class": {}
+      }
+     }
+    }
+   },
+   "checks": {
+    "embeddings_total": 12107,
+    "duplicate_window_ids": 0,
+    "manifest_windows_without_embedding": 0,
+    "groups_in_multiple_splits": [],
+    "examples": {},
+    "all_aligned": true
+   }
+  }
+ },
+ "leakage": {
+  "perch": {
+   "all_dev_windows": {
+    "same_recording": {
+     "mean_cosine": 0.2402,
+     "pairs": 356338
+    },
+    "same_group_other_recording": {
+     "mean_cosine": 0.0883,
+     "pairs": 876568
+    },
+    "other_group_same_day": {
+     "mean_cosine": 0.1675,
+     "pairs": 280266
+    },
+    "other_day": {
+     "mean_cosine": -0.0427,
+     "pairs": 4734328
+    },
+    "windows": 2500
+   },
+   "srkw_negative_windows_only": {
+    "same_recording": {
+     "mean_cosine": 0.2553,
+     "pairs": 36168
+    },
+    "same_group_other_recording": {
+     "mean_cosine": 0.0854,
+     "pairs": 171442
+    },
+    "other_group_same_day": {
+     "mean_cosine": 0.0352,
+     "pairs": 252082
+    },
+    "other_day": {
+     "mean_cosine": -0.0935,
+     "pairs": 353010
+    },
+    "windows": 902
+   },
+   "recording_identity_probe_train": {
+    "recordings": 54,
+    "windows": 5997,
+    "accuracy": 0.9778,
+    "chance": 0.0185
+   },
+   "srkw_random_vs_grouped_cv_train": {
+    "random_window_cv": {
+     "pr_auc": 0.9927,
+     "macro_f1": 0.9628
+    },
+    "grouped_cv": {
+     "pr_auc": 0.9897,
+     "macro_f1": 0.9411
+    },
+    "inflation_pr_auc": 0.003,
+    "inflation_macro_f1": 0.0217
+   },
+   "srkw_leave_one_day_out_dev": {
+    "heldout_day_2017-09-27": {
+     "train_windows": 1609,
+     "test_windows": 378,
+     "pr_auc": 0.9518,
+     "macro_f1_at_0.5": 0.9531
+    },
+    "heldout_day_2019-07-05": {
+     "train_windows": 378,
+     "test_windows": 1609,
+     "pr_auc": 0.9762,
+     "macro_f1_at_0.5": 0.8886
+    }
+   }
+  },
+  "ast": {
+   "all_dev_windows": {
+    "same_recording": {
+     "mean_cosine": 0.2466,
+     "pairs": 378786
+    },
+    "same_group_other_recording": {
+     "mean_cosine": 0.0563,
+     "pairs": 908398
+    },
+    "other_group_same_day": {
+     "mean_cosine": 0.1276,
+     "pairs": 256878
+    },
+    "other_day": {
+     "mean_cosine": -0.0373,
+     "pairs": 4703438
+    },
+    "windows": 2500
+   },
+   "srkw_negative_windows_only": {
+    "same_recording": {
+     "mean_cosine": 0.4561,
+     "pairs": 3308
+    },
+    "same_group_other_recording": {
+     "mean_cosine": 0.1522,
+     "pairs": 17766
+    },
+    "other_group_same_day": {
+     "mean_cosine": 0.0715,
+     "pairs": 32452
+    },
+    "other_day": {
+     "mean_cosine": -0.1407,
+     "pairs": 47916
+    },
+    "windows": 319
+   },
+   "recording_identity_probe_train": {
+    "recordings": 54,
+    "windows": 2893,
+    "accuracy": 0.9645,
+    "chance": 0.0185
+   },
+   "srkw_random_vs_grouped_cv_train": {
+    "random_window_cv": {
+     "pr_auc": 0.9984,
+     "macro_f1": 0.9709
+    },
+    "grouped_cv": {
+     "pr_auc": 0.9952,
+     "macro_f1": 0.9222
+    },
+    "inflation_pr_auc": 0.0032,
+    "inflation_macro_f1": 0.0487
+   },
+   "srkw_leave_one_day_out_dev": {
+    "heldout_day_2017-09-27": {
+     "train_windows": 778,
+     "test_windows": 175,
+     "pr_auc": 0.9625,
+     "macro_f1_at_0.5": 0.9323
+    },
+    "heldout_day_2019-07-05": {
+     "train_windows": 175,
+     "test_windows": 778,
+     "pr_auc": 0.982,
+     "macro_f1_at_0.5": 0.8222
+    }
+   }
+  },
+  "panns_cnn14": {
+   "all_dev_windows": {
+    "same_recording": {
+     "mean_cosine": 0.1602,
+     "pairs": 356338
+    },
+    "same_group_other_recording": {
+     "mean_cosine": 0.0314,
+     "pairs": 876568
+    },
+    "other_group_same_day": {
+     "mean_cosine": 0.0749,
+     "pairs": 280266
+    },
+    "other_day": {
+     "mean_cosine": -0.0116,
+     "pairs": 4734328
+    },
+    "windows": 2500
+   },
+   "srkw_negative_windows_only": {
+    "same_recording": {
+     "mean_cosine": 0.1935,
+     "pairs": 36168
+    },
+    "same_group_other_recording": {
+     "mean_cosine": 0.0812,
+     "pairs": 171442
+    },
+    "other_group_same_day": {
+     "mean_cosine": 0.0311,
+     "pairs": 252082
+    },
+    "other_day": {
+     "mean_cosine": -0.0648,
+     "pairs": 353010
+    },
+    "windows": 902
+   },
+   "recording_identity_probe_train": {
+    "recordings": 54,
+    "windows": 5997,
+    "accuracy": 0.9521,
+    "chance": 0.0185
+   },
+   "srkw_random_vs_grouped_cv_train": {
+    "random_window_cv": {
+     "pr_auc": 0.9835,
+     "macro_f1": 0.923
+    },
+    "grouped_cv": {
+     "pr_auc": 0.9235,
+     "macro_f1": 0.8096
+    },
+    "inflation_pr_auc": 0.06,
+    "inflation_macro_f1": 0.1134
+   },
+   "srkw_leave_one_day_out_dev": {
+    "heldout_day_2017-09-27": {
+     "train_windows": 1609,
+     "test_windows": 378,
+     "pr_auc": 0.8162,
+     "macro_f1_at_0.5": 0.8371
+    },
+    "heldout_day_2019-07-05": {
+     "train_windows": 378,
+     "test_windows": 1609,
+     "pr_auc": 0.8591,
+     "macro_f1_at_0.5": 0.7779
+    }
+   }
+  }
+ },
+ "baselines": {
+  "perch": {
+   "srkw_detection": {
+    "train_windows": 1478,
+    "train_groups": 10,
+    "val_windows": 509,
+    "val_groups": 4,
+    "class_counts_train": {
+     "no_toothed_whale": 598,
+     "toothed_whale": 880
+    },
+    "class_counts_val": {
+     "no_toothed_whale": 304,
+     "toothed_whale": 205
+    },
+    "train_groups_by_class": {
+     "neg": 10,
+     "pos": 3
+    },
+    "fold_composition": [
+     {
+      "heldout_groups": 1,
+      "heldout_windows": 1217,
+      "heldout_classes": {
+       "0": 383,
+       "1": 834
+      },
+      "heldout_groups_by_class": {
+       "0": 1,
+       "1": 1
+      }
+     },
+     {
+      "heldout_groups": 2,
+      "heldout_windows": 71,
+      "heldout_classes": {
+       "0": 53,
+       "1": 18
+      },
+      "heldout_groups_by_class": {
+       "0": 2,
+       "1": 1
+      }
+     },
+     {
+      "heldout_groups": 3,
+      "heldout_windows": 94,
+      "heldout_classes": {
+       "0": 66,
+       "1": 28
+      },
+      "heldout_groups_by_class": {
+       "0": 3,
+       "1": 1
+      }
+     },
+     {
+      "heldout_groups": 2,
+      "heldout_windows": 48,
+      "heldout_classes": {
+       "0": 48,
+       "1": 0
+      },
+      "heldout_groups_by_class": {
+       "0": 2,
+       "1": 0
+      }
+     },
+     {
+      "heldout_groups": 2,
+      "heldout_windows": 48,
+      "heldout_classes": {
+       "0": 48,
+       "1": 0
+      },
+      "heldout_groups_by_class": {
+       "0": 2,
+       "1": 0
+      }
+     }
+    ],
+    "candidates": [
+     {
+      "model": "logreg",
+      "params": {
+       "C": 0.01,
+       "class_weight": "balanced"
+      },
+      "cv": {
+       "threshold": 0.518,
+       "macro_f1": 0.9414368518770095,
+       "balanced_accuracy": 0.9447704469443601,
+       "per_class": {
+        "neg": {
+         "precision": 0.9105431309904153,
+         "recall": 0.9531772575250836,
+         "support": 598
+        },
+        "pos": {
+         "precision": 0.9671361502347418,
+         "recall": 0.9363636363636364,
+         "support": 880
+        }
+       },
+       "confusion": [
+        [
+         570,
+         28
+        ],
+        [
+         56,
+         824
+        ]
+       ],
+       "pr_auc": 0.9899015061212895,
+       "roc_auc": 0.9834524171480694,
+       "ece": 0.021,
+       "brier": 0.047
+      },
+      "cv_fold_macro_f1": [
+       0.9241,
+       1.0,
+       0.9606
+      ],
+      "cv_fold_best_thresholds": [
+       0.518,
+       0.49999999999999994,
+       0.131
+      ],
+      "scored_folds": 3,
+      "fit_s": 0.73
+     },
+     {
+      "model": "logreg",
+      "params": {
+       "C": 0.01,
+       "class_weight": "none"
+      },
+      "cv": {
+       "threshold": 0.32,
+       "macro_f1": 0.9421201353741686,
+       "balanced_accuracy": 0.9453386287625418,
+       "per_class": {
+        "neg": {
+         "precision": 0.912,
+         "recall": 0.9531772575250836,
+         "support": 598
+        },
+        "pos": {
+         "precision": 0.9671746776084408,
+         "recall": 0.9375,
+         "support": 880
+        }
+       },
+       "confusion": [
+        [
+         570,
+         28
+        ],
+        [
+         55,
+         825
+        ]
+       ],
+       "pr_auc": 0.9900348267150301,
+       "roc_auc": 0.9835721343873518,
+       "ece": 0.0548,
+       "brier": 0.0546
+      },
+      "cv_fold_macro_f1": [
+       0.9241,
+       1.0,
+       0.974
+      ],
+      "cv_fold_best_thresholds": [
+       0.31999999999999995,
+       0.49999999999999994,
+       0.176
+      ],
+      "scored_folds": 3,
+      "fit_s": 0.75
+     },
+     {
+      "model": "logreg",
+      "params": {
+       "C": 0.1,
+       "class_weight": "balanced"
+      },
+      "cv": {
+       "threshold": 0.437,
+       "macro_f1": 0.9410820045558087,
+       "balanced_accuracy": 0.9415551839464883,
+       "per_class": {
+        "neg": {
+         "precision": 0.9269102990033222,
+         "recall": 0.9331103678929766,
+         "support": 598
+        },
+        "pos": {
+         "precision": 0.954337899543379,
+         "recall": 0.95,
+         "support": 880
+        }
+       },
+       "confusion": [
+        [
+         558,
+         40
+        ],
+        [
+         44,
+         836
+        ]
+       ],
+       "pr_auc": 0.9897037378237816,
+       "roc_auc": 0.983140772271207,
+       "ece": 0.0168,
+       "brier": 0.0466
+      },
+      "cv_fold_macro_f1": [
+       0.922,
+       1.0,
+       0.974
+      ],
+      "cv_fold_best_thresholds": [
+       0.43699999999999994,
+       0.49999999999999994,
+       0.077
+      ],
+      "scored_folds": 3,
+      "fit_s": 0.8
+     },
+     {
+      "model": "logreg",
+      "params": {
+       "C": 0.1,
+       "class_weight": "none"
+      },
+      "cv": {
+       "threshold": 0.266,
+       "macro_f1": 0.9417680166976559,
+       "balanced_accuracy": 0.9421233657646702,
+       "per_class": {
+        "neg": {
+         "precision": 0.9284525790349417,
+         "recall": 0.9331103678929766,
+         "support": 598
+        },
+        "pos": {
+         "precision": 0.9543899657924744,
+         "recall": 0.9511363636363637,
+         "support": 880
+        }
+       },
+       "confusion": [
+        [
+         558,
+         40
+        ],
+        [
+         43,
+         837
+        ]
+       ],
+       "pr_auc": 0.9898543089485373,
+       "roc_auc": 0.9833688051079356,
+       "ece": 0.0298,
+       "brier": 0.0483
+      },
+      "cv_fold_macro_f1": [
+       0.9229,
+       1.0,
+       0.974
+      ],
+      "cv_fold_best_thresholds": [
+       0.26599999999999996,
+       0.49999999999999994,
+       0.095
+      ],
+      "scored_folds": 3,
+      "fit_s": 0.77
+     },
+     {
+      "model": "logreg",
+      "params": {
+       "C": 1.0,
+       "class_weight": "balanced"
+      },
+      "cv": {
+       "threshold": 0.374,
+       "macro_f1": 0.9417058109337838,
+       "balanced_accuracy": 0.9415874885983582,
+       "per_class": {
+        "neg": {
+         "precision": 0.931323283082077,
+         "recall": 0.9297658862876255,
+         "support": 598
+        },
+        "pos": {
+         "precision": 0.9523269012485811,
+         "recall": 0.9534090909090909,
+         "support": 880
+        }
+       },
+       "confusion": [
+        [
+         556,
+         42
+        ],
+        [
+         41,
+         839
+        ]
+       ],
+       "pr_auc": 0.9902452411867153,
+       "roc_auc": 0.9839863940407418,
+       "ece": 0.0281,
+       "brier": 0.046
+      },
+      "cv_fold_macro_f1": [
+       0.9227,
+       1.0,
+       0.974
+      ],
+      "cv_fold_best_thresholds": [
+       0.37399999999999994,
+       0.49999999999999994,
+       0.059000000000000004
+      ],
+      "scored_folds": 3,
+      "fit_s": 0.79
+     },
+     {
+      "model": "logreg",
+      "params": {
+       "C": 1.0,
+       "class_weight": "none"
+      },
+      "cv": {
+       "threshold": 0.23,
+       "macro_f1": 0.9417987384681805,
+       "balanced_accuracy": 0.942391304347826,
+       "per_class": {
+        "neg": {
+         "precision": 0.9270315091210614,
+         "recall": 0.9347826086956522,
+         "support": 598
+        },
+        "pos": {
+         "precision": 0.9554285714285714,
+         "recall": 0.95,
+         "support": 880
+        }
+       },
+       "confusion": [
+        [
+         559,
+         39
+        ],
+        [
+         44,
+         836
+        ]
+       ],
+       "pr_auc": 0.9901083588790539,
+       "roc_auc": 0.9837336576467011,
+       "ece": 0.0348,
+       "brier": 0.0484
+      },
+      "cv_fold_macro_f1": [
+       0.923,
+       1.0,
+       0.974
+      ],
+      "cv_fold_best_thresholds": [
+       0.22999999999999998,
+       0.49999999999999994,
+       0.077
+      ],
+      "scored_folds": 3,
+      "fit_s": 0.79
+     },
+     {
+      "model": "linear_svm",
+      "params": {
+       "C": 0.001,
+       "class_weight": "balanced"
+      },
+      "cv": {
+       "threshold": 0.635,
+       "macro_f1": 0.9324466383289913,
+       "balanced_accuracy": 0.9315217391304347,
+       "per_class": {
+        "neg": {
+         "precision": 0.9254237288135593,
+         "recall": 0.9130434782608695,
+         "support": 598
+        },
+        "pos": {
+         "precision": 0.9414414414414415,
+         "recall": 0.95,
+         "support": 880
+        }
+       },
+       "confusion": [
+        [
+         546,
+         52
+        ],
+        [
+         44,
+         836
+        ]
+       ],
+       "pr_auc": 0.9886639260164384,
+       "roc_auc": 0.9814514290057769
+      },
+      "cv_fold_macro_f1": [
+       0.9243,
+       0.7646,
+       0.8881
+      ],
+      "cv_fold_best_thresholds": [
+       0.698,
+       0.37399999999999994,
+       0.26599999999999996
+      ],
+      "scored_folds": 3,
+      "fit_s": 0.97
+     },
+     {
+      "model": "linear_svm",
+      "params": {
+       "C": 0.01,
+       "class_weight": "balanced"
+      },
+      "cv": {
+       "threshold": 0.689,
+       "macro_f1": 0.9325164665451298,
+       "balanced_accuracy": 0.9368482061416844,
+       "per_class": {
+        "neg": {
+         "precision": 0.8944881889763779,
+         "recall": 0.9498327759197325,
+         "support": 598
+        },
+        "pos": {
+         "precision": 0.9644128113879004,
+         "recall": 0.9238636363636363,
+         "support": 880
+        }
+       },
+       "confusion": [
+        [
+         568,
+         30
+        ],
+        [
+         67,
+         813
+        ]
+       ],
+       "pr_auc": 0.9887855780099228,
+       "roc_auc": 0.9816870629370631
+      },
+      "cv_fold_macro_f1": [
+       0.9284,
+       0.6628,
+       0.8881
+      ],
+      "cv_fold_best_thresholds": [
+       0.689,
+       0.293,
+       0.302
+      ],
+      "scored_folds": 3,
+      "fit_s": 1.33
+     },
+     {
+      "model": "linear_svm",
+      "params": {
+       "C": 0.1,
+       "class_weight": "balanced"
+      },
+      "cv": {
+       "threshold": 0.662,
+       "macro_f1": 0.9321567578950357,
+       "balanced_accuracy": 0.9339008817269687,
+       "per_class": {
+        "neg": {
+         "precision": 0.9086460032626428,
+         "recall": 0.931438127090301,
+         "support": 598
+        },
+        "pos": {
+         "precision": 0.9526011560693641,
+         "recall": 0.9363636363636364,
+         "support": 880
+        }
+       },
+       "confusion": [
+        [
+         557,
+         41
+        ],
+        [
+         56,
+         824
+        ]
+       ],
+       "pr_auc": 0.9886707360631506,
+       "roc_auc": 0.9814153238066281
+      },
+      "cv_fold_macro_f1": [
+       0.9237,
+       0.7646,
+       0.9034
+      ],
+      "cv_fold_best_thresholds": [
+       0.689,
+       0.22999999999999998,
+       0.27499999999999997
+      ],
+      "scored_folds": 3,
+      "fit_s": 1.88
+     },
+     {
+      "model": "mlp",
+      "params": {
+       "hidden": 64,
+       "weight_decay": 0.001,
+       "dropout": 0.3
+      },
+      "cv": {
+       "threshold": 0.95,
+       "macro_f1": 0.9098690356840562,
+       "balanced_accuracy": 0.9008437214958954,
+       "per_class": {
+        "neg": {
+         "precision": 0.9610136452241715,
+         "recall": 0.8244147157190636,
+         "support": 598
+        },
+        "pos": {
+         "precision": 0.8911917098445595,
+         "recall": 0.9772727272727273,
+         "support": 880
+        }
+       },
+       "confusion": [
+        [
+         493,
+         105
+        ],
+        [
+         20,
+         860
+        ]
+       ],
+       "pr_auc": 0.9915081563014663,
+       "roc_auc": 0.9861821602310733,
+       "ece": 0.1292,
+       "brier": 0.1188
+      },
+      "cv_fold_macro_f1": [
+       0.8744,
+       1.0,
+       0.974
+      ],
+      "cv_fold_best_thresholds": [
+       0.95,
+       0.49999999999999994,
+       0.14
+      ],
+      "scored_folds": 3,
+      "fit_s": 12.55
+     },
+     {
+      "model": "mlp",
+      "params": {
+       "hidden": 256,
+       "weight_decay": 0.001,
+       "dropout": 0.3
+      },
+      "cv": {
+       "threshold": 0.95,
+       "macro_f1": 0.9028471077623421,
+       "balanced_accuracy": 0.8925148221343874,
+       "per_class": {
+        "neg": {
+         "precision": 0.9658634538152611,
+         "recall": 0.8043478260869565,
+         "support": 598
+        },
+        "pos": {
+         "precision": 0.8806122448979592,
+         "recall": 0.9806818181818182,
+         "support": 880
+        }
+       },
+       "confusion": [
+        [
+         481,
+         117
+        ],
+        [
+         17,
+         863
+        ]
+       ],
+       "pr_auc": 0.9870283233999654,
+       "roc_auc": 0.9832471875950137,
+       "ece": 0.1342,
+       "brier": 0.1227
+      },
+      "cv_fold_macro_f1": [
+       0.8642,
+       1.0,
+       0.9606
+      ],
+      "cv_fold_best_thresholds": [
+       0.95,
+       0.49999999999999994,
+       0.49999999999999994
+      ],
+      "scored_folds": 3,
+      "fit_s": 21.81
+     }
+    ],
+    "selected": {
+     "model": "logreg",
+     "params": {
+      "C": 1.0,
+      "class_weight": "balanced"
+     },
+     "threshold": 0.37399999999999994,
+     "cv_possible": true,
+     "criterion": "grouped-CV PR-AUC on train; ties within 0.005 -> simplest model; threshold = max-F1 on out-of-fold scores within [0.05, 0.95]"
+    },
+    "selected_cv_ci": {
+     "macro_f1": {
+      "ci95": [
+       0.9285,
+       1.0
+      ],
+      "std": 0.0237,
+      "groups": 10,
+      "replicates": 1944
+     },
+     "pr_auc": {
+      "ci95": [
+       0.9761,
+       1.0
+      ],
+      "std": 0.0044,
+      "groups": 10,
+      "replicates": 1944
+     }
+    },
+    "val": {
+     "threshold": 0.374,
+     "macro_f1": 0.8538838230327592,
+     "balanced_accuracy": 0.8412949293966624,
+     "per_class": {
+      "neg": {
+       "precision": 0.8333333333333334,
+       "recall": 0.9703947368421053,
+       "support": 304
+      },
+      "pos": {
+       "precision": 0.9419354838709677,
+       "recall": 0.7121951219512195,
+       "support": 205
+      }
+     },
+     "confusion": [
+      [
+       295,
+       9
+      ],
+      [
+       59,
+       146
+      ]
+     ],
+     "pr_auc": 0.8988264709530354,
+     "roc_auc": 0.8879813863928113,
+     "ece": 0.1191,
+     "brier": 0.1213,
+     "at_0.5": 0.8527499829827785
+    },
+    "val_groups_by_class": {
+     "0": 4,
+     "1": 3
+    },
+    "val_ci": {
+     "macro_f1": {
+      "ci95": [
+       0.774,
+       0.8956
+      ],
+      "std": 0.027,
+      "groups": 4,
+      "replicates": 1994
+     },
+     "pr_auc": {
+      "ci95": [
+       0.6987,
+       0.9702
+      ],
+      "std": 0.057,
+      "groups": 4,
+      "replicates": 1994
+     }
+    },
+    "note": null,
+    "layer": "embedding",
+    "elapsed_s": 52.1,
+    "run_id": "20261201T121518Z_p4a_perch_srkw_detection_3e937c",
+    "error_analysis": {
+     "false_negatives": 59,
+     "false_positives": 9,
+     "fn_rate_by_overlap": {
+      "overlap<1s": {
+       "positives": 24,
+       "missed": 15
+      },
+      "overlap1-2s": {
+       "positives": 110,
+       "missed": 24
+      },
+      "overlap>=2s": {
+       "positives": 71,
+       "missed": 20
+      }
+     },
+     "fn_rate_by_event_coverage": {
+      "partial_event(<1)": 24,
+      "full_event": 35
+     },
+     "errors_by_recording": {
+      "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562337136_001b": {
+       "errors": 12,
+       "windows": 24
+      },
+      "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562337136_0010": {
+       "errors": 8,
+       "windows": 24
+      },
+      "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562337136_001a": {
+       "errors": 7,
+       "windows": 23
+      },
+      "orcasound_podcast:OrcasoundLab09272017_Test/OS_9_27_2017_08_14_00__0001": {
+       "errors": 6,
+       "windows": 23
+      },
+      "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562337136_0006": {
+       "errors": 5,
+       "windows": 22
+      },
+      "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562337136_001c": {
+       "errors": 5,
+       "windows": 23
+      },
+      "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562337136_000b": {
+       "errors": 4,
+       "windows": 24
+      },
+      "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562337136_000d": {
+       "errors": 4,
+       "windows": 23
+      },
+      "orcasound_podcast:OrcasoundLab09272017_Test/OS_9_27_2017_08_30_00__0001": {
+       "errors": 4,
+       "windows": 22
+      },
+      "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562337136_0018": {
+       "errors": 3,
+       "windows": 24
+      }
+     }
+    }
+   },
+   "call_species": {
+    "train_windows": 2023,
+    "train_groups": 4,
+    "val_windows": 236,
+    "val_groups": 4,
+    "class_counts_train": {
+     "baleen_whale": 1297,
+     "toothed_whale": 726
+    },
+    "class_counts_val": {
+     "baleen_whale": 31,
+     "toothed_whale": 205
+    },
+    "train_groups_by_class": {
+     "neg": 3,
+     "pos": 1
+    },
+    "fold_composition": [
+     {
+      "heldout_groups": 1,
+      "heldout_windows": 1297,
+      "heldout_classes": {
+       "0": 0,
+       "1": 1297
+      },
+      "heldout_groups_by_class": {
+       "0": 0,
+       "1": 1
+      }
+     },
+     {
+      "heldout_groups": 1,
+      "heldout_windows": 680,
+      "heldout_classes": {
+       "0": 680,
+       "1": 0
+      },
+      "heldout_groups_by_class": {
+       "0": 1,
+       "1": 0
+      }
+     },
+     {
+      "heldout_groups": 1,
+      "heldout_windows": 28,
+      "heldout_classes": {
+       "0": 28,
+       "1": 0
+      },
+      "heldout_groups_by_class": {
+       "0": 1,
+       "1": 0
+      }
+     },
+     {
+      "heldout_groups": 1,
+      "heldout_windows": 18,
+      "heldout_classes": {
+       "0": 18,
+       "1": 0
+      },
+      "heldout_groups_by_class": {
+       "0": 1,
+       "1": 0
+      }
+     }
+    ],
+    "candidates": [
+     {
+      "model": "logreg",
+      "params": {
+       "C": 0.01,
+       "class_weight": "balanced"
+      },
+      "cv": null,
+      "reason": "no grouped fold could be scored (a class occurs in too few groups)"
+     },
+     {
+      "model": "logreg",
+      "params": {
+       "C": 0.01,
+       "class_weight": "none"
+      },
+      "cv": null,
+      "reason": "no grouped fold could be scored (a class occurs in too few groups)"
+     },
+     {
+      "model": "logreg",
+      "params": {
+       "C": 0.1,
+       "class_weight": "balanced"
+      },
+      "cv": null,
+      "reason": "no grouped fold could be scored (a class occurs in too few groups)"
+     },
+     {
+      "model": "logreg",
+      "params": {
+       "C": 0.1,
+       "class_weight": "none"
+      },
+      "cv": null,
+      "reason": "no grouped fold could be scored (a class occurs in too few groups)"
+     },
+     {
+      "model": "logreg",
+      "params": {
+       "C": 1.0,
+       "class_weight": "balanced"
+      },
+      "cv": null,
+      "reason": "no grouped fold could be scored (a class occurs in too few groups)"
+     },
+     {
+      "model": "logreg",
+      "params": {
+       "C": 1.0,
+       "class_weight": "none"
+      },
+      "cv": null,
+      "reason": "no grouped fold could be scored (a class occurs in too few groups)"
+     },
+     {
+      "model": "linear_svm",
+      "params": {
+       "C": 0.001,
+       "class_weight": "balanced"
+      },
+      "cv": null,
+      "reason": "no grouped fold could be scored (a class occurs in too few groups)"
+     },
+     {
+      "model": "linear_svm",
+      "params": {
+       "C": 0.01,
+       "class_weight": "balanced"
+      },
+      "cv": null,
+      "reason": "no grouped fold could be scored (a class occurs in too few groups)"
+     },
+     {
+      "model": "linear_svm",
+      "params": {
+       "C": 0.1,
+       "class_weight": "balanced"
+      },
+      "cv": null,
+      "reason": "no grouped fold could be scored (a class occurs in too few groups)"
+     },
+     {
+      "model": "mlp",
+      "params": {
+       "hidden": 64,
+       "weight_decay": 0.001,
+       "dropout": 0.3
+      },
+      "cv": null,
+      "reason": "no grouped fold could be scored (a class occurs in too few groups)"
+     },
+     {
+      "model": "mlp",
+      "params": {
+       "hidden": 256,
+       "weight_decay": 0.001,
+       "dropout": 0.3
+      },
+      "cv": null,
+      "reason": "no grouped fold could be scored (a class occurs in too few groups)"
+     }
+    ],
+    "selected": {
+     "model": "logreg",
+     "params": {
+      "C": 0.1,
+      "class_weight": "balanced"
+     },
+     "threshold": 0.5,
+     "cv_possible": false,
+     "criterion": "pre-registered default (grouped CV impossible); threshold fixed at 0.5"
+    },
+    "val": {
+     "threshold": 0.5,
+     "macro_f1": 1.0,
+     "balanced_accuracy": 1.0,
+     "per_class": {
+      "neg": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "support": 205
+      },
+      "pos": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "support": 31
+      }
+     },
+     "confusion": [
+      [
+       205,
+       0
+      ],
+      [
+       0,
+       31
+      ]
+     ],
+     "pr_auc": 0.9999999999999999,
+     "roc_auc": 1.0,
+     "ece": 0.0082,
+     "brier": 0.0006,
+     "at_0.5": 1.0
+    },
+    "val_groups_by_class": {
+     "0": 3,
+     "1": 1
+    },
+    "val_ci": {
+     "macro_f1": {
+      "ci95": null,
+      "reason": "a class has 1 val group(s): a group-level interval is not estimable"
+     },
+     "pr_auc": {
+      "ci95": null,
+      "reason": "a class has 1 val group(s): a group-level interval is not estimable"
+     }
+    },
+    "note": "only 1 humpback recording group (one day) in train: grouped CV cannot hold out humpback groups, so CV folds are SRKW-group folds with the single humpback day always in training or in one fold; model selection for humpback is unreliable. Val = 1 humpback day.",
+    "layer": "embedding",
+    "elapsed_s": 31.2,
+    "run_id": "20261201T121610Z_p4a_perch_call_species_4b7caa",
+    "error_analysis": {
+     "false_negatives": 0,
+     "false_positives": 0,
+     "fn_rate_by_overlap": {
+      "overlap<1s": {
+       "positives": 8,
+       "missed": 0
+      },
+      "overlap1-2s": {
+       "positives": 16,
+       "missed": 0
+      },
+      "overlap>=2s": {
+       "positives": 7,
+       "missed": 0
+      }
+     },
+     "fn_rate_by_event_coverage": {
+      "partial_event(<1)": 0,
+      "full_event": 0
+     },
+     "errors_by_recording": {}
+    }
+   },
+   "vessel_recording": {
+    "train_windows": 54,
+    "train_groups": 22,
+    "val_windows": 26,
+    "val_groups": 7,
+    "class_counts_train": {
+     "other": 42,
+     "vessel": 12
+    },
+    "class_counts_val": {
+     "other": 23,
+     "vessel": 3
+    },
+    "train_groups_by_class": {
+     "neg": 11,
+     "pos": 11
+    },
+    "fold_composition": [
+     {
+      "heldout_groups": 3,
+      "heldout_windows": 28,
+      "heldout_classes": {
+       "0": 26,
+       "1": 2
+      },
+      "heldout_groups_by_class": {
+       "0": 1,
+       "1": 2
+      }
+     },
+     {
+      "heldout_groups": 3,
+      "heldout_windows": 7,
+      "heldout_classes": {
+       "0": 5,
+       "1": 2
+      },
+      "heldout_groups_by_class": {
+       "0": 1,
+       "1": 2
+      }
+     },
+     {
+      "heldout_groups": 5,
+      "heldout_windows": 6,
+      "heldout_classes": {
+       "0": 4,
+       "1": 2
+      },
+      "heldout_groups_by_class": {
+       "0": 3,
+       "1": 2
+      }
+     },
+     {
+      "heldout_groups": 6,
+      "heldout_windows": 7,
+      "heldout_classes": {
+       "0": 4,
+       "1": 3
+      },
+      "heldout_groups_by_class": {
+       "0": 4,
+       "1": 2
+      }
+     },
+     {
+      "heldout_groups": 5,
+      "heldout_windows": 6,
+      "heldout_classes": {
+       "0": 3,
+       "1": 3
+      },
+      "heldout_groups_by_class": {
+       "0": 2,
+       "1": 3
+      }
+     }
+    ],
+    "candidates": [
+     {
+      "model": "logreg",
+      "params": {
+       "C": 0.01,
+       "class_weight": "balanced"
+      },
+      "cv": {
+       "threshold": 0.563,
+       "macro_f1": 0.9739759036144577,
+       "balanced_accuracy": 0.9880952380952381,
+       "per_class": {
+        "neg": {
+         "precision": 1.0,
+         "recall": 0.9761904761904762,
+         "support": 42
+        },
+        "pos": {
+         "precision": 0.9230769230769231,
+         "recall": 1.0,
+         "support": 12
+        }
+       },
+       "confusion": [
+        [
+         41,
+         1
+        ],
+        [
+         0,
+         12
+        ]
+       ],
+       "pr_auc": 0.9935897435897437,
+       "roc_auc": 0.998015873015873,
+       "ece": 0.0785,
+       "brier": 0.0316
+      },
+      "cv_fold_macro_f1": [
+       1.0,
+       0.8444,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "cv_fold_best_thresholds": [
+       0.49999999999999994,
+       0.608,
+       0.49999999999999994,
+       0.49999999999999994,
+       0.49999999999999994
+      ],
+      "scored_folds": 5,
+      "fit_s": 0.86
+     },
+     {
+      "model": "logreg",
+      "params": {
+       "C": 0.01,
+       "class_weight": "none"
+      },
+      "cv": {
+       "threshold": 0.5,
+       "macro_f1": 0.972378516624041,
+       "balanced_accuracy": 0.9583333333333333,
+       "per_class": {
+        "neg": {
+         "precision": 0.9767441860465116,
+         "recall": 1.0,
+         "support": 42
+        },
+        "pos": {
+         "precision": 1.0,
+         "recall": 0.9166666666666666,
+         "support": 12
+        }
+       },
+       "confusion": [
+        [
+         42,
+         0
+        ],
+        [
+         1,
+         11
+        ]
+       ],
+       "pr_auc": 0.9880952380952382,
+       "roc_auc": 0.9960317460317459,
+       "ece": 0.0584,
+       "brier": 0.0213
+      },
+      "cv_fold_macro_f1": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       0.8286
+      ],
+      "cv_fold_best_thresholds": [
+       0.49999999999999994,
+       0.49999999999999994,
+       0.49999999999999994,
+       0.49999999999999994,
+       0.38299999999999995
+      ],
+      "scored_folds": 5,
+      "fit_s": 0.87
+     },
+     {
+      "model": "logreg",
+      "params": {
+       "C": 0.1,
+       "class_weight": "balanced"
+      },
+      "cv": {
+       "threshold": 0.536,
+       "macro_f1": 0.9739759036144577,
+       "balanced_accuracy": 0.9880952380952381,
+       "per_class": {
+        "neg": {
+         "precision": 1.0,
+         "recall": 0.9761904761904762,
+         "support": 42
+        },
+        "pos": {
+         "precision": 0.9230769230769231,
+         "recall": 1.0,
+         "support": 12
+        }
+       },
+       "confusion": [
+        [
+         41,
+         1
+        ],
+        [
+         0,
+         12
+        ]
+       ],
+       "pr_auc": 0.9935897435897437,
+       "roc_auc": 0.998015873015873,
+       "ece": 0.0489,
+       "brier": 0.0282
+      },
+      "cv_fold_macro_f1": [
+       1.0,
+       0.8444,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "cv_fold_best_thresholds": [
+       0.49999999999999994,
+       0.644,
+       0.49999999999999994,
+       0.49999999999999994,
+       0.49999999999999994
+      ],
+      "scored_folds": 5,
+      "fit_s": 0.84
+     },
+     {
+      "model": "logreg",
+      "params": {
+       "C": 0.1,
+       "class_weight": "none"
+      },
+      "cv": {
+       "threshold": 0.41,
+       "macro_f1": 0.9739759036144577,
+       "balanced_accuracy": 0.9880952380952381,
+       "per_class": {
+        "neg": {
+         "precision": 1.0,
+         "recall": 0.9761904761904762,
+         "support": 42
+        },
+        "pos": {
+         "precision": 0.9230769230769231,
+         "recall": 1.0,
+         "support": 12
+        }
+       },
+       "confusion": [
+        [
+         41,
+         1
+        ],
+        [
+         0,
+         12
+        ]
+       ],
+       "pr_auc": 0.9935897435897437,
+       "roc_auc": 0.998015873015873,
+       "ece": 0.0341,
+       "brier": 0.0186
+      },
+      "cv_fold_macro_f1": [
+       1.0,
+       0.8444,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "cv_fold_best_thresholds": [
+       0.49999999999999994,
+       0.49999999999999994,
+       0.49999999999999994,
+       0.49999999999999994,
+       0.41
+      ],
+      "scored_folds": 5,
+      "fit_s": 0.84
+     },
+     {
+      "model": "logreg",
+      "params": {
+       "C": 1.0,
+       "class_weight": "balanced"
+      },
+      "cv": {
+       "threshold": 0.5,
+       "macro_f1": 0.9739759036144577,
+       "balanced_accuracy": 0.9880952380952381,
+       "per_class": {
+        "neg": {
+         "precision": 1.0,
+         "recall": 0.9761904761904762,
+         "support": 42
+        },
+        "pos": {
+         "precision": 0.9230769230769231,
+         "recall": 1.0,
+         "support": 12
+        }
+       },
+       "confusion": [
+        [
+         41,
+         1
+        ],
+        [
+         0,
+         12
+        ]
+       ],
+       "pr_auc": 0.9935897435897437,
+       "roc_auc": 0.998015873015873,
+       "ece": 0.0402,
+       "brier": 0.0254
+      },
+      "cv_fold_macro_f1": [
+       1.0,
+       0.8444,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "cv_fold_best_thresholds": [
+       0.49999999999999994,
+       0.644,
+       0.49999999999999994,
+       0.49999999999999994,
+       0.49999999999999994
+      ],
+      "scored_folds": 5,
+      "fit_s": 0.84
+     },
+     {
+      "model": "logreg",
+      "params": {
+       "C": 1.0,
+       "class_weight": "none"
+      },
+      "cv": {
+       "threshold": 0.401,
+       "macro_f1": 0.9739759036144577,
+       "balanced_accuracy": 0.9880952380952381,
+       "per_class": {
+        "neg": {
+         "precision": 1.0,
+         "recall": 0.9761904761904762,
+         "support": 42
+        },
+        "pos": {
+         "precision": 0.9230769230769231,
+         "recall": 1.0,
+         "support": 12
+        }
+       },
+       "confusion": [
+        [
+         41,
+         1
+        ],
+        [
+         0,
+         12
+        ]
+       ],
+       "pr_auc": 0.9935897435897437,
+       "roc_auc": 0.998015873015873,
+       "ece": 0.0263,
+       "brier": 0.0175
+      },
+      "cv_fold_macro_f1": [
+       1.0,
+       0.8444,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "cv_fold_best_thresholds": [
+       0.49999999999999994,
+       0.49999999999999994,
+       0.49999999999999994,
+       0.49999999999999994,
+       0.40099999999999997
+      ],
+      "scored_folds": 5,
+      "fit_s": 0.84
+     },
+     {
+      "model": "linear_svm",
+      "params": {
+       "C": 0.001,
+       "class_weight": "balanced"
+      },
+      "cv": {
+       "threshold": 0.725,
+       "macro_f1": 1.0,
+       "balanced_accuracy": 1.0,
+       "per_class": {
+        "neg": {
+         "precision": 1.0,
+         "recall": 1.0,
+         "support": 42
+        },
+        "pos": {
+         "precision": 1.0,
+         "recall": 1.0,
+         "support": 12
+        }
+       },
+       "confusion": [
+        [
+         42,
+         0
+        ],
+        [
+         0,
+         12
+        ]
+       ],
+       "pr_auc": 1.0,
+       "roc_auc": 1.0
+      },
+      "cv_fold_macro_f1": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "cv_fold_best_thresholds": [
+       0.49999999999999994,
+       0.725,
+       0.5449999999999999,
+       0.59,
+       0.49999999999999994
+      ],
+      "scored_folds": 5,
+      "fit_s": 0.81
+     },
+     {
+      "model": "linear_svm",
+      "params": {
+       "C": 0.01,
+       "class_weight": "balanced"
+      },
+      "cv": {
+       "threshold": 0.779,
+       "macro_f1": 0.972378516624041,
+       "balanced_accuracy": 0.9583333333333333,
+       "per_class": {
+        "neg": {
+         "precision": 0.9767441860465116,
+         "recall": 1.0,
+         "support": 42
+        },
+        "pos": {
+         "precision": 1.0,
+         "recall": 0.9166666666666666,
+         "support": 12
+        }
+       },
+       "confusion": [
+        [
+         42,
+         0
+        ],
+        [
+         1,
+         11
+        ]
+       ],
+       "pr_auc": 0.9935897435897437,
+       "roc_auc": 0.998015873015873
+      },
+      "cv_fold_macro_f1": [
+       0.8239,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "cv_fold_best_thresholds": [
+       0.49999999999999994,
+       0.779,
+       0.5630000000000001,
+       0.617,
+       0.49999999999999994
+      ],
+      "scored_folds": 5,
+      "fit_s": 0.82
+     },
+     {
+      "model": "linear_svm",
+      "params": {
+       "C": 0.1,
+       "class_weight": "balanced"
+      },
+      "cv": {
+       "threshold": 0.77,
+       "macro_f1": 0.9739759036144577,
+       "balanced_accuracy": 0.9880952380952381,
+       "per_class": {
+        "neg": {
+         "precision": 1.0,
+         "recall": 0.9761904761904762,
+         "support": 42
+        },
+        "pos": {
+         "precision": 0.9230769230769231,
+         "recall": 1.0,
+         "support": 12
+        }
+       },
+       "confusion": [
+        [
+         41,
+         1
+        ],
+        [
+         0,
+         12
+        ]
+       ],
+       "pr_auc": 0.9935897435897437,
+       "roc_auc": 0.998015873015873
+      },
+      "cv_fold_macro_f1": [
+       1.0,
+       0.8444,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "cv_fold_best_thresholds": [
+       0.49999999999999994,
+       0.779,
+       0.554,
+       0.617,
+       0.49999999999999994
+      ],
+      "scored_folds": 5,
+      "fit_s": 0.83
+     },
+     {
+      "model": "mlp",
+      "params": {
+       "hidden": 64,
+       "weight_decay": 0.001,
+       "dropout": 0.3
+      },
+      "cv": {
+       "threshold": 0.5,
+       "macro_f1": 0.8821475338280227,
+       "balanced_accuracy": 0.9404761904761905,
+       "per_class": {
+        "neg": {
+         "precision": 1.0,
+         "recall": 0.8809523809523809,
+         "support": 42
+        },
+        "pos": {
+         "precision": 0.7058823529411765,
+         "recall": 1.0,
+         "support": 12
+        }
+       },
+       "confusion": [
+        [
+         37,
+         5
+        ],
+        [
+         0,
+         12
+        ]
+       ],
+       "pr_auc": 0.9754901960784315,
+       "roc_auc": 0.990079365079365,
+       "ece": 0.0964,
+       "brier": 0.092
+      },
+      "cv_fold_macro_f1": [
+       1.0,
+       0.2222,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "cv_fold_best_thresholds": [
+       0.49999999999999994,
+       0.49999999999999994,
+       0.49999999999999994,
+       0.49999999999999994,
+       0.49999999999999994
+      ],
+      "scored_folds": 5,
+      "fit_s": 1.53
+     },
+     {
+      "model": "mlp",
+      "params": {
+       "hidden": 256,
+       "weight_decay": 0.001,
+       "dropout": 0.3
+      },
+      "cv": {
+       "threshold": 0.5,
+       "macro_f1": 0.8821475338280227,
+       "balanced_accuracy": 0.9404761904761905,
+       "per_class": {
+        "neg": {
+         "precision": 1.0,
+         "recall": 0.8809523809523809,
+         "support": 42
+        },
+        "pos": {
+         "precision": 0.7058823529411765,
+         "recall": 1.0,
+         "support": 12
+        }
+       },
+       "confusion": [
+        [
+         37,
+         5
+        ],
+        [
+         0,
+         12
+        ]
+       ],
+       "pr_auc": 0.9754901960784315,
+       "roc_auc": 0.990079365079365,
+       "ece": 0.093,
+       "brier": 0.0924
+      },
+      "cv_fold_macro_f1": [
+       1.0,
+       0.2222,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "cv_fold_best_thresholds": [
+       0.49999999999999994,
+       0.49999999999999994,
+       0.49999999999999994,
+       0.49999999999999994,
+       0.49999999999999994
+      ],
+      "scored_folds": 5,
+      "fit_s": 1.8
+     }
+    ],
+    "selected": {
+     "model": "linear_svm",
+     "params": {
+      "C": 0.001,
+      "class_weight": "balanced"
+     },
+     "threshold": 0.725,
+     "cv_possible": true,
+     "criterion": "grouped-CV PR-AUC on train; ties within 0.005 -> simplest model; threshold = max-F1 on out-of-fold scores within [0.05, 0.95]"
+    },
+    "selected_cv_ci": {
+     "macro_f1": {
+      "ci95": [
+       1.0,
+       1.0
+      ],
+      "std": 0.0,
+      "groups": 22,
+      "replicates": 2000
+     },
+     "pr_auc": {
+      "ci95": [
+       1.0,
+       1.0
+      ],
+      "std": 0.0,
+      "groups": 22,
+      "replicates": 2000
+     }
+    },
+    "val": {
+     "threshold": 0.725,
+     "macro_f1": 1.0,
+     "balanced_accuracy": 1.0,
+     "per_class": {
+      "neg": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "support": 23
+      },
+      "pos": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "support": 3
+      }
+     },
+     "confusion": [
+      [
+       23,
+       0
+      ],
+      [
+       0,
+       3
+      ]
+     ],
+     "pr_auc": 1.0,
+     "roc_auc": 1.0,
+     "at_0.5": 0.8522727272727273
+    },
+    "val_groups_by_class": {
+     "0": 5,
+     "1": 2
+    },
+    "val_ci": {
+     "macro_f1": {
+      "ci95": [
+       1.0,
+       1.0
+      ],
+      "std": 0.0,
+      "groups": 7,
+      "replicates": 1796
+     },
+     "pr_auc": {
+      "ci95": [
+       1.0,
+       1.0
+      ],
+      "std": 0.0,
+      "groups": 7,
+      "replicates": 1796
+     }
+    },
+    "note": null,
+    "layer": "embedding",
+    "elapsed_s": 18.7,
+    "run_id": "20261201T121642Z_p4a_perch_vessel_recording_fb1f67",
+    "error_analysis": {
+     "false_negatives": 0,
+     "false_positives": 0,
+     "errors": []
+    }
+   }
+  },
+  "ast": {
+   "srkw_detection": {
+    "train_windows": 713,
+    "train_groups": 10,
+    "val_windows": 240,
+    "val_groups": 4,
+    "class_counts_train": {
+     "no_toothed_whale": 205,
+     "toothed_whale": 508
+    },
+    "class_counts_val": {
+     "no_toothed_whale": 114,
+     "toothed_whale": 126
+    },
+    "train_groups_by_class": {
+     "neg": 9,
+     "pos": 3
+    },
+    "fold_composition": [
+     {
+      "heldout_groups": 1,
+      "heldout_windows": 592,
+      "heldout_classes": {
+       "0": 111,
+       "1": 481
+      },
+      "heldout_groups_by_class": {
+       "0": 1,
+       "1": 1
+      }
+     },
+     {
+      "heldout_groups": 2,
+      "heldout_windows": 44,
+      "heldout_classes": {
+       "0": 28,
+       "1": 16
+      },
+      "heldout_groups_by_class": {
+       "0": 2,
+       "1": 1
+      }
+     },
+     {
+      "heldout_groups": 3,
+      "heldout_windows": 33,
+      "heldout_classes": {
+       "0": 22,
+       "1": 11
+      },
+      "heldout_groups_by_class": {
+       "0": 2,
+       "1": 1
+      }
+     },
+     {
+      "heldout_groups": 2,
+      "heldout_windows": 22,
+      "heldout_classes": {
+       "0": 22,
+       "1": 0
+      },
+      "heldout_groups_by_class": {
+       "0": 2,
+       "1": 0
+      }
+     },
+     {
+      "heldout_groups": 2,
+      "heldout_windows": 22,
+      "heldout_classes": {
+       "0": 22,
+       "1": 0
+      },
+      "heldout_groups_by_class": {
+       "0": 2,
+       "1": 0
+      }
+     }
+    ],
+    "candidates": [
+     {
+      "model": "logreg",
+      "params": {
+       "C": 0.01,
+       "class_weight": "balanced"
+      },
+      "cv": {
+       "threshold": 0.176,
+       "macro_f1": 0.9133921510784768,
+       "balanced_accuracy": 0.9008546187824082,
+       "per_class": {
+        "neg": {
+         "precision": 0.9239130434782609,
+         "recall": 0.8292682926829268,
+         "support": 205
+        },
+        "pos": {
+         "precision": 0.9338374291115312,
+         "recall": 0.9724409448818898,
+         "support": 508
+        }
+       },
+       "confusion": [
+        [
+         170,
+         35
+        ],
+        [
+         14,
+         494
+        ]
+       ],
+       "pr_auc": 0.9943331975596637,
+       "roc_auc": 0.985567505281352,
+       "ece": 0.1388,
+       "brier": 0.0817
+      },
+      "cv_fold_macro_f1": [
+       0.8532,
+       1.0,
+       1.0
+      ],
+      "cv_fold_best_thresholds": [
+       0.176,
+       0.49999999999999994,
+       0.49999999999999994
+      ],
+      "scored_folds": 3,
+      "fit_s": 0.62
+     },
+     {
+      "model": "logreg",
+      "params": {
+       "C": 0.01,
+       "class_weight": "none"
+      },
+      "cv": {
+       "threshold": 0.104,
+       "macro_f1": 0.9095656974878945,
+       "balanced_accuracy": 0.8959765700019204,
+       "per_class": {
+        "neg": {
+         "precision": 0.9230769230769231,
+         "recall": 0.8195121951219512,
+         "support": 205
+        },
+        "pos": {
+         "precision": 0.9303201506591338,
+         "recall": 0.9724409448818898,
+         "support": 508
+        }
+       },
+       "confusion": [
+        [
+         168,
+         37
+        ],
+        [
+         14,
+         494
+        ]
+       ],
+       "pr_auc": 0.9937920324727558,
+       "roc_auc": 0.9840407144228922,
+       "ece": 0.211,
+       "brier": 0.1249
+      },
+      "cv_fold_macro_f1": [
+       0.8532,
+       0.9758,
+       1.0
+      ],
+      "cv_fold_best_thresholds": [
+       0.104,
+       0.49999999999999994,
+       0.49999999999999994
+      ],
+      "scored_folds": 3,
+      "fit_s": 0.64
+     },
+     {
+      "model": "logreg",
+      "params": {
+       "C": 0.1,
+       "class_weight": "balanced"
+      },
+      "cv": {
+       "threshold": 0.149,
+       "macro_f1": 0.9221745995939544,
+       "balanced_accuracy": 0.9178845784520837,
+       "per_class": {
+        "neg": {
+         "precision": 0.9040404040404041,
+         "recall": 0.8731707317073171,
+         "support": 205
+        },
+        "pos": {
+         "precision": 0.9495145631067962,
+         "recall": 0.9625984251968503,
+         "support": 508
+        }
+       },
+       "confusion": [
+        [
+         179,
+         26
+        ],
+        [
+         19,
+         489
+        ]
+       ],
+       "pr_auc": 0.9951937690896494,
+       "roc_auc": 0.9877184559247167,
+       "ece": 0.1115,
+       "brier": 0.073
+      },
+      "cv_fold_macro_f1": [
+       0.8721,
+       1.0,
+       1.0
+      ],
+      "cv_fold_best_thresholds": [
+       0.149,
+       0.49999999999999994,
+       0.49999999999999994
+      ],
+      "scored_folds": 3,
+      "fit_s": 0.67
+     },
+     {
+      "model": "logreg",
+      "params": {
+       "C": 0.1,
+       "class_weight": "none"
+      },
+      "cv": {
+       "threshold": 0.086,
+       "macro_f1": 0.9184696794598868,
+       "balanced_accuracy": 0.9130065296715959,
+       "per_class": {
+        "neg": {
+         "precision": 0.9030612244897959,
+         "recall": 0.8634146341463415,
+         "support": 205
+        },
+        "pos": {
+         "precision": 0.9458413926499033,
+         "recall": 0.9625984251968503,
+         "support": 508
+        }
+       },
+       "confusion": [
+        [
+         177,
+         28
+        ],
+        [
+         19,
+         489
+        ]
+       ],
+       "pr_auc": 0.994848050772297,
+       "roc_auc": 0.9867486076435567,
+       "ece": 0.1569,
+       "brier": 0.1003
+      },
+      "cv_fold_macro_f1": [
+       0.8721,
+       0.9758,
+       1.0
+      ],
+      "cv_fold_best_thresholds": [
+       0.086,
+       0.49999999999999994,
+       0.49999999999999994
+      ],
+      "scored_folds": 3,
+      "fit_s": 0.64
+     },
+     {
+      "model": "logreg",
+      "params": {
+       "C": 1.0,
+       "class_weight": "balanced"
+      },
+      "cv": {
+       "threshold": 0.176,
+       "macro_f1": 0.9320113775644291,
+       "balanced_accuracy": 0.9465527174956789,
+       "per_class": {
+        "neg": {
+         "precision": 0.8596491228070176,
+         "recall": 0.9560975609756097,
+         "support": 205
+        },
+        "pos": {
+         "precision": 0.9814432989690721,
+         "recall": 0.937007874015748,
+         "support": 508
+        }
+       },
+       "confusion": [
+        [
+         196,
+         9
+        ],
+        [
+         32,
+         476
+        ]
+       ],
+       "pr_auc": 0.9956453078592891,
+       "roc_auc": 0.9888515459957748,
+       "ece": 0.0989,
+       "brier": 0.0705
+      },
+      "cv_fold_macro_f1": [
+       0.8945,
+       1.0,
+       1.0
+      ],
+      "cv_fold_best_thresholds": [
+       0.176,
+       0.49999999999999994,
+       0.49999999999999994
+      ],
+      "scored_folds": 3,
+      "fit_s": 0.65
+     },
+     {
+      "model": "logreg",
+      "params": {
+       "C": 1.0,
+       "class_weight": "none"
+      },
+      "cv": {
+       "threshold": 0.104,
+       "macro_f1": 0.9316527671592867,
+       "balanced_accuracy": 0.943643172652199,
+       "per_class": {
+        "neg": {
+         "precision": 0.8660714285714286,
+         "recall": 0.9463414634146341,
+         "support": 205
+        },
+        "pos": {
+         "precision": 0.9775051124744376,
+         "recall": 0.9409448818897638,
+         "support": 508
+        }
+       },
+       "confusion": [
+        [
+         194,
+         11
+        ],
+        [
+         30,
+         478
+        ]
+       ],
+       "pr_auc": 0.9953387477487239,
+       "roc_auc": 0.9880545419627424,
+       "ece": 0.1234,
+       "brier": 0.0861
+      },
+      "cv_fold_macro_f1": [
+       0.8932,
+       1.0,
+       1.0
+      ],
+      "cv_fold_best_thresholds": [
+       0.104,
+       0.49999999999999994,
+       0.49999999999999994
+      ],
+      "scored_folds": 3,
+      "fit_s": 0.65
+     },
+     {
+      "model": "linear_svm",
+      "params": {
+       "C": 0.001,
+       "class_weight": "balanced"
+      },
+      "cv": {
+       "threshold": 0.482,
+       "macro_f1": 0.8982624433936051,
+       "balanced_accuracy": 0.8827971960821971,
+       "per_class": {
+        "neg": {
+         "precision": 0.9157303370786517,
+         "recall": 0.7951219512195122,
+         "support": 205
+        },
+        "pos": {
+         "precision": 0.9214953271028037,
+         "recall": 0.9704724409448819,
+         "support": 508
+        }
+       },
+       "confusion": [
+        [
+         163,
+         42
+        ],
+        [
+         15,
+         493
+        ]
+       ],
+       "pr_auc": 0.9917161659927343,
+       "roc_auc": 0.9789226041866719
+      },
+      "cv_fold_macro_f1": [
+       0.8419,
+       0.9494,
+       0.8019
+      ],
+      "cv_fold_best_thresholds": [
+       0.49999999999999994,
+       0.356,
+       0.37399999999999994
+      ],
+      "scored_folds": 3,
+      "fit_s": 0.62
+     },
+     {
+      "model": "linear_svm",
+      "params": {
+       "C": 0.01,
+       "class_weight": "balanced"
+      },
+      "cv": {
+       "threshold": 0.491,
+       "macro_f1": 0.9072081916291176,
+       "balanced_accuracy": 0.8983723833301325,
+       "per_class": {
+        "neg": {
+         "precision": 0.9,
+         "recall": 0.8341463414634146,
+         "support": 205
+        },
+        "pos": {
+         "precision": 0.9349904397705545,
+         "recall": 0.9625984251968503,
+         "support": 508
+        }
+       },
+       "confusion": [
+        [
+         171,
+         34
+        ],
+        [
+         19,
+         489
+        ]
+       ],
+       "pr_auc": 0.9926387545608873,
+       "roc_auc": 0.9810831572882659
+      },
+      "cv_fold_macro_f1": [
+       0.8691,
+       0.9229,
+       0.698
+      ],
+      "cv_fold_best_thresholds": [
+       0.49099999999999994,
+       0.38299999999999995,
+       0.32899999999999996
+      ],
+      "scored_folds": 3,
+      "fit_s": 0.69
+     },
+     {
+      "model": "linear_svm",
+      "params": {
+       "C": 0.1,
+       "class_weight": "balanced"
+      },
+      "cv": {
+       "threshold": 0.5,
+       "macro_f1": 0.9072081916291176,
+       "balanced_accuracy": 0.8983723833301325,
+       "per_class": {
+        "neg": {
+         "precision": 0.9,
+         "recall": 0.8341463414634146,
+         "support": 205
+        },
+        "pos": {
+         "precision": 0.9349904397705545,
+         "recall": 0.9625984251968503,
+         "support": 508
+        }
+       },
+       "confusion": [
+        [
+         171,
+         34
+        ],
+        [
+         19,
+         489
+        ]
+       ],
+       "pr_auc": 0.9923974732305831,
+       "roc_auc": 0.9803245630881506
+      },
+      "cv_fold_macro_f1": [
+       0.8691,
+       0.9229,
+       0.698
+      ],
+      "cv_fold_best_thresholds": [
+       0.49999999999999994,
+       0.31999999999999995,
+       0.302
+      ],
+      "scored_folds": 3,
+      "fit_s": 0.71
+     },
+     {
+      "model": "mlp",
+      "params": {
+       "hidden": 64,
+       "weight_decay": 0.001,
+       "dropout": 0.3
+      },
+      "cv": {
+       "threshold": 0.347,
+       "macro_f1": 0.9256335062786676,
+       "balanced_accuracy": 0.9213078548108316,
+       "per_class": {
+        "neg": {
+         "precision": 0.9090909090909091,
+         "recall": 0.8780487804878049,
+         "support": 205
+        },
+        "pos": {
+         "precision": 0.9514563106796117,
+         "recall": 0.9645669291338582,
+         "support": 508
+        }
+       },
+       "confusion": [
+        [
+         180,
+         25
+        ],
+        [
+         18,
+         490
+        ]
+       ],
+       "pr_auc": 0.995034359964158,
+       "roc_auc": 0.9872383330132515,
+       "ece": 0.0326,
+       "brier": 0.047
+      },
+      "cv_fold_macro_f1": [
+       0.8802,
+       1.0,
+       0.9651
+      ],
+      "cv_fold_best_thresholds": [
+       0.347,
+       0.49999999999999994,
+       0.284
+      ],
+      "scored_folds": 3,
+      "fit_s": 5.09
+     },
+     {
+      "model": "mlp",
+      "params": {
+       "hidden": 256,
+       "weight_decay": 0.001,
+       "dropout": 0.3
+      },
+      "cv": {
+       "threshold": 0.473,
+       "macro_f1": 0.9230879867678257,
+       "balanced_accuracy": 0.9237036681390436,
+       "per_class": {
+        "neg": {
+         "precision": 0.8883495145631068,
+         "recall": 0.8926829268292683,
+         "support": 205
+        },
+        "pos": {
+         "precision": 0.9566074950690335,
+         "recall": 0.9547244094488189,
+         "support": 508
+        }
+       },
+       "confusion": [
+        [
+         183,
+         22
+        ],
+        [
+         23,
+         485
+        ]
+       ],
+       "pr_auc": 0.994874334757695,
+       "roc_auc": 0.9867678125600154,
+       "ece": 0.0385,
+       "brier": 0.0503
+      },
+      "cv_fold_macro_f1": [
+       0.8757,
+       1.0,
+       1.0
+      ],
+      "cv_fold_best_thresholds": [
+       0.473,
+       0.49999999999999994,
+       0.49999999999999994
+      ],
+      "scored_folds": 3,
+      "fit_s": 7.78
+     }
+    ],
+    "selected": {
+     "model": "logreg",
+     "params": {
+      "C": 1.0,
+      "class_weight": "balanced"
+     },
+     "threshold": 0.176,
+     "cv_possible": true,
+     "criterion": "grouped-CV PR-AUC on train; ties within 0.005 -> simplest model; threshold = max-F1 on out-of-fold scores within [0.05, 0.95]"
+    },
+    "selected_cv_ci": {
+     "macro_f1": {
+      "ci95": [
+       0.9068,
+       1.0
+      ],
+      "std": 0.036,
+      "groups": 10,
+      "replicates": 1944
+     },
+     "pr_auc": {
+      "ci95": [
+       0.9952,
+       1.0
+      ],
+      "std": 0.0021,
+      "groups": 10,
+      "replicates": 1944
+     }
+    },
+    "val": {
+     "threshold": 0.176,
+     "macro_f1": 0.8201307189542484,
+     "balanced_accuracy": 0.8197577276524646,
+     "per_class": {
+      "neg": {
+       "precision": 0.8198198198198198,
+       "recall": 0.7982456140350878,
+       "support": 114
+      },
+      "pos": {
+       "precision": 0.8217054263565892,
+       "recall": 0.8412698412698413,
+       "support": 126
+      }
+     },
+     "confusion": [
+      [
+       91,
+       23
+      ],
+      [
+       20,
+       106
+      ]
+     ],
+     "pr_auc": 0.9185930047972897,
+     "roc_auc": 0.8925786688944584,
+     "ece": 0.1207,
+     "brier": 0.1339,
+     "at_0.5": 0.8499895826099035
+    },
+    "val_groups_by_class": {
+     "0": 4,
+     "1": 3
+    },
+    "val_ci": {
+     "macro_f1": {
+      "ci95": [
+       0.4762,
+       0.8469
+      ],
+      "std": 0.0915,
+      "groups": 4,
+      "replicates": 1994
+     },
+     "pr_auc": {
+      "ci95": [
+       0.33,
+       0.9561
+      ],
+      "std": 0.139,
+      "groups": 4,
+      "replicates": 1994
+     }
+    },
+    "note": null,
+    "layer": "pooler",
+    "elapsed_s": 27.2,
+    "run_id": "20261201T121701Z_p4a_ast_srkw_detection_92a400",
+    "error_analysis": {
+     "false_negatives": 20,
+     "false_positives": 23,
+     "fn_rate_by_overlap": {
+      "overlap<1s": {
+       "positives": 4,
+       "missed": 0
+      },
+      "overlap1-2s": {
+       "positives": 57,
+       "missed": 11
+      },
+      "overlap>=2s": {
+       "positives": 65,
+       "missed": 9
+      }
+     },
+     "fn_rate_by_event_coverage": {
+      "partial_event(<1)": 1,
+      "full_event": 19
+     },
+     "errors_by_recording": {
+      "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562337136_0019": {
+       "errors": 8,
+       "windows": 11
+      },
+      "orcasound_podcast:OrcasoundLab09272017_Test/OS_9_27_2017_10_28_00__0001": {
+       "errors": 6,
+       "windows": 11
+      },
+      "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562337136_001b": {
+       "errors": 5,
+       "windows": 11
+      },
+      "orcasound_podcast:OrcasoundLab09272017_Test/OS_9_27_2017_08_14_00__0001": {
+       "errors": 4,
+       "windows": 11
+      },
+      "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562337136_0006": {
+       "errors": 3,
+       "windows": 11
+      },
+      "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562337136_0010": {
+       "errors": 3,
+       "windows": 11
+      },
+      "orcasound_podcast:OrcasoundLab09272017_Test/OS_9_27_2017_08_30_00__0002": {
+       "errors": 3,
+       "windows": 11
+      },
+      "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562337136_000b": {
+       "errors": 2,
+       "windows": 11
+      },
+      "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562337136_000d": {
+       "errors": 2,
+       "windows": 11
+      },
+      "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562337136_0012": {
+       "errors": 2,
+       "windows": 11
+      }
+     }
+    }
+   },
+   "call_species": {
+    "train_windows": 1120,
+    "train_groups": 4,
+    "val_windows": 145,
+    "val_groups": 4,
+    "class_counts_train": {
+     "baleen_whale": 747,
+     "toothed_whale": 373
+    },
+    "class_counts_val": {
+     "baleen_whale": 19,
+     "toothed_whale": 126
+    },
+    "train_groups_by_class": {
+     "neg": 3,
+     "pos": 1
+    },
+    "fold_composition": [
+     {
+      "heldout_groups": 1,
+      "heldout_windows": 747,
+      "heldout_classes": {
+       "0": 0,
+       "1": 747
+      },
+      "heldout_groups_by_class": {
+       "0": 0,
+       "1": 1
+      }
+     },
+     {
+      "heldout_groups": 1,
+      "heldout_windows": 346,
+      "heldout_classes": {
+       "0": 346,
+       "1": 0
+      },
+      "heldout_groups_by_class": {
+       "0": 1,
+       "1": 0
+      }
+     },
+     {
+      "heldout_groups": 1,
+      "heldout_windows": 16,
+      "heldout_classes": {
+       "0": 16,
+       "1": 0
+      },
+      "heldout_groups_by_class": {
+       "0": 1,
+       "1": 0
+      }
+     },
+     {
+      "heldout_groups": 1,
+      "heldout_windows": 11,
+      "heldout_classes": {
+       "0": 11,
+       "1": 0
+      },
+      "heldout_groups_by_class": {
+       "0": 1,
+       "1": 0
+      }
+     }
+    ],
+    "candidates": [
+     {
+      "model": "logreg",
+      "params": {
+       "C": 0.01,
+       "class_weight": "balanced"
+      },
+      "cv": null,
+      "reason": "no grouped fold could be scored (a class occurs in too few groups)"
+     },
+     {
+      "model": "logreg",
+      "params": {
+       "C": 0.01,
+       "class_weight": "none"
+      },
+      "cv": null,
+      "reason": "no grouped fold could be scored (a class occurs in too few groups)"
+     },
+     {
+      "model": "logreg",
+      "params": {
+       "C": 0.1,
+       "class_weight": "balanced"
+      },
+      "cv": null,
+      "reason": "no grouped fold could be scored (a class occurs in too few groups)"
+     },
+     {
+      "model": "logreg",
+      "params": {
+       "C": 0.1,
+       "class_weight": "none"
+      },
+      "cv": null,
+      "reason": "no grouped fold could be scored (a class occurs in too few groups)"
+     },
+     {
+      "model": "logreg",
+      "params": {
+       "C": 1.0,
+       "class_weight": "balanced"
+      },
+      "cv": null,
+      "reason": "no grouped fold could be scored (a class occurs in too few groups)"
+     },
+     {
+      "model": "logreg",
+      "params": {
+       "C": 1.0,
+       "class_weight": "none"
+      },
+      "cv": null,
+      "reason": "no grouped fold could be scored (a class occurs in too few groups)"
+     },
+     {
+      "model": "linear_svm",
+      "params": {
+       "C": 0.001,
+       "class_weight": "balanced"
+      },
+      "cv": null,
+      "reason": "no grouped fold could be scored (a class occurs in too few groups)"
+     },
+     {
+      "model": "linear_svm",
+      "params": {
+       "C": 0.01,
+       "class_weight": "balanced"
+      },
+      "cv": null,
+      "reason": "no grouped fold could be scored (a class occurs in too few groups)"
+     },
+     {
+      "model": "linear_svm",
+      "params": {
+       "C": 0.1,
+       "class_weight": "balanced"
+      },
+      "cv": null,
+      "reason": "no grouped fold could be scored (a class occurs in too few groups)"
+     },
+     {
+      "model": "mlp",
+      "params": {
+       "hidden": 64,
+       "weight_decay": 0.001,
+       "dropout": 0.3
+      },
+      "cv": null,
+      "reason": "no grouped fold could be scored (a class occurs in too few groups)"
+     },
+     {
+      "model": "mlp",
+      "params": {
+       "hidden": 256,
+       "weight_decay": 0.001,
+       "dropout": 0.3
+      },
+      "cv": null,
+      "reason": "no grouped fold could be scored (a class occurs in too few groups)"
+     }
+    ],
+    "selected": {
+     "model": "logreg",
+     "params": {
+      "C": 0.1,
+      "class_weight": "balanced"
+     },
+     "threshold": 0.5,
+     "cv_possible": false,
+     "criterion": "pre-registered default (grouped CV impossible); threshold fixed at 0.5"
+    },
+    "val": {
+     "threshold": 0.5,
+     "macro_f1": 0.9187675070028011,
+     "balanced_accuracy": 0.8907685881370092,
+     "per_class": {
+      "neg": {
+       "precision": 0.9689922480620154,
+       "recall": 0.9920634920634921,
+       "support": 126
+      },
+      "pos": {
+       "precision": 0.9375,
+       "recall": 0.7894736842105263,
+       "support": 19
+      }
+     },
+     "confusion": [
+      [
+       125,
+       1
+      ],
+      [
+       4,
+       15
+      ]
+     ],
+     "pr_auc": 0.9437017967624375,
+     "roc_auc": 0.9895572263993316,
+     "ece": 0.0585,
+     "brier": 0.0293,
+     "at_0.5": 0.9187675070028011
+    },
+    "val_groups_by_class": {
+     "0": 3,
+     "1": 1
+    },
+    "val_ci": {
+     "macro_f1": {
+      "ci95": null,
+      "reason": "a class has 1 val group(s): a group-level interval is not estimable"
+     },
+     "pr_auc": {
+      "ci95": null,
+      "reason": "a class has 1 val group(s): a group-level interval is not estimable"
+     }
+    },
+    "note": "only 1 humpback recording group (one day) in train: grouped CV cannot hold out humpback groups, so CV folds are SRKW-group folds with the single humpback day always in training or in one fold; model selection for humpback is unreliable. Val = 1 humpback day.",
+    "layer": "pooler",
+    "elapsed_s": 13.1,
+    "run_id": "20261201T121728Z_p4a_ast_call_species_7da7b8",
+    "error_analysis": {
+     "false_negatives": 4,
+     "false_positives": 1,
+     "fn_rate_by_overlap": {
+      "overlap<1s": {
+       "positives": 2,
+       "missed": 0
+      },
+      "overlap1-2s": {
+       "positives": 10,
+       "missed": 4
+      },
+      "overlap>=2s": {
+       "positives": 7,
+       "missed": 0
+      }
+     },
+     "fn_rate_by_event_coverage": {
+      "partial_event(<1)": 2,
+      "full_event": 2
+     },
+     "errors_by_recording": {
+      "orcasound_humpback:OS_10_03_2021_19_34_00_": {
+       "errors": 4,
+       "windows": 19
+      },
+      "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562337136_0013": {
+       "errors": 1,
+       "windows": 1
+      }
+     }
+    }
+   },
+   "vessel_recording": {
+    "train_windows": 54,
+    "train_groups": 22,
+    "val_windows": 26,
+    "val_groups": 7,
+    "class_counts_train": {
+     "other": 42,
+     "vessel": 12
+    },
+    "class_counts_val": {
+     "other": 23,
+     "vessel": 3
+    },
+    "train_groups_by_class": {
+     "neg": 11,
+     "pos": 11
+    },
+    "fold_composition": [
+     {
+      "heldout_groups": 3,
+      "heldout_windows": 28,
+      "heldout_classes": {
+       "0": 26,
+       "1": 2
+      },
+      "heldout_groups_by_class": {
+       "0": 1,
+       "1": 2
+      }
+     },
+     {
+      "heldout_groups": 3,
+      "heldout_windows": 7,
+      "heldout_classes": {
+       "0": 5,
+       "1": 2
+      },
+      "heldout_groups_by_class": {
+       "0": 1,
+       "1": 2
+      }
+     },
+     {
+      "heldout_groups": 5,
+      "heldout_windows": 6,
+      "heldout_classes": {
+       "0": 4,
+       "1": 2
+      },
+      "heldout_groups_by_class": {
+       "0": 3,
+       "1": 2
+      }
+     },
+     {
+      "heldout_groups": 6,
+      "heldout_windows": 7,
+      "heldout_classes": {
+       "0": 4,
+       "1": 3
+      },
+      "heldout_groups_by_class": {
+       "0": 4,
+       "1": 2
+      }
+     },
+     {
+      "heldout_groups": 5,
+      "heldout_windows": 6,
+      "heldout_classes": {
+       "0": 3,
+       "1": 3
+      },
+      "heldout_groups_by_class": {
+       "0": 2,
+       "1": 3
+      }
+     }
+    ],
+    "candidates": [
+     {
+      "model": "logreg",
+      "params": {
+       "C": 0.01,
+       "class_weight": "balanced"
+      },
+      "cv": {
+       "threshold": 0.689,
+       "macro_f1": 0.972378516624041,
+       "balanced_accuracy": 0.9583333333333333,
+       "per_class": {
+        "neg": {
+         "precision": 0.9767441860465116,
+         "recall": 1.0,
+         "support": 42
+        },
+        "pos": {
+         "precision": 1.0,
+         "recall": 0.9166666666666666,
+         "support": 12
+        }
+       },
+       "confusion": [
+        [
+         42,
+         0
+        ],
+        [
+         1,
+         11
+        ]
+       ],
+       "pr_auc": 0.9384057971014493,
+       "roc_auc": 0.9325396825396826,
+       "ece": 0.2353,
+       "brier": 0.107
+      },
+      "cv_fold_macro_f1": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       0.8286
+      ],
+      "cv_fold_best_thresholds": [
+       0.689,
+       0.49999999999999994,
+       0.49999999999999994,
+       0.59,
+       0.14
+      ],
+      "scored_folds": 5,
+      "fit_s": 0.82
+     },
+     {
+      "model": "logreg",
+      "params": {
+       "C": 0.01,
+       "class_weight": "none"
+      },
+      "cv": {
+       "threshold": 0.617,
+       "macro_f1": 0.972378516624041,
+       "balanced_accuracy": 0.9583333333333333,
+       "per_class": {
+        "neg": {
+         "precision": 0.9767441860465116,
+         "recall": 1.0,
+         "support": 42
+        },
+        "pos": {
+         "precision": 1.0,
+         "recall": 0.9166666666666666,
+         "support": 12
+        }
+       },
+       "confusion": [
+        [
+         42,
+         0
+        ],
+        [
+         1,
+         11
+        ]
+       ],
+       "pr_auc": 0.9384057971014493,
+       "roc_auc": 0.9325396825396826,
+       "ece": 0.2004,
+       "brier": 0.0786
+      },
+      "cv_fold_macro_f1": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       0.8286
+      ],
+      "cv_fold_best_thresholds": [
+       0.617,
+       0.49999999999999994,
+       0.49999999999999994,
+       0.49999999999999994,
+       0.077
+      ],
+      "scored_folds": 5,
+      "fit_s": 0.85
+     },
+     {
+      "model": "logreg",
+      "params": {
+       "C": 0.1,
+       "class_weight": "balanced"
+      },
+      "cv": {
+       "threshold": 0.869,
+       "macro_f1": 0.972378516624041,
+       "balanced_accuracy": 0.9583333333333333,
+       "per_class": {
+        "neg": {
+         "precision": 0.9767441860465116,
+         "recall": 1.0,
+         "support": 42
+        },
+        "pos": {
+         "precision": 1.0,
+         "recall": 0.9166666666666666,
+         "support": 12
+        }
+       },
+       "confusion": [
+        [
+         42,
+         0
+        ],
+        [
+         1,
+         11
+        ]
+       ],
+       "pr_auc": 0.938888888888889,
+       "roc_auc": 0.9345238095238095,
+       "ece": 0.1905,
+       "brier": 0.1036
+      },
+      "cv_fold_macro_f1": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       0.8286
+      ],
+      "cv_fold_best_thresholds": [
+       0.869,
+       0.49999999999999994,
+       0.49999999999999994,
+       0.49999999999999994,
+       0.05
+      ],
+      "scored_folds": 5,
+      "fit_s": 0.83
+     },
+     {
+      "model": "logreg",
+      "params": {
+       "C": 0.1,
+       "class_weight": "none"
+      },
+      "cv": {
+       "threshold": 0.842,
+       "macro_f1": 0.972378516624041,
+       "balanced_accuracy": 0.9583333333333333,
+       "per_class": {
+        "neg": {
+         "precision": 0.9767441860465116,
+         "recall": 1.0,
+         "support": 42
+        },
+        "pos": {
+         "precision": 1.0,
+         "recall": 0.9166666666666666,
+         "support": 12
+        }
+       },
+       "confusion": [
+        [
+         42,
+         0
+        ],
+        [
+         1,
+         11
+        ]
+       ],
+       "pr_auc": 0.9384057971014493,
+       "roc_auc": 0.9325396825396826,
+       "ece": 0.1599,
+       "brier": 0.0842
+      },
+      "cv_fold_macro_f1": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       0.8286
+      ],
+      "cv_fold_best_thresholds": [
+       0.842,
+       0.49999999999999994,
+       0.49999999999999994,
+       0.49999999999999994,
+       0.49999999999999994
+      ],
+      "scored_folds": 5,
+      "fit_s": 0.82
+     },
+     {
+      "model": "logreg",
+      "params": {
+       "C": 1.0,
+       "class_weight": "balanced"
+      },
+      "cv": {
+       "threshold": 0.95,
+       "macro_f1": 0.972378516624041,
+       "balanced_accuracy": 0.9583333333333333,
+       "per_class": {
+        "neg": {
+         "precision": 0.9767441860465116,
+         "recall": 1.0,
+         "support": 42
+        },
+        "pos": {
+         "precision": 1.0,
+         "recall": 0.9166666666666666,
+         "support": 12
+        }
+       },
+       "confusion": [
+        [
+         42,
+         0
+        ],
+        [
+         1,
+         11
+        ]
+       ],
+       "pr_auc": 0.9393939393939396,
+       "roc_auc": 0.9365079365079365,
+       "ece": 0.1588,
+       "brier": 0.1066
+      },
+      "cv_fold_macro_f1": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       0.8286
+      ],
+      "cv_fold_best_thresholds": [
+       0.95,
+       0.49999999999999994,
+       0.49999999999999994,
+       0.49999999999999994,
+       0.49999999999999994
+      ],
+      "scored_folds": 5,
+      "fit_s": 0.83
+     },
+     {
+      "model": "logreg",
+      "params": {
+       "C": 1.0,
+       "class_weight": "none"
+      },
+      "cv": {
+       "threshold": 0.941,
+       "macro_f1": 0.972378516624041,
+       "balanced_accuracy": 0.9583333333333333,
+       "per_class": {
+        "neg": {
+         "precision": 0.9767441860465116,
+         "recall": 1.0,
+         "support": 42
+        },
+        "pos": {
+         "precision": 1.0,
+         "recall": 0.9166666666666666,
+         "support": 12
+        }
+       },
+       "confusion": [
+        [
+         42,
+         0
+        ],
+        [
+         1,
+         11
+        ]
+       ],
+       "pr_auc": 0.938888888888889,
+       "roc_auc": 0.9345238095238095,
+       "ece": 0.1394,
+       "brier": 0.0915
+      },
+      "cv_fold_macro_f1": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       0.8286
+      ],
+      "cv_fold_best_thresholds": [
+       0.941,
+       0.49999999999999994,
+       0.49999999999999994,
+       0.49999999999999994,
+       0.49999999999999994
+      ],
+      "scored_folds": 5,
+      "fit_s": 0.82
+     },
+     {
+      "model": "linear_svm",
+      "params": {
+       "C": 0.001,
+       "class_weight": "balanced"
+      },
+      "cv": {
+       "threshold": 0.608,
+       "macro_f1": 0.972378516624041,
+       "balanced_accuracy": 0.9583333333333333,
+       "per_class": {
+        "neg": {
+         "precision": 0.9767441860465116,
+         "recall": 1.0,
+         "support": 42
+        },
+        "pos": {
+         "precision": 1.0,
+         "recall": 0.9166666666666666,
+         "support": 12
+        }
+       },
+       "confusion": [
+        [
+         42,
+         0
+        ],
+        [
+         1,
+         11
+        ]
+       ],
+       "pr_auc": 0.9444444444444445,
+       "roc_auc": 0.9523809523809523
+      },
+      "cv_fold_macro_f1": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       0.8286
+      ],
+      "cv_fold_best_thresholds": [
+       0.608,
+       0.518,
+       0.5449999999999999,
+       0.608,
+       0.473
+      ],
+      "scored_folds": 5,
+      "fit_s": 0.81
+     },
+     {
+      "model": "linear_svm",
+      "params": {
+       "C": 0.01,
+       "class_weight": "balanced"
+      },
+      "cv": {
+       "threshold": 0.68,
+       "macro_f1": 0.972378516624041,
+       "balanced_accuracy": 0.9583333333333333,
+       "per_class": {
+        "neg": {
+         "precision": 0.9767441860465116,
+         "recall": 1.0,
+         "support": 42
+        },
+        "pos": {
+         "precision": 1.0,
+         "recall": 0.9166666666666666,
+         "support": 12
+        }
+       },
+       "confusion": [
+        [
+         42,
+         0
+        ],
+        [
+         1,
+         11
+        ]
+       ],
+       "pr_auc": 0.9444444444444445,
+       "roc_auc": 0.9523809523809523
+      },
+      "cv_fold_macro_f1": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       0.8286
+      ],
+      "cv_fold_best_thresholds": [
+       0.68,
+       0.49999999999999994,
+       0.581,
+       0.5630000000000001,
+       0.44599999999999995
+      ],
+      "scored_folds": 5,
+      "fit_s": 0.8
+     },
+     {
+      "model": "linear_svm",
+      "params": {
+       "C": 0.1,
+       "class_weight": "balanced"
+      },
+      "cv": {
+       "threshold": 0.689,
+       "macro_f1": 0.972378516624041,
+       "balanced_accuracy": 0.9583333333333333,
+       "per_class": {
+        "neg": {
+         "precision": 0.9767441860465116,
+         "recall": 1.0,
+         "support": 42
+        },
+        "pos": {
+         "precision": 1.0,
+         "recall": 0.9166666666666666,
+         "support": 12
+        }
+       },
+       "confusion": [
+        [
+         42,
+         0
+        ],
+        [
+         1,
+         11
+        ]
+       ],
+       "pr_auc": 0.9436936936936938,
+       "roc_auc": 0.9503968253968254
+      },
+      "cv_fold_macro_f1": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       0.8286
+      ],
+      "cv_fold_best_thresholds": [
+       0.689,
+       0.49999999999999994,
+       0.572,
+       0.536,
+       0.42799999999999994
+      ],
+      "scored_folds": 5,
+      "fit_s": 0.8
+     },
+     {
+      "model": "mlp",
+      "params": {
+       "hidden": 64,
+       "weight_decay": 0.001,
+       "dropout": 0.3
+      },
+      "cv": {
+       "threshold": 0.887,
+       "macro_f1": 0.8553571428571429,
+       "balanced_accuracy": 0.8988095238095237,
+       "per_class": {
+        "neg": {
+         "precision": 0.9736842105263158,
+         "recall": 0.8809523809523809,
+         "support": 42
+        },
+        "pos": {
+         "precision": 0.6875,
+         "recall": 0.9166666666666666,
+         "support": 12
+        }
+       },
+       "confusion": [
+        [
+         37,
+         5
+        ],
+        [
+         1,
+         11
+        ]
+       ],
+       "pr_auc": 0.9436936936936938,
+       "roc_auc": 0.9503968253968254,
+       "ece": 0.2453,
+       "brier": 0.2008
+      },
+      "cv_fold_macro_f1": [
+       0.669,
+       1.0,
+       1.0,
+       1.0,
+       0.8286
+      ],
+      "cv_fold_best_thresholds": [
+       0.887,
+       0.49999999999999994,
+       0.49999999999999994,
+       0.49999999999999994,
+       0.068
+      ],
+      "scored_folds": 5,
+      "fit_s": 1.37
+     },
+     {
+      "model": "mlp",
+      "params": {
+       "hidden": 256,
+       "weight_decay": 0.001,
+       "dropout": 0.3
+      },
+      "cv": {
+       "threshold": 0.95,
+       "macro_f1": 0.8553571428571429,
+       "balanced_accuracy": 0.8988095238095237,
+       "per_class": {
+        "neg": {
+         "precision": 0.9736842105263158,
+         "recall": 0.8809523809523809,
+         "support": 42
+        },
+        "pos": {
+         "precision": 0.6875,
+         "recall": 0.9166666666666666,
+         "support": 12
+        }
+       },
+       "confusion": [
+        [
+         37,
+         5
+        ],
+        [
+         1,
+         11
+        ]
+       ],
+       "pr_auc": 0.9429824561403508,
+       "roc_auc": 0.9484126984126984,
+       "ece": 0.2228,
+       "brier": 0.1846
+      },
+      "cv_fold_macro_f1": [
+       0.669,
+       1.0,
+       1.0,
+       1.0,
+       0.8286
+      ],
+      "cv_fold_best_thresholds": [
+       0.95,
+       0.49999999999999994,
+       0.49999999999999994,
+       0.509,
+       0.49999999999999994
+      ],
+      "scored_folds": 5,
+      "fit_s": 1.47
+     }
+    ],
+    "selected": {
+     "model": "linear_svm",
+     "params": {
+      "C": 0.001,
+      "class_weight": "balanced"
+     },
+     "threshold": 0.608,
+     "cv_possible": true,
+     "criterion": "grouped-CV PR-AUC on train; ties within 0.005 -> simplest model; threshold = max-F1 on out-of-fold scores within [0.05, 0.95]"
+    },
+    "selected_cv_ci": {
+     "macro_f1": {
+      "ci95": [
+       0.8844,
+       1.0
+      ],
+      "std": 0.0336,
+      "groups": 22,
+      "replicates": 2000
+     },
+     "pr_auc": {
+      "ci95": [
+       0.8088,
+       1.0
+      ],
+      "std": 0.0565,
+      "groups": 22,
+      "replicates": 2000
+     }
+    },
+    "val": {
+     "threshold": 0.608,
+     "macro_f1": 0.9174603174603174,
+     "balanced_accuracy": 0.9782608695652174,
+     "per_class": {
+      "neg": {
+       "precision": 1.0,
+       "recall": 0.9565217391304348,
+       "support": 23
+      },
+      "pos": {
+       "precision": 0.75,
+       "recall": 1.0,
+       "support": 3
+      }
+     },
+     "confusion": [
+      [
+       22,
+       1
+      ],
+      [
+       0,
+       3
+      ]
+     ],
+     "pr_auc": 0.8055555555555556,
+     "roc_auc": 0.9710144927536232,
+     "at_0.5": 0.7984496124031008
+    },
+    "val_groups_by_class": {
+     "0": 5,
+     "1": 2
+    },
+    "val_ci": {
+     "macro_f1": {
+      "ci95": [
+       0.6634,
+       1.0
+      ],
+      "std": 0.1034,
+      "groups": 7,
+      "replicates": 1796
+     },
+     "pr_auc": {
+      "ci95": [
+       0.4167,
+       1.0
+      ],
+      "std": 0.1822,
+      "groups": 7,
+      "replicates": 1796
+     }
+    },
+    "note": null,
+    "layer": "pooler",
+    "elapsed_s": 17.9,
+    "run_id": "20261201T121741Z_p4a_ast_vessel_recording_4d0f6f",
+    "error_analysis": {
+     "false_negatives": 0,
+     "false_positives": 1,
+     "errors": [
+      "orcasound_podcast:OrcasoundLab09272017_Test/OS_9_27_2017_10_28_00__0001"
+     ]
+    }
+   }
+  },
+  "panns_cnn14": {
+   "srkw_detection": {
+    "train_windows": 1478,
+    "train_groups": 10,
+    "val_windows": 509,
+    "val_groups": 4,
+    "class_counts_train": {
+     "no_toothed_whale": 598,
+     "toothed_whale": 880
+    },
+    "class_counts_val": {
+     "no_toothed_whale": 304,
+     "toothed_whale": 205
+    },
+    "train_groups_by_class": {
+     "neg": 10,
+     "pos": 3
+    },
+    "fold_composition": [
+     {
+      "heldout_groups": 1,
+      "heldout_windows": 1217,
+      "heldout_classes": {
+       "0": 383,
+       "1": 834
+      },
+      "heldout_groups_by_class": {
+       "0": 1,
+       "1": 1
+      }
+     },
+     {
+      "heldout_groups": 2,
+      "heldout_windows": 71,
+      "heldout_classes": {
+       "0": 53,
+       "1": 18
+      },
+      "heldout_groups_by_class": {
+       "0": 2,
+       "1": 1
+      }
+     },
+     {
+      "heldout_groups": 3,
+      "heldout_windows": 94,
+      "heldout_classes": {
+       "0": 66,
+       "1": 28
+      },
+      "heldout_groups_by_class": {
+       "0": 3,
+       "1": 1
+      }
+     },
+     {
+      "heldout_groups": 2,
+      "heldout_windows": 48,
+      "heldout_classes": {
+       "0": 48,
+       "1": 0
+      },
+      "heldout_groups_by_class": {
+       "0": 2,
+       "1": 0
+      }
+     },
+     {
+      "heldout_groups": 2,
+      "heldout_windows": 48,
+      "heldout_classes": {
+       "0": 48,
+       "1": 0
+      },
+      "heldout_groups_by_class": {
+       "0": 2,
+       "1": 0
+      }
+     }
+    ],
+    "candidates": [
+     {
+      "model": "logreg",
+      "params": {
+       "C": 0.01,
+       "class_weight": "balanced"
+      },
+      "cv": {
+       "threshold": 0.158,
+       "macro_f1": 0.8140856311294443,
+       "balanced_accuracy": 0.8101740650653694,
+       "per_class": {
+        "neg": {
+         "precision": 0.8069216757741348,
+         "recall": 0.7408026755852842,
+         "support": 598
+        },
+        "pos": {
+         "precision": 0.8331539289558665,
+         "recall": 0.8795454545454545,
+         "support": 880
+        }
+       },
+       "confusion": [
+        [
+         443,
+         155
+        ],
+        [
+         106,
+         774
+        ]
+       ],
+       "pr_auc": 0.927065493131813,
+       "roc_auc": 0.8936435846761934,
+       "ece": 0.1204,
+       "brier": 0.1534
+      },
+      "cv_fold_macro_f1": [
+       0.7675,
+       0.9227,
+       0.7873
+      ],
+      "cv_fold_best_thresholds": [
+       0.15799999999999997,
+       0.131,
+       0.9319999999999999
+      ],
+      "scored_folds": 3,
+      "fit_s": 0.8
+     },
+     {
+      "model": "logreg",
+      "params": {
+       "C": 0.01,
+       "class_weight": "none"
+      },
+      "cv": {
+       "threshold": 0.086,
+       "macro_f1": 0.804126683175979,
+       "balanced_accuracy": 0.799572438431134,
+       "per_class": {
+        "neg": {
+         "precision": 0.8011152416356877,
+         "recall": 0.7207357859531772,
+         "support": 598
+        },
+        "pos": {
+         "precision": 0.8223404255319149,
+         "recall": 0.8784090909090909,
+         "support": 880
+        }
+       },
+       "confusion": [
+        [
+         431,
+         167
+        ],
+        [
+         107,
+         773
+        ]
+       ],
+       "pr_auc": 0.9238739213969833,
+       "roc_auc": 0.8873574794770449,
+       "ece": 0.1577,
+       "brier": 0.1768
+      },
+      "cv_fold_macro_f1": [
+       0.7697,
+       0.9256,
+       0.6479
+      ],
+      "cv_fold_best_thresholds": [
+       0.086,
+       0.05,
+       0.95
+      ],
+      "scored_folds": 3,
+      "fit_s": 0.85
+     },
+     {
+      "model": "logreg",
+      "params": {
+       "C": 0.1,
+       "class_weight": "balanced"
+      },
+      "cv": {
+       "threshold": 0.104,
+       "macro_f1": 0.8095631588881826,
+       "balanced_accuracy": 0.8093151413803588,
+       "per_class": {
+        "neg": {
+         "precision": 0.7747899159663866,
+         "recall": 0.7709030100334449,
+         "support": 598
+        },
+        "pos": {
+         "precision": 0.8448471121177803,
+         "recall": 0.8477272727272728,
+         "support": 880
+        }
+       },
+       "confusion": [
+        [
+         461,
+         137
+        ],
+        [
+         134,
+         746
+        ]
+       ],
+       "pr_auc": 0.9235048716021982,
+       "roc_auc": 0.8860491410763149,
+       "ece": 0.1562,
+       "brier": 0.1723
+      },
+      "cv_fold_macro_f1": [
+       0.769,
+       0.9227,
+       0.757
+      ],
+      "cv_fold_best_thresholds": [
+       0.05,
+       0.068,
+       0.941
+      ],
+      "scored_folds": 3,
+      "fit_s": 0.89
+     },
+     {
+      "model": "logreg",
+      "params": {
+       "C": 0.1,
+       "class_weight": "none"
+      },
+      "cv": {
+       "threshold": 0.05,
+       "macro_f1": 0.799360250240432,
+       "balanced_accuracy": 0.7976417604134995,
+       "per_class": {
+        "neg": {
+         "precision": 0.7725694444444444,
+         "recall": 0.7441471571906354,
+         "support": 598
+        },
+        "pos": {
+         "precision": 0.8303769401330376,
+         "recall": 0.8511363636363637,
+         "support": 880
+        }
+       },
+       "confusion": [
+        [
+         445,
+         153
+        ],
+        [
+         131,
+         749
+        ]
+       ],
+       "pr_auc": 0.9204114388687037,
+       "roc_auc": 0.8813231605351173,
+       "ece": 0.1788,
+       "brier": 0.1893
+      },
+      "cv_fold_macro_f1": [
+       0.7684,
+       0.9256,
+       0.6266
+      ],
+      "cv_fold_best_thresholds": [
+       0.05,
+       0.49999999999999994,
+       0.9319999999999999
+      ],
+      "scored_folds": 3,
+      "fit_s": 0.87
+     },
+     {
+      "model": "logreg",
+      "params": {
+       "C": 1.0,
+       "class_weight": "balanced"
+      },
+      "cv": {
+       "threshold": 0.059,
+       "macro_f1": 0.7986193114724316,
+       "balanced_accuracy": 0.7999239890544239,
+       "per_class": {
+        "neg": {
+         "precision": 0.752442996742671,
+         "recall": 0.7725752508361204,
+         "support": 598
+        },
+        "pos": {
+         "precision": 0.8425925925925926,
+         "recall": 0.8272727272727273,
+         "support": 880
+        }
+       },
+       "confusion": [
+        [
+         462,
+         136
+        ],
+        [
+         152,
+         728
+        ]
+       ],
+       "pr_auc": 0.9146757386250416,
+       "roc_auc": 0.875889328063241,
+       "ece": 0.1753,
+       "brier": 0.1884
+      },
+      "cv_fold_macro_f1": [
+       0.755,
+       0.9227,
+       0.7671
+      ],
+      "cv_fold_best_thresholds": [
+       0.05,
+       0.49999999999999994,
+       0.887
+      ],
+      "scored_folds": 3,
+      "fit_s": 0.93
+     },
+     {
+      "model": "logreg",
+      "params": {
+       "C": 1.0,
+       "class_weight": "none"
+      },
+      "cv": {
+       "threshold": 0.05,
+       "macro_f1": 0.79402326212071,
+       "balanced_accuracy": 0.7969861660079052,
+       "per_class": {
+        "neg": {
+         "precision": 0.7381703470031545,
+         "recall": 0.782608695652174,
+         "support": 598
+        },
+        "pos": {
+         "precision": 0.8459715639810427,
+         "recall": 0.8113636363636364,
+         "support": 880
+        }
+       },
+       "confusion": [
+        [
+         468,
+         130
+        ],
+        [
+         166,
+         714
+        ]
+       ],
+       "pr_auc": 0.9156897842680062,
+       "roc_auc": 0.8758902782000608,
+       "ece": 0.1967,
+       "brier": 0.2012
+      },
+      "cv_fold_macro_f1": [
+       0.757,
+       0.9052,
+       0.7171
+      ],
+      "cv_fold_best_thresholds": [
+       0.05,
+       0.743,
+       0.95
+      ],
+      "scored_folds": 3,
+      "fit_s": 0.93
+     }
+    ],
+    "selected": {
+     "model": "logreg",
+     "params": {
+      "C": 0.01,
+      "class_weight": "balanced"
+     },
+     "threshold": 0.15799999999999997,
+     "cv_possible": true,
+     "criterion": "grouped-CV PR-AUC on train; ties within 0.005 -> simplest model; threshold = max-F1 on out-of-fold scores within [0.05, 0.95]"
+    },
+    "selected_cv_ci": {
+     "macro_f1": {
+      "ci95": [
+       0.7783,
+       0.9116
+      ],
+      "std": 0.0346,
+      "groups": 10,
+      "replicates": 1944
+     },
+     "pr_auc": {
+      "ci95": [
+       0.9171,
+       0.9779
+      ],
+      "std": 0.0172,
+      "groups": 10,
+      "replicates": 1944
+     }
+    },
+    "val": {
+     "threshold": 0.158,
+     "macro_f1": 0.750327011118378,
+     "balanced_accuracy": 0.7633745186136072,
+     "per_class": {
+      "neg": {
+       "precision": 0.8531746031746031,
+       "recall": 0.7072368421052632,
+       "support": 304
+      },
+      "pos": {
+       "precision": 0.6536964980544747,
+       "recall": 0.8195121951219512,
+       "support": 205
+      }
+     },
+     "confusion": [
+      [
+       215,
+       89
+      ],
+      [
+       37,
+       168
+      ]
+     ],
+     "pr_auc": 0.8512521253084598,
+     "roc_auc": 0.8551187419768935,
+     "ece": 0.0724,
+     "brier": 0.1432,
+     "at_0.5": 0.7778766931992738
+    },
+    "val_groups_by_class": {
+     "0": 4,
+     "1": 3
+    },
+    "val_ci": {
+     "macro_f1": {
+      "ci95": [
+       0.5877,
+       0.8799
+      ],
+      "std": 0.0656,
+      "groups": 4,
+      "replicates": 1994
+     },
+     "pr_auc": {
+      "ci95": [
+       0.2552,
+       0.9384
+      ],
+      "std": 0.1449,
+      "groups": 4,
+      "replicates": 1994
+     }
+    },
+    "note": null,
+    "layer": "pooled",
+    "elapsed_s": 14.2,
+    "run_id": "20261201T121800Z_p4a_panns_cnn14_srkw_detection_7e52bd",
+    "error_analysis": {
+     "false_negatives": 37,
+     "false_positives": 89,
+     "fn_rate_by_overlap": {
+      "overlap<1s": {
+       "positives": 24,
+       "missed": 10
+      },
+      "overlap1-2s": {
+       "positives": 110,
+       "missed": 15
+      },
+      "overlap>=2s": {
+       "positives": 71,
+       "missed": 12
+      }
+     },
+     "fn_rate_by_event_coverage": {
+      "partial_event(<1)": 19,
+      "full_event": 18
+     },
+     "errors_by_recording": {
+      "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562337136_000b": {
+       "errors": 13,
+       "windows": 24
+      },
+      "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562337136_0010": {
+       "errors": 12,
+       "windows": 24
+      },
+      "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562337136_000a": {
+       "errors": 11,
+       "windows": 24
+      },
+      "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562337136_000d": {
+       "errors": 10,
+       "windows": 23
+      },
+      "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562337136_0013": {
+       "errors": 10,
+       "windows": 23
+      },
+      "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562337136_001b": {
+       "errors": 10,
+       "windows": 24
+      },
+      "orcasound_podcast:OrcasoundLab09272017_Test/OS_9_27_2017_08_14_00__0001": {
+       "errors": 8,
+       "windows": 23
+      },
+      "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562337136_000c": {
+       "errors": 7,
+       "windows": 21
+      },
+      "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562337136_0019": {
+       "errors": 6,
+       "windows": 23
+      },
+      "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562337136_001a": {
+       "errors": 6,
+       "windows": 23
+      }
+     }
+    }
+   },
+   "call_species": {
+    "train_windows": 2023,
+    "train_groups": 4,
+    "val_windows": 236,
+    "val_groups": 4,
+    "class_counts_train": {
+     "baleen_whale": 1297,
+     "toothed_whale": 726
+    },
+    "class_counts_val": {
+     "baleen_whale": 31,
+     "toothed_whale": 205
+    },
+    "train_groups_by_class": {
+     "neg": 3,
+     "pos": 1
+    },
+    "fold_composition": [
+     {
+      "heldout_groups": 1,
+      "heldout_windows": 1297,
+      "heldout_classes": {
+       "0": 0,
+       "1": 1297
+      },
+      "heldout_groups_by_class": {
+       "0": 0,
+       "1": 1
+      }
+     },
+     {
+      "heldout_groups": 1,
+      "heldout_windows": 680,
+      "heldout_classes": {
+       "0": 680,
+       "1": 0
+      },
+      "heldout_groups_by_class": {
+       "0": 1,
+       "1": 0
+      }
+     },
+     {
+      "heldout_groups": 1,
+      "heldout_windows": 28,
+      "heldout_classes": {
+       "0": 28,
+       "1": 0
+      },
+      "heldout_groups_by_class": {
+       "0": 1,
+       "1": 0
+      }
+     },
+     {
+      "heldout_groups": 1,
+      "heldout_windows": 18,
+      "heldout_classes": {
+       "0": 18,
+       "1": 0
+      },
+      "heldout_groups_by_class": {
+       "0": 1,
+       "1": 0
+      }
+     }
+    ],
+    "candidates": [
+     {
+      "model": "logreg",
+      "params": {
+       "C": 0.01,
+       "class_weight": "balanced"
+      },
+      "cv": null,
+      "reason": "no grouped fold could be scored (a class occurs in too few groups)"
+     },
+     {
+      "model": "logreg",
+      "params": {
+       "C": 0.01,
+       "class_weight": "none"
+      },
+      "cv": null,
+      "reason": "no grouped fold could be scored (a class occurs in too few groups)"
+     },
+     {
+      "model": "logreg",
+      "params": {
+       "C": 0.1,
+       "class_weight": "balanced"
+      },
+      "cv": null,
+      "reason": "no grouped fold could be scored (a class occurs in too few groups)"
+     },
+     {
+      "model": "logreg",
+      "params": {
+       "C": 0.1,
+       "class_weight": "none"
+      },
+      "cv": null,
+      "reason": "no grouped fold could be scored (a class occurs in too few groups)"
+     },
+     {
+      "model": "logreg",
+      "params": {
+       "C": 1.0,
+       "class_weight": "balanced"
+      },
+      "cv": null,
+      "reason": "no grouped fold could be scored (a class occurs in too few groups)"
+     },
+     {
+      "model": "logreg",
+      "params": {
+       "C": 1.0,
+       "class_weight": "none"
+      },
+      "cv": null,
+      "reason": "no grouped fold could be scored (a class occurs in too few groups)"
+     }
+    ],
+    "selected": {
+     "model": "logreg",
+     "params": {
+      "C": 0.1,
+      "class_weight": "balanced"
+     },
+     "threshold": 0.5,
+     "cv_possible": false,
+     "criterion": "pre-registered default (grouped CV impossible); threshold fixed at 0.5"
+    },
+    "val": {
+     "threshold": 0.5,
+     "macro_f1": 0.72217135382603,
+     "balanced_accuracy": 0.7014162077104642,
+     "per_class": {
+      "neg": {
+       "precision": 0.9198113207547169,
+       "recall": 0.9512195121951219,
+       "support": 205
+      },
+      "pos": {
+       "precision": 0.5833333333333334,
+       "recall": 0.45161290322580644,
+       "support": 31
+      }
+     },
+     "confusion": [
+      [
+       195,
+       10
+      ],
+      [
+       17,
+       14
+      ]
+     ],
+     "pr_auc": 0.6346593103209539,
+     "roc_auc": 0.8805664830841856,
+     "ece": 0.035,
+     "brier": 0.0775,
+     "at_0.5": 0.72217135382603
+    },
+    "val_groups_by_class": {
+     "0": 3,
+     "1": 1
+    },
+    "val_ci": {
+     "macro_f1": {
+      "ci95": null,
+      "reason": "a class has 1 val group(s): a group-level interval is not estimable"
+     },
+     "pr_auc": {
+      "ci95": null,
+      "reason": "a class has 1 val group(s): a group-level interval is not estimable"
+     }
+    },
+    "note": "only 1 humpback recording group (one day) in train: grouped CV cannot hold out humpback groups, so CV folds are SRKW-group folds with the single humpback day always in training or in one fold; model selection for humpback is unreliable. Val = 1 humpback day.",
+    "layer": "pooled",
+    "elapsed_s": 1.3,
+    "run_id": "20261201T121814Z_p4a_panns_cnn14_call_species_80c034",
+    "error_analysis": {
+     "false_negatives": 17,
+     "false_positives": 10,
+     "fn_rate_by_overlap": {
+      "overlap<1s": {
+       "positives": 8,
+       "missed": 5
+      },
+      "overlap1-2s": {
+       "positives": 16,
+       "missed": 9
+      },
+      "overlap>=2s": {
+       "positives": 7,
+       "missed": 3
+      }
+     },
+     "fn_rate_by_event_coverage": {
+      "partial_event(<1)": 8,
+      "full_event": 9
+     },
+     "errors_by_recording": {
+      "orcasound_humpback:OS_10_03_2021_19_34_00_": {
+       "errors": 17,
+       "windows": 31
+      },
+      "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562337136_000b": {
+       "errors": 3,
+       "windows": 13
+      },
+      "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562337136_000c": {
+       "errors": 3,
+       "windows": 9
+      },
+      "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562337136_0019": {
+       "errors": 2,
+       "windows": 2
+      },
+      "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562337136_001a": {
+       "errors": 1,
+       "windows": 14
+      },
+      "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562337136_001b": {
+       "errors": 1,
+       "windows": 20
+      }
+     }
+    }
+   },
+   "vessel_recording": {
+    "train_windows": 54,
+    "train_groups": 22,
+    "val_windows": 26,
+    "val_groups": 7,
+    "class_counts_train": {
+     "other": 42,
+     "vessel": 12
+    },
+    "class_counts_val": {
+     "other": 23,
+     "vessel": 3
+    },
+    "train_groups_by_class": {
+     "neg": 11,
+     "pos": 11
+    },
+    "fold_composition": [
+     {
+      "heldout_groups": 3,
+      "heldout_windows": 28,
+      "heldout_classes": {
+       "0": 26,
+       "1": 2
+      },
+      "heldout_groups_by_class": {
+       "0": 1,
+       "1": 2
+      }
+     },
+     {
+      "heldout_groups": 3,
+      "heldout_windows": 7,
+      "heldout_classes": {
+       "0": 5,
+       "1": 2
+      },
+      "heldout_groups_by_class": {
+       "0": 1,
+       "1": 2
+      }
+     },
+     {
+      "heldout_groups": 5,
+      "heldout_windows": 6,
+      "heldout_classes": {
+       "0": 4,
+       "1": 2
+      },
+      "heldout_groups_by_class": {
+       "0": 3,
+       "1": 2
+      }
+     },
+     {
+      "heldout_groups": 6,
+      "heldout_windows": 7,
+      "heldout_classes": {
+       "0": 4,
+       "1": 3
+      },
+      "heldout_groups_by_class": {
+       "0": 4,
+       "1": 2
+      }
+     },
+     {
+      "heldout_groups": 5,
+      "heldout_windows": 6,
+      "heldout_classes": {
+       "0": 3,
+       "1": 3
+      },
+      "heldout_groups_by_class": {
+       "0": 2,
+       "1": 3
+      }
+     }
+    ],
+    "candidates": [
+     {
+      "model": "logreg",
+      "params": {
+       "C": 0.01,
+       "class_weight": "balanced"
+      },
+      "cv": {
+       "threshold": 0.707,
+       "macro_f1": 0.9464285714285714,
+       "balanced_accuracy": 0.9464285714285714,
+       "per_class": {
+        "neg": {
+         "precision": 0.9761904761904762,
+         "recall": 0.9761904761904762,
+         "support": 42
+        },
+        "pos": {
+         "precision": 0.9166666666666666,
+         "recall": 0.9166666666666666,
+         "support": 12
+        }
+       },
+       "confusion": [
+        [
+         41,
+         1
+        ],
+        [
+         1,
+         11
+        ]
+       ],
+       "pr_auc": 0.9371854510012406,
+       "roc_auc": 0.9781746031746033,
+       "ece": 0.2345,
+       "brier": 0.1174
+      },
+      "cv_fold_macro_f1": [
+       1.0,
+       0.8444,
+       1.0,
+       1.0,
+       0.8286
+      ],
+      "cv_fold_best_thresholds": [
+       0.617,
+       0.707,
+       0.617,
+       0.59,
+       0.44599999999999995
+      ],
+      "scored_folds": 5,
+      "fit_s": 0.85
+     },
+     {
+      "model": "logreg",
+      "params": {
+       "C": 0.01,
+       "class_weight": "none"
+      },
+      "cv": {
+       "threshold": 0.527,
+       "macro_f1": 0.9219277108433734,
+       "balanced_accuracy": 0.9345238095238095,
+       "per_class": {
+        "neg": {
+         "precision": 0.975609756097561,
+         "recall": 0.9523809523809523,
+         "support": 42
+        },
+        "pos": {
+         "precision": 0.8461538461538461,
+         "recall": 0.9166666666666666,
+         "support": 12
+        }
+       },
+       "confusion": [
+        [
+         40,
+         2
+        ],
+        [
+         1,
+         11
+        ]
+       ],
+       "pr_auc": 0.9143920893920895,
+       "roc_auc": 0.9583333333333333,
+       "ece": 0.1835,
+       "brier": 0.0893
+      },
+      "cv_fold_macro_f1": [
+       0.8902,
+       0.8444,
+       1.0,
+       1.0,
+       0.8286
+      ],
+      "cv_fold_best_thresholds": [
+       0.554,
+       0.527,
+       0.49999999999999994,
+       0.49999999999999994,
+       0.26599999999999996
+      ],
+      "scored_folds": 5,
+      "fit_s": 0.85
+     },
+     {
+      "model": "logreg",
+      "params": {
+       "C": 0.1,
+       "class_weight": "balanced"
+      },
+      "cv": {
+       "threshold": 0.734,
+       "macro_f1": 0.9219277108433734,
+       "balanced_accuracy": 0.9345238095238095,
+       "per_class": {
+        "neg": {
+         "precision": 0.975609756097561,
+         "recall": 0.9523809523809523,
+         "support": 42
+        },
+        "pos": {
+         "precision": 0.8461538461538461,
+         "recall": 0.9166666666666666,
+         "support": 12
+        }
+       },
+       "confusion": [
+        [
+         40,
+         2
+        ],
+        [
+         1,
+         11
+        ]
+       ],
+       "pr_auc": 0.8758008195508197,
+       "roc_auc": 0.9662698412698413,
+       "ece": 0.1958,
+       "brier": 0.1093
+      },
+      "cv_fold_macro_f1": [
+       1.0,
+       0.7083,
+       1.0,
+       1.0,
+       0.8286
+      ],
+      "cv_fold_best_thresholds": [
+       0.734,
+       0.518,
+       0.734,
+       0.49999999999999994,
+       0.45499999999999996
+      ],
+      "scored_folds": 5,
+      "fit_s": 0.84
+     },
+     {
+      "model": "logreg",
+      "params": {
+       "C": 0.1,
+       "class_weight": "none"
+      },
+      "cv": {
+       "threshold": 0.689,
+       "macro_f1": 0.9219277108433734,
+       "balanced_accuracy": 0.9345238095238095,
+       "per_class": {
+        "neg": {
+         "precision": 0.975609756097561,
+         "recall": 0.9523809523809523,
+         "support": 42
+        },
+        "pos": {
+         "precision": 0.8461538461538461,
+         "recall": 0.9166666666666666,
+         "support": 12
+        }
+       },
+       "confusion": [
+        [
+         40,
+         2
+        ],
+        [
+         1,
+         11
+        ]
+       ],
+       "pr_auc": 0.8824674862174863,
+       "roc_auc": 0.9583333333333334,
+       "ece": 0.1582,
+       "brier": 0.0897
+      },
+      "cv_fold_macro_f1": [
+       1.0,
+       0.7083,
+       1.0,
+       1.0,
+       0.8286
+      ],
+      "cv_fold_best_thresholds": [
+       0.689,
+       0.49999999999999994,
+       0.572,
+       0.49999999999999994,
+       0.27499999999999997
+      ],
+      "scored_folds": 5,
+      "fit_s": 0.84
+     },
+     {
+      "model": "logreg",
+      "params": {
+       "C": 1.0,
+       "class_weight": "balanced"
+      },
+      "cv": {
+       "threshold": 0.833,
+       "macro_f1": 0.9219277108433734,
+       "balanced_accuracy": 0.9345238095238095,
+       "per_class": {
+        "neg": {
+         "precision": 0.975609756097561,
+         "recall": 0.9523809523809523,
+         "support": 42
+        },
+        "pos": {
+         "precision": 0.8461538461538461,
+         "recall": 0.9166666666666666,
+         "support": 12
+        }
+       },
+       "confusion": [
+        [
+         40,
+         2
+        ],
+        [
+         1,
+         11
+        ]
+       ],
+       "pr_auc": 0.8721192671850567,
+       "roc_auc": 0.9662698412698413,
+       "ece": 0.1768,
+       "brier": 0.111
+      },
+      "cv_fold_macro_f1": [
+       1.0,
+       0.7083,
+       1.0,
+       1.0,
+       0.8286
+      ],
+      "cv_fold_best_thresholds": [
+       0.833,
+       0.716,
+       0.779,
+       0.49999999999999994,
+       0.48199999999999993
+      ],
+      "scored_folds": 5,
+      "fit_s": 0.85
+     },
+     {
+      "model": "logreg",
+      "params": {
+       "C": 1.0,
+       "class_weight": "none"
+      },
+      "cv": {
+       "threshold": 0.806,
+       "macro_f1": 0.9219277108433734,
+       "balanced_accuracy": 0.9345238095238095,
+       "per_class": {
+        "neg": {
+         "precision": 0.975609756097561,
+         "recall": 0.9523809523809523,
+         "support": 42
+        },
+        "pos": {
+         "precision": 0.8461538461538461,
+         "recall": 0.9166666666666666,
+         "support": 12
+        }
+       },
+       "confusion": [
+        [
+         40,
+         2
+        ],
+        [
+         1,
+         11
+        ]
+       ],
+       "pr_auc": 0.8649422336922338,
+       "roc_auc": 0.9603174603174602,
+       "ece": 0.1413,
+       "brier": 0.0961
+      },
+      "cv_fold_macro_f1": [
+       1.0,
+       0.7083,
+       1.0,
+       1.0,
+       0.8286
+      ],
+      "cv_fold_best_thresholds": [
+       0.8059999999999999,
+       0.49999999999999994,
+       0.752,
+       0.49999999999999994,
+       0.293
+      ],
+      "scored_folds": 5,
+      "fit_s": 0.84
+     }
+    ],
+    "selected": {
+     "model": "logreg",
+     "params": {
+      "C": 0.01,
+      "class_weight": "balanced"
+     },
+     "threshold": 0.707,
+     "cv_possible": true,
+     "criterion": "grouped-CV PR-AUC on train; ties within 0.005 -> simplest model; threshold = max-F1 on out-of-fold scores within [0.05, 0.95]"
+    },
+    "selected_cv_ci": {
+     "macro_f1": {
+      "ci95": [
+       0.845,
+       1.0
+      ],
+      "std": 0.0425,
+      "groups": 22,
+      "replicates": 2000
+     },
+     "pr_auc": {
+      "ci95": [
+       0.8025,
+       1.0
+      ],
+      "std": 0.0539,
+      "groups": 22,
+      "replicates": 2000
+     }
+    },
+    "val": {
+     "threshold": 0.707,
+     "macro_f1": 0.9174603174603174,
+     "balanced_accuracy": 0.9782608695652174,
+     "per_class": {
+      "neg": {
+       "precision": 1.0,
+       "recall": 0.9565217391304348,
+       "support": 23
+      },
+      "pos": {
+       "precision": 0.75,
+       "recall": 1.0,
+       "support": 3
+      }
+     },
+     "confusion": [
+      [
+       22,
+       1
+      ],
+      [
+       0,
+       3
+      ]
+     ],
+     "pr_auc": 0.9166666666666665,
+     "roc_auc": 0.9855072463768116,
+     "ece": 0.0959,
+     "brier": 0.0401,
+     "at_0.5": 0.9174603174603174
+    },
+    "val_groups_by_class": {
+     "0": 5,
+     "1": 2
+    },
+    "val_ci": {
+     "macro_f1": {
+      "ci95": [
+       0.6634,
+       1.0
+      ],
+      "std": 0.1034,
+      "groups": 7,
+      "replicates": 1796
+     },
+     "pr_auc": {
+      "ci95": [
+       0.75,
+       1.0
+      ],
+      "std": 0.0768,
+      "groups": 7,
+      "replicates": 1796
+     }
+    },
+    "note": null,
+    "layer": "pooled",
+    "elapsed_s": 12.8,
+    "run_id": "20261201T121816Z_p4a_panns_cnn14_vessel_recording_98f72d",
+    "error_analysis": {
+     "false_negatives": 0,
+     "false_positives": 1,
+     "errors": [
+      "orcasound_podcast:OrcasoundLab09272017_Test/OS_9_27_2017_10_28_00__0001"
+     ]
+    }
+   }
+  }
+ },
+ "comparisons": {
+  "srkw_detection:perch-panns_cnn14": {
+   "paired": true,
+   "units": 509,
+   "groups": 4,
+   "delta_val_pr_auc": 0.0476,
+   "delta_ci95": [
+    0.0292,
+    0.4435
+   ]
+  },
+  "srkw_detection:perch-ast": {
+   "paired": false,
+   "reason": "different evaluation units (AST uses 10.24 s windows)"
+  },
+  "call_species:perch-panns_cnn14": {
+   "paired": true,
+   "units": 236,
+   "groups": 4,
+   "delta_val_pr_auc": 0.3653,
+   "delta_ci95": [
+    0.0053,
+    0.4725
+   ]
+  },
+  "call_species:perch-ast": {
+   "paired": false,
+   "reason": "different evaluation units (AST uses 10.24 s windows)"
+  },
+  "vessel_recording:perch-panns_cnn14": {
+   "paired": true,
+   "units": 26,
+   "groups": 7,
+   "delta_val_pr_auc": 0.0833,
+   "delta_ci95": [
+    0.0,
+    0.25
+   ]
+  },
+  "vessel_recording:perch-ast": {
+   "paired": true,
+   "units": 26,
+   "groups": 7,
+   "delta_val_pr_auc": 0.1944,
+   "delta_ci95": [
+    0.0,
+    0.5833
+   ]
+  }
+ },
+ "elapsed_s": 210.4
+}

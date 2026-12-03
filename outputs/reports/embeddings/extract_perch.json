@@ -1,0 +1,82 @@
+{
+  "backbone": "perch",
+  "embedder": {
+    "name": "perch",
+    "layers": [
+      "embedding"
+    ],
+    "dims": {
+      "embedding": 1536
+    },
+    "device": "cpu",
+    "precision": "fp32",
+    "tensorflow": "2.22.0",
+    "outputs": [
+      "embedding",
+      "label",
+      "spatial_embedding",
+      "spectrogram"
+    ]
+  },
+  "batch_size": 16,
+  "elapsed_s": 1114.8,
+  "peak_rss_mb": 2219.6,
+  "peak_vram_mb": null,
+  "splits": {
+    "train": {
+      "windows": 5997,
+      "skipped_existing": 0,
+      "recordings": 54,
+      "audio_s": 15046.059600000002,
+      "load_s": 13.823916199384257,
+      "prep_s": 13.001101699657738,
+      "model_s": 525.240741600981
+    },
+    "val": {
+      "windows": 1608,
+      "skipped_existing": 0,
+      "recordings": 26,
+      "audio_s": 4048.1399999999994,
+      "load_s": 3.5395362997660413,
+      "prep_s": 3.4082463992526755,
+      "model_s": 140.46766630013008
+    },
+    "test": {
+      "windows": 1847,
+      "skipped_existing": 0,
+      "recordings": 23,
+      "audio_s": 4645.5599999999995,
+      "load_s": 5.221761799999513,
+      "prep_s": 4.002737000584602,
+      "model_s": 159.55863190011587
+    },
+    "unknown_eval": {
+      "windows": 743,
+      "skipped_existing": 0,
+      "recordings": 2,
+      "audio_s": 1860.16,
+      "load_s": 0.798435099888593,
+      "prep_s": 1.8930557005805895,
+      "model_s": 63.83493139920756
+    },
+    "unlabeled": {
+      "windows": 1912,
+      "skipped_existing": 0,
+      "recordings": 8,
+      "audio_s": 4800.0,
+      "load_s": 0.7893233000067994,
+      "prep_s": 3.5662422000896186,
+      "model_s": 165.3575488999486
+    }
+  },
+  "files_mb": {
+    "test.h5": 6.14,
+    "train.h5": 19.86,
+    "unknown_eval.h5": 2.56,
+    "unlabeled.h5": 6.36,
+    "val.h5": 6.94
+  },
+  "windows_embedded": 12107,
+  "windows_per_s": 10.86,
+  "s_per_audio_hour": 132.0
+}

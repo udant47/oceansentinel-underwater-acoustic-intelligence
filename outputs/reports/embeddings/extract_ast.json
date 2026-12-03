@@ -1,0 +1,78 @@
+{
+  "backbone": "ast",
+  "embedder": {
+    "name": "ast",
+    "layers": [
+      "pooler",
+      "patch_mean"
+    ],
+    "dims": {
+      "pooler": 768,
+      "patch_mean": 768
+    },
+    "device": "cuda",
+    "precision": "fp16",
+    "torch": "2.14.1+cu126"
+  },
+  "batch_size": 32,
+  "elapsed_s": 185.2,
+  "peak_rss_mb": 3910.4,
+  "peak_vram_mb": 1327.5,
+  "splits": {
+    "train": {
+      "windows": 2893,
+      "skipped_existing": 0,
+      "recordings": 54,
+      "audio_s": 15046.059229024942,
+      "load_s": 14.373729899525642,
+      "prep_s": 14.053867599111982,
+      "model_s": 60.1671519005904
+    },
+    "val": {
+      "windows": 767,
+      "skipped_existing": 0,
+      "recordings": 26,
+      "audio_s": 4048.1399092970523,
+      "load_s": 3.556275799521245,
+      "prep_s": 3.6258123001316562,
+      "model_s": 15.970104800071567
+    },
+    "test": {
+      "windows": 886,
+      "skipped_existing": 0,
+      "recordings": 23,
+      "audio_s": 4645.559954648526,
+      "load_s": 5.281973399803974,
+      "prep_s": 4.3807656997814775,
+      "model_s": 19.32175790006295
+    },
+    "unknown_eval": {
+      "windows": 362,
+      "skipped_existing": 0,
+      "recordings": 2,
+      "audio_s": 1860.159977324263,
+      "load_s": 0.797736500040628,
+      "prep_s": 2.478042899630964,
+      "model_s": 9.272625500219874
+    },
+    "unlabeled": {
+      "windows": 936,
+      "skipped_existing": 0,
+      "recordings": 8,
+      "audio_s": 4800.0,
+      "load_s": 0.8204744001850486,
+      "prep_s": 2.2340829995227978,
+      "model_s": 19.346129400189966
+    }
+  },
+  "files_mb": {
+    "test.h5": 4.46,
+    "train.h5": 11.31,
+    "unknown_eval.h5": 1.32,
+    "unlabeled.h5": 4.48,
+    "val.h5": 3.49
+  },
+  "windows_embedded": 5844,
+  "windows_per_s": 31.56,
+  "s_per_audio_hour": 21.9
+}

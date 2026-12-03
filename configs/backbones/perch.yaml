@@ -1,0 +1,11 @@
+# Perch (Google bird/bioacoustics embedding model). Values to be re-verified against the
+# exact model version chosen in the backbone investigation phase.
+backbone:
+  name: perch
+  framework: tensorflow
+  sample_rate: 32000
+  window_seconds: 5.0
+  hop_seconds: 2.5
+  input: waveform             # model computes its own front end
+  embedding_dim: 1280         # Perch v1 / v2 embedding size (verify)
+  normalize: peak

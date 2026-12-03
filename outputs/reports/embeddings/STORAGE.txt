@@ -1,0 +1,14 @@
+----------------------------------------------
+datasets           1.94 GB      151  yes
+metadata           3.77 MB       15  yes
+embeddings        97.62 MB       15  yes
+checkpoints        1.01 GB       19  yes
+cache                  0 B        0  yes
+outputs            1.63 MB      105  yes
+environments       6.57 GB    69904  no
+other            962.95 KB           yes
+----------------------------------------------
+Project total      9.62 GB
+Budgeted           3.05 GB  (target 8.00 GB, limit 10.00 GB)
+Remaining          6.95 GB  status: OK
+Disk free         46.55 GB  of 243.51 GB

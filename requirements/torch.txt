@@ -1,0 +1,9 @@
+# PyTorch environment for PANNs CNN14 and AST. NOT installed in Phase 0.
+# Install torch first from the CUDA index that matches the driver, e.g. (Windows, RTX 4050):
+#   pip install torch torchaudio --index-url https://download.pytorch.org/whl/cu126
+# then:
+#   pip install -r requirements/torch.txt
+# Approximate installed size with CUDA wheels: 4-5 GB (counted under "environments").
+-r base.txt
+transformers>=4.40   # ASTForAudioClassification + ASTFeatureExtractor (MIT/ast-finetuned-audioset-10-10-0.4593)
+safetensors>=0.4

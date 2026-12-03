@@ -1,0 +1,92 @@
+# OceanSentinel central configuration.
+# All relative paths are resolved against the project root (the folder containing pyproject.toml,
+# or $OCEANSENTINEL_ROOT if set). Override with additional YAML files or dotted CLI overrides,
+# e.g.  --set audio.target_sample_rate=16000
+
+project:
+  name: OceanSentinel
+  seed: 42
+  deterministic: false        # true => deterministic torch kernels (slower, see docs/ENVIRONMENT.md)
+
+paths:
+  data_raw: data/raw
+  data_interim: data/interim
+  data_synthetic: data/synthetic
+  data_manifests: data/manifests
+  data_processed: data/processed
+  embeddings: data/embeddings
+  checkpoints: checkpoints
+  cache: cache
+  outputs: outputs
+  logs: outputs/logs
+  reports: outputs/reports
+  experiments: outputs/experiments
+
+storage:
+  target_gb: 8.0
+  limit_gb: 10.0
+  warn_fraction: 0.8          # warn when usage exceeds this fraction of limit_gb
+  min_free_disk_gb: 20.0      # refuse large writes if the drive would drop below this
+  count_environments: false   # whether .venv* folders count toward the project budget
+  categories:                 # category -> list of path keys (from `paths`) or literal relative paths
+    datasets: [data_raw, data_interim, data_synthetic]
+    metadata: [data_manifests, data_processed]
+    embeddings: [embeddings]
+    checkpoints: [checkpoints]
+    cache: [cache]
+    outputs: [outputs]
+    environments: [.venv, .venv-tf]
+
+hardware:
+  device: auto                # auto | cpu | cuda
+  num_workers: 2
+  mixed_precision: true       # used only on CUDA devices
+  max_vram_gb: 5.5            # RTX 4050 Laptop has 6 GB; leave headroom for the display
+
+data:
+  allowed_extensions: [.wav, .flac, .ogg, .mp3]
+  manifest_format: csv
+  split_seed: 42
+  splits: {train: 0.7, val: 0.15, test: 0.15}
+  group_by: recording         # split at recording level to avoid window leakage
+
+audio:
+  target_sample_rate: 32000   # project default; each backbone declares its own below
+  mono: true
+  min_duration_s: 0.5
+  max_duration_s: 3600.0
+  silence_rms_dbfs: -80.0     # RMS below this is flagged as silence
+  clipping_threshold: 0.999
+  clipping_fraction: 0.001    # flag if more than this fraction of samples clip
+  allowed_sample_rates: [8000, 16000, 20000, 22050, 24000, 32000, 44100, 48000, 96000, 192000, 250000, 256000]
+
+embedding:
+  backbones: [perch, panns_cnn14, ast]
+  store_format: hdf5
+  compression: gzip
+  compression_level: 4
+  dtype: float16              # halves storage; validated against float32 in Phase 2
+  chunk_rows: 1024
+
+training:
+  batch_size: 64
+  epochs: 30
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  early_stopping_patience: 5
+  max_checkpoints: 2          # keep best + last only
+
+evaluation:
+  metrics: [macro_f1, balanced_accuracy, roc_auc, average_precision]
+  unknown_class_metric: auroc
+  event_iou_threshold: 0.5
+  bootstrap_iterations: 1000
+
+logging:
+  level: INFO
+  console: true
+  json_file: true             # structured JSON-lines log in paths.logs
+
+tracking:
+  backend: local              # local | mlflow (mlflow is optional and mirrors the local log)
+  experiment_name: oceansentinel

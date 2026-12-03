@@ -1,0 +1,21 @@
+# Phase 8 explainability (docs/PHASE8_REPORT.md). Example selection criteria are fixed here before any
+# attribution is computed; examples are drawn at random (seeded) inside each category.
+xai:
+  output_dir: outputs/phase8
+  reports_dir: outputs/reports/phase8
+  seed: 0
+  stft: {n_fft: 1024, hop: 256}                 # masking domain at the Perch rate (32 kHz)
+  perch_mel: {n_bins: 128, fmin: 60.0, fmax: 16000.0}   # measured from Perch's own spectrogram output (tones)
+  grid: {time_cells: 16, freq_bands: 8}         # 0.3125 s x 16 mel bins; nests Perch's 16 x 4 spatial grid
+  fills: [noise_floor, zero, local_mean]        # compared on validation; noise_floor was pre-registered
+  primary_fill: local_mean                      # audit correction: noise_floor masking creates SRKW evidence (PHASE8_REPORT s.13)
+  noise_floor_percentile: 20
+  faithfulness: {steps: 16, random_orders: 2}   # 3 for the first 12 examples (run interrupted, then reduced for runtime)
+  stability: {perturbations: ["noise:white@30", "gain:6"], n_val: 8}
+  examples:
+    val:   {srkw_tp: 8, srkw_fn: 6, pod_fp: 4, background: 4, hb_call_pos: 4}
+    test:  {srkw_tp: 8, srkw_fn: 6, pod_fp: 4, background: 4, hb_fp_call: 10, hb_fp_gap: 4,
+            hb_call_neg: 6, hb_call_unfamiliar: 4, vessel_fp: 4}
+  min_call_overlap_s: 0.5
+  ast_ig: {steps: 64, batch: 4, baselines: [zero, noise_floor], device: cuda}   # batch 4 keeps the 6 GB GPU out of shared memory
+  anomaly_neighbours: 20

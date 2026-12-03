@@ -1,0 +1,157 @@
+{
+ "sperm_unknown_eval": {
+  "windows": 743,
+  "median_rank": 10582.0,
+  "frac_rank<=10": 0.0,
+  "frac_rank1": 0.0,
+  "per_recording": {
+   "orcasound_sperm_whale:lime_kiln/LK_20180401_065700_000": {
+    "windows": 23,
+    "median_rank": 10749.0,
+    "windows_rank<=10": 0,
+    "windows_rank1": 0
+   },
+   "orcasound_sperm_whale:orcasound_lab/OS_3_31_2018_20_20_00_": {
+    "windows": 720,
+    "median_rank": 10576.5,
+    "windows_rank<=10": 0,
+    "windows_rank1": 0
+   }
+  }
+ },
+ "control_podcast_val_negative": {
+  "windows": 304,
+  "median_rank": 10808.0,
+  "frac_rank<=10": 0.0,
+  "frac_rank1": 0.0,
+  "per_recording": {
+   "orcasound_podcast:OrcasoundLab09272017_Test/OS_9_27_2017_08_14_00__0001": {
+    "windows": 15,
+    "median_rank": 10591.0,
+    "windows_rank<=10": 0,
+    "windows_rank1": 0
+   },
+   "orcasound_podcast:OrcasoundLab09272017_Test/OS_9_27_2017_08_30_00__0001": {
+    "windows": 2,
+    "median_rank": 9910.5,
+    "windows_rank<=10": 0,
+    "windows_rank1": 0
+   },
+   "orcasound_podcast:OrcasoundLab09272017_Test/OS_9_27_2017_08_30_00__0002": {
+    "windows": 14,
+    "median_rank": 10670.0,
+    "windows_rank<=10": 0,
+    "windows_rank1": 0
+   },
+   "orcasound_podcast:OrcasoundLab09272017_Test/OS_9_27_2017_08_30_00__0003": {
+    "windows": 17,
+    "median_rank": 11062.0,
+    "windows_rank<=10": 0,
+    "windows_rank1": 0
+   },
+   "orcasound_podcast:OrcasoundLab09272017_Test/OS_9_27_2017_10_28_00__0001": {
+    "windows": 24,
+    "median_rank": 10630.5,
+    "windows_rank<=10": 0,
+    "windows_rank1": 0
+   },
+   "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562337136_0004": {
+    "windows": 13,
+    "median_rank": 11072.0,
+    "windows_rank<=10": 0,
+    "windows_rank1": 0
+   },
+   "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562337136_0006": {
+    "windows": 12,
+    "median_rank": 11620.5,
+    "windows_rank<=10": 0,
+    "windows_rank1": 0
+   },
+   "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562337136_000a": {
+    "windows": 18,
+    "median_rank": 10558.5,
+    "windows_rank<=10": 0,
+    "windows_rank1": 0
+   },
+   "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562337136_000b": {
+    "windows": 11,
+    "median_rank": 10906.0,
+    "windows_rank<=10": 0,
+    "windows_rank1": 0
+   },
+   "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562337136_000c": {
+    "windows": 12,
+    "median_rank": 10301.0,
+    "windows_rank<=10": 0,
+    "windows_rank1": 0
+   },
+   "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562337136_000d": {
+    "windows": 12,
+    "median_rank": 10885.5,
+    "windows_rank<=10": 0,
+    "windows_rank1": 0
+   },
+   "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562337136_000e": {
+    "windows": 13,
+    "median_rank": 11099.0,
+    "windows_rank<=10": 0,
+    "windows_rank1": 0
+   },
+   "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562337136_0010": {
+    "windows": 16,
+    "median_rank": 11203.5,
+    "windows_rank<=10": 0,
+    "windows_rank1": 0
+   },
+   "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562337136_0012": {
+    "windows": 19,
+    "median_rank": 10373.0,
+    "windows_rank<=10": 0,
+    "windows_rank1": 0
+   },
+   "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562337136_0013": {
+    "windows": 22,
+    "median_rank": 10414.5,
+    "windows_rank<=10": 0,
+    "windows_rank1": 0
+   },
+   "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562337136_0017": {
+    "windows": 22,
+    "median_rank": 10644.5,
+    "windows_rank<=10": 0,
+    "windows_rank1": 0
+   },
+   "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562337136_0018": {
+    "windows": 10,
+    "median_rank": 10878.5,
+    "windows_rank<=10": 0,
+    "windows_rank1": 0
+   },
+   "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562337136_0019": {
+    "windows": 21,
+    "median_rank": 11163.0,
+    "windows_rank<=10": 0,
+    "windows_rank1": 0
+   },
+   "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562337136_001a": {
+    "windows": 9,
+    "median_rank": 11173.0,
+    "windows_rank<=10": 0,
+    "windows_rank1": 0
+   },
+   "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562337136_001b": {
+    "windows": 4,
+    "median_rank": 10667.5,
+    "windows_rank<=10": 0,
+    "windows_rank1": 0
+   },
+   "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562337136_001c": {
+    "windows": 18,
+    "median_rank": 10862.5,
+    "windows_rank<=10": 0,
+    "windows_rank1": 0
+   }
+  }
+ },
+ "interpretation": "Model-based indication only. Perch was not trained or validated for sperm whales at this site; a high rank is supporting evidence, a low rank is not evidence of absence."
+}

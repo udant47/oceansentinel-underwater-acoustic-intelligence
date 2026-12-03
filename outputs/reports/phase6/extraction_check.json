@@ -1,0 +1,74 @@
+{
+ "val": {
+  "windows": 3964,
+  "dim": 1536,
+  "finite": true,
+  "duplicates": 0,
+  "not_in_manifest": 0,
+  "time_mismatch": 0,
+  "recordings_stored": 26,
+  "manifest_windows_for_stored_recordings_missing": 0,
+  "recordings_not_yet_extracted": 0,
+  "hop_violations": 0,
+  "phase3_consistency": {
+   "pairs": 830,
+   "min_cosine": 0.9998404383659363,
+   "max_abs_diff": 0.0625
+  },
+  "ok": true
+ },
+ "test": {
+  "windows": 4570,
+  "dim": 1536,
+  "finite": true,
+  "duplicates": 0,
+  "not_in_manifest": 0,
+  "time_mismatch": 0,
+  "recordings_stored": 23,
+  "manifest_windows_for_stored_recordings_missing": 0,
+  "recordings_not_yet_extracted": 0,
+  "hop_violations": 0,
+  "phase3_consistency": {
+   "pairs": 946,
+   "min_cosine": 0.9998065829277039,
+   "max_abs_diff": 0.0625
+  },
+  "ok": true
+ },
+ "unknown_eval": {
+  "windows": 1853,
+  "dim": 1536,
+  "finite": true,
+  "duplicates": 0,
+  "not_in_manifest": 0,
+  "time_mismatch": 0,
+  "recordings_stored": 2,
+  "manifest_windows_for_stored_recordings_missing": 0,
+  "recordings_not_yet_extracted": 0,
+  "hop_violations": 0,
+  "phase3_consistency": {
+   "pairs": 373,
+   "min_cosine": 0.9998360276222229,
+   "max_abs_diff": 0.0625
+  },
+  "ok": true
+ },
+ "unlabeled": {
+  "windows": 4768,
+  "dim": 1536,
+  "finite": true,
+  "duplicates": 0,
+  "not_in_manifest": 0,
+  "time_mismatch": 0,
+  "recordings_stored": 8,
+  "manifest_windows_for_stored_recordings_missing": 0,
+  "recordings_not_yet_extracted": 0,
+  "hop_violations": 0,
+  "phase3_consistency": {
+   "pairs": 960,
+   "min_cosine": 0.9999536275863647,
+   "max_abs_diff": 0.03125
+  },
+  "ok": true
+ }
+}

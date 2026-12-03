@@ -1,0 +1,108 @@
+{
+  "n_windows": 96,
+  "input_shape": [
+    1024,
+    128
+  ],
+  "runs": {
+    "cuda_fp32_bs32": {
+      "windows_per_s": 15.7,
+      "s_per_audio_hour_at_train_hop": 44.8,
+      "peak_rss_mb": 1245.0,
+      "peak_vram_mb": 1805.9,
+      "cosine_vs_reference_min": {
+        "pooler": 1.0,
+        "patch_mean": 1.0
+      }
+    },
+    "cpu_fp32_bs8": {
+      "windows_per_s": 1.46,
+      "s_per_audio_hour_at_train_hop": 481.8,
+      "peak_rss_mb": 1957.6,
+      "peak_vram_mb": null,
+      "cosine_vs_reference_min": {
+        "pooler": 1.0,
+        "patch_mean": 1.0
+      }
+    },
+    "cuda_fp32_bs8": {
+      "windows_per_s": 15.4,
+      "s_per_audio_hour_at_train_hop": 45.7,
+      "peak_rss_mb": 1870.4,
+      "peak_vram_mb": 717.5,
+      "cosine_vs_reference_min": {
+        "pooler": 1.0,
+        "patch_mean": 1.0
+      }
+    },
+    "cuda_fp32_bs64": {
+      "windows_per_s": 15.64,
+      "s_per_audio_hour_at_train_hop": 44.9,
+      "peak_rss_mb": 1848.8,
+      "peak_vram_mb": 3254.2,
+      "cosine_vs_reference_min": {
+        "pooler": 1.0,
+        "patch_mean": 1.0
+      }
+    },
+    "cuda_fp16_bs32": {
+      "windows_per_s": 51.15,
+      "s_per_audio_hour_at_train_hop": 13.7,
+      "peak_rss_mb": 1859.0,
+      "peak_vram_mb": 1327.8,
+      "cosine_vs_reference_min": {
+        "pooler": 0.999998,
+        "patch_mean": 0.999999
+      }
+    },
+    "cuda_fp16_bs64": {
+      "windows_per_s": 50.95,
+      "s_per_audio_hour_at_train_hop": 13.8,
+      "peak_rss_mb": 2148.3,
+      "peak_vram_mb": 2300.7,
+      "cosine_vs_reference_min": {
+        "pooler": 0.999998,
+        "patch_mean": 0.999999
+      }
+    }
+  },
+  "determinism_max_abs_diff": {
+    "pooler": 0.0,
+    "patch_mean": 0.0
+  },
+  "batch1_vs_batchN_max_abs_diff": {
+    "pooler": 0.002043008804321289,
+    "patch_mean": 0.000751495361328125
+  },
+  "reference": "cuda_fp32_bs32",
+  "fp16_storage_roundtrip": {
+    "pooler": {
+      "cosine_min": 0.9999998,
+      "max_abs_err": 0.0019321441650390625,
+      "max_abs_value": 5.242899417877197
+    },
+    "patch_mean": {
+      "cosine_min": 0.9999998,
+      "max_abs_err": 0.0038995742797851562,
+      "max_abs_value": 10.374281883239746
+    }
+  },
+  "embedding_stats": {
+    "pooler": {
+      "dim": 768,
+      "norm_mean": 34.785,
+      "norm_std": 0.523,
+      "frac_zero_dims": 0.0,
+      "duplicate_rows": 0,
+      "finite": true
+    },
+    "patch_mean": {
+      "dim": 768,
+      "norm_mean": 23.648,
+      "norm_std": 0.797,
+      "frac_zero_dims": 0.0,
+      "duplicate_rows": 0,
+      "finite": true
+    }
+  }
+}

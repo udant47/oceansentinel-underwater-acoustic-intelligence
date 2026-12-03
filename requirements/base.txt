@@ -1,0 +1,7 @@
+# Core, framework-free dependencies shared by every environment.
+numpy>=1.26,<3
+scipy>=1.11
+soundfile>=0.12
+PyYAML>=6.0
+h5py>=3.10
+psutil>=5.9

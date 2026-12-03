@@ -1,0 +1,38 @@
+{
+ "example_id": "test-hb_fp_call-046",
+ "recording_id": "orcasound_humpback:211026-133018-OS-humpback-47min-clip",
+ "start_s": 1085.0,
+ "phase6_p": 0.7996708750724792,
+ "phase5_unfamiliarity": 0.6083306074142456,
+ "phase7_anomaly": 57.56376647949219,
+ "phase6_state": "known_positive",
+ "recomputed_p": 0.799556308382129,
+ "recomputed_p_via_phase4b_model_object": 0.799556314945221,
+ "stored_p": null,
+ "cam_completeness_error": 5.754932885793096e-08,
+ "cam_max_abs_diff_vs_stored": 9.73314460139818e-08,
+ "occlusion_max_abs_diff_vs_stored": 1.5980086853772946e-07,
+ "top16_identical_to_stored_order": true,
+ "p_after_top16_deletion": 0.01713265127920978,
+ "stored_del_occlusion_step2": 0.017132645472884178,
+ "random16_deletion_p": {
+  "mean": 0.8571946876670097,
+  "median": 0.9305182842038775,
+  "min": 0.3923722278788691,
+  "max": 0.9996628452466004,
+  "fraction_below_0.5": 0.04,
+  "n": 50
+ },
+ "stored_random_step2": [
+  0.95667964220047,
+  0.8554791212081909
+ ],
+ "randhead0_occ_max_abs_diff_vs_stored": 8.748595448082597e-08,
+ "randhead0_cam_max_abs_diff_vs_stored": 2.9528546718893267e-08,
+ "masked_audio": {
+  "median_mag_over_floor_inside_mask": 0.8854731321334839,
+  "median_abs_db_change_away_from_mask": 2.070877144433325e-06
+ },
+ "occlusion_positive_cells": 50,
+ "occlusion_negative_cells": 78
+}

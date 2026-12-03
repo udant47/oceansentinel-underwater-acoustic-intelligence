@@ -1,0 +1,293 @@
+{
+ "recordings": 113,
+ "duplicate_recording_ids": [],
+ "missing_files": [],
+ "unreadable": [],
+ "sr_or_channel_mismatch": [],
+ "duration_mismatch": [],
+ "size_mismatch": [],
+ "header_check_seconds": 0.0,
+ "sha256_checked": 113,
+ "sha256_mismatch": [],
+ "sha256_seconds": 1.2,
+ "per_split": {
+  "val": {
+   "recordings": 26,
+   "hours": 1.124,
+   "sources": {
+    "orcasound_podcast": 22,
+    "orcasound_humpback": 1,
+    "orcasound_vessels": 3
+   },
+   "groups": 7,
+   "days": [
+    "2017-08-31",
+    "2017-09-27",
+    "2019-07-05",
+    "2021-10-03"
+   ],
+   "sites": [
+    "orcasound_lab"
+   ]
+  },
+  "test": {
+   "recordings": 23,
+   "hours": 1.29,
+   "sources": {
+    "orcasound_podcast": 20,
+    "orcasound_humpback": 1,
+    "orcasound_vessels": 2
+   },
+   "groups": 8,
+   "days": [
+    "2017-08-30",
+    "2017-08-31",
+    "2017-09-27",
+    "2019-07-05",
+    "2021-10-26"
+   ],
+   "sites": [
+    "orcasound_lab"
+   ]
+  },
+  "train": {
+   "recordings": 54,
+   "hours": 4.179,
+   "sources": {
+    "orcasound_podcast": 37,
+    "orcasound_humpback": 5,
+    "orcasound_vessels": 12
+   },
+   "groups": 22,
+   "days": [
+    "2017-08-29",
+    "2017-08-30",
+    "2017-08-31",
+    "2017-09-27",
+    "2019-07-05",
+    "2021-10-28"
+   ],
+   "sites": [
+    "orcasound_lab"
+   ]
+  },
+  "unknown_eval": {
+   "recordings": 2,
+   "hours": 0.517,
+   "sources": {
+    "orcasound_sperm_whale": 2
+   },
+   "groups": 2,
+   "days": [
+    "2018-03-31",
+    "2018-04-01"
+   ],
+   "sites": [
+    "lime_kiln",
+    "orcasound_lab"
+   ]
+  },
+  "unlabeled": {
+   "recordings": 8,
+   "hours": 1.333,
+   "sources": {
+    "mbari_pacific_sound": 8
+   },
+   "groups": 8,
+   "days": [
+    "2016-01-15",
+    "2016-04-15",
+    "2016-08-15",
+    "2016-11-15",
+    "2019-02-15",
+    "2019-09-15",
+    "2022-06-15",
+    "2024-03-15"
+   ],
+   "sites": [
+    "mars_monterey_bay"
+   ]
+  }
+ },
+ "groups_in_multiple_splits": [],
+ "splits_csv_rows": 113,
+ "splits_csv_disagreements": [],
+ "splits_csv_columns": [
+  "recording_id",
+  "group_id",
+  "split",
+  "source_dataset",
+  "site_id"
+ ],
+ "annotation_rows": 2611,
+ "annotation_kinds": {
+  "verified_event": 2466,
+  "uncertain_or_excluded": 118,
+  "recording_level_weak": 27
+ },
+ "annotations_unknown_recording": [],
+ "annotations_invalid_interval": [],
+ "annotations_beyond_duration": [],
+ "annotations_per_split": {
+  "val": {
+   "verified_event:toothed_whale": 145,
+   "verified_event:baleen_whale": 16,
+   "recording_level_weak:vessel": 3
+  },
+  "test": {
+   "verified_event:toothed_whale": 146,
+   "verified_event:baleen_whale": 369,
+   "uncertain_or_excluded:Whistle": 4,
+   "recording_level_weak:vessel": 2
+  },
+  "train": {
+   "verified_event:toothed_whale": 674,
+   "uncertain_or_excluded:?": 105,
+   "verified_event:baleen_whale": 1116,
+   "uncertain_or_excluded:Whistle": 7,
+   "uncertain_or_excluded:Unknown_1": 2,
+   "recording_level_weak:vessel": 12
+  },
+  "unknown_eval": {
+   "recording_level_weak:sperm_whale_novel": 2
+  },
+  "unlabeled": {
+   "recording_level_weak:unlabeled": 8
+  }
+ },
+ "licences": {
+  "orcasound_podcast / CC BY-NC-SA 4.0": 79,
+  "orcasound_humpback / CC BY-NC-SA 4.0": 7,
+  "orcasound_vessels / CC BY-NC-SA 4.0": 17,
+  "orcasound_sperm_whale / CC BY-NC-SA 4.0": 2,
+  "mbari_pacific_sound / CC BY 4.0": 8
+ },
+ "window_manifests": {
+  "train_5s": {
+   "windows": 12107,
+   "split_differs_from_recording": 0
+  },
+  "infer_5s": {
+   "windows": 30025,
+   "split_differs_from_recording": 0
+  },
+  "train_ast": {
+   "windows": 5844,
+   "split_differs_from_recording": 0
+  },
+  "infer_ast": {
+   "windows": 29444,
+   "split_differs_from_recording": 0
+  }
+ },
+ "embedding_stores": {
+  "perch:train": {
+   "rows": 5997,
+   "wrong_split": 0,
+   "duplicate_window_ids": 0
+  },
+  "perch:val": {
+   "rows": 1608,
+   "wrong_split": 0,
+   "duplicate_window_ids": 0
+  },
+  "perch:test": {
+   "rows": 1847,
+   "wrong_split": 0,
+   "duplicate_window_ids": 0
+  },
+  "perch:unknown_eval": {
+   "rows": 743,
+   "wrong_split": 0,
+   "duplicate_window_ids": 0
+  },
+  "perch:unlabeled": {
+   "rows": 1912,
+   "wrong_split": 0,
+   "duplicate_window_ids": 0
+  },
+  "ast:train": {
+   "rows": 2893,
+   "wrong_split": 0,
+   "duplicate_window_ids": 0
+  },
+  "ast:val": {
+   "rows": 767,
+   "wrong_split": 0,
+   "duplicate_window_ids": 0
+  },
+  "ast:test": {
+   "rows": 886,
+   "wrong_split": 0,
+   "duplicate_window_ids": 0
+  },
+  "ast:unknown_eval": {
+   "rows": 362,
+   "wrong_split": 0,
+   "duplicate_window_ids": 0
+  },
+  "ast:unlabeled": {
+   "rows": 936,
+   "wrong_split": 0,
+   "duplicate_window_ids": 0
+  },
+  "panns_cnn14:train": {
+   "rows": 5997,
+   "wrong_split": 0,
+   "duplicate_window_ids": 0
+  },
+  "panns_cnn14:val": {
+   "rows": 1608,
+   "wrong_split": 0,
+   "duplicate_window_ids": 0
+  },
+  "panns_cnn14:test": {
+   "rows": 1847,
+   "wrong_split": 0,
+   "duplicate_window_ids": 0
+  },
+  "panns_cnn14:unknown_eval": {
+   "rows": 743,
+   "wrong_split": 0,
+   "duplicate_window_ids": 0
+  },
+  "panns_cnn14:unlabeled": {
+   "rows": 1912,
+   "wrong_split": 0,
+   "duplicate_window_ids": 0
+  },
+  "perch_infer:val": {
+   "rows": 3964,
+   "wrong_split": 0,
+   "duplicate_window_ids": 0
+  },
+  "perch_infer:test": {
+   "rows": 4570,
+   "wrong_split": 0,
+   "duplicate_window_ids": 0
+  },
+  "perch_infer:unknown_eval": {
+   "rows": 1853,
+   "wrong_split": 0,
+   "duplicate_window_ids": 0
+  },
+  "perch_infer:unlabeled": {
+   "rows": 4768,
+   "wrong_split": 0,
+   "duplicate_window_ids": 0
+  }
+ },
+ "selection_provenance": {
+  "phase6": "val only (test annotations unused)",
+  "phase7": "validation only (test unused)",
+  "phase4a_loader": "train.data.load_dev raises TestSetAccessError for 'test' unless allow_test=True"
+ },
+ "allow_test_true_call_sites": [
+  "scripts/phase10_audit.py:168",
+  "scripts/phase10_audit.py:233",
+  "scripts/phase5_run.py:305",
+  "scripts/phase7_run.py:1043",
+  "scripts/phase7_run.py:1092",
+  "src/oceansentinel/train/data.py:3"
+ ]
+}

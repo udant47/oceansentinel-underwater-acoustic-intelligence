@@ -1,0 +1,37 @@
+{
+ "detector": {
+  "family": "knn",
+  "k": 20,
+  "metric": "euclidean",
+  "agg": "kth",
+  "standardize": true
+ },
+ "baseline": "extended_background",
+ "threshold": 53.16428108215333,
+ "threshold_policy": "val_p97.5",
+ "ast_detector": {
+  "family": "iforest",
+  "n_estimators": 200,
+  "pca_dims": null
+ },
+ "ast_baseline": "extended_background",
+ "ast_threshold": 0.48406364668746615,
+ "temporal": {
+  "threshold": 53.16428108215333,
+  "smooth_windows": 1,
+  "min_windows": 2,
+  "max_gap_windows": 0,
+  "boundary_shrink_s": 2.0,
+  "window_s": 5.0
+ },
+ "condition_threshold": 53.86848363876345,
+ "out_of_condition_fraction": 0.5,
+ "deploy": {
+  "A_suppress_out_of_condition": false,
+  "B_require_anomalous_vs_background": false
+ },
+ "robust_trim_frac": 0.05,
+ "selected_on": "validation only (test unused)",
+ "frozen_at": "2026-12-02T11:08:18",
+ "sha256": "846e5a237dce859e371d55a20fcc577ac73e18b46b97392fbe53f9fad0a180f6"
+}

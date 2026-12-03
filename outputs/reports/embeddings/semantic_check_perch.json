@@ -1,0 +1,226 @@
+{
+ "perch": {
+  "baleen_whale": {
+   "windows": [
+    "orcasound_humpback:OS_10_28_2021_19_24_00_@train_5s#00088",
+    "orcasound_humpback:OS_10_28_2021_20_25_00_HB@train_5s#00546",
+    "orcasound_humpback:OS_10_28_2021_19_24_00_@train_5s#00099",
+    "orcasound_humpback:OS_10_28_2021_18_54_00_@train_5s#00436"
+   ],
+   "top3": [
+    [
+     [
+      "Lithobates pipiens",
+      9.981
+     ],
+     [
+      "Lithobates palustris",
+      8.768
+     ],
+     [
+      "Cystosoma saundersii",
+      7.853
+     ]
+    ],
+    [
+     [
+      "Columba palumbus",
+      8.005
+     ],
+     [
+      "Domestic_sounds_and_home_sounds",
+      7.895
+     ],
+     [
+      "Fire",
+      7.378
+     ]
+    ],
+    [
+     [
+      "Lithobates pipiens",
+      9.477
+     ],
+     [
+      "Lymnocryptes minimus",
+      7.523
+     ],
+     [
+      "Dendrocopos leucotos",
+      7.178
+     ]
+    ],
+    [
+     [
+      "Lithobates pipiens",
+      7.839
+     ],
+     [
+      "Emberiza citrinella",
+      7.762
+     ],
+     [
+      "Lithobates palustris",
+      7.255
+     ]
+    ]
+   ],
+   "target_class": "Megaptera novaeangliae",
+   "target_rank_of": 14795,
+   "target_ranks": [
+    2498,
+    120,
+    866,
+    1315
+   ]
+  },
+  "toothed_whale": {
+   "windows": [
+    "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562340736_0008@train_5s#00015",
+    "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562340736_0008@train_5s#00016",
+    "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562340736_0010@train_5s#00007",
+    "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562340736_0010@train_5s#00008"
+   ],
+   "top3": [
+    [
+     [
+      "Falco peregrinus",
+      8.517
+     ],
+     [
+      "Phoenicopterus roseus",
+      7.581
+     ],
+     [
+      "Gymnorhina tibicen",
+      7.557
+     ]
+    ],
+    [
+     [
+      "Phoenicopterus roseus",
+      8.462
+     ],
+     [
+      "Falco peregrinus",
+      8.151
+     ],
+     [
+      "Fulica atra",
+      6.884
+     ]
+    ],
+    [
+     [
+      "Cacicus cela",
+      6.937
+     ],
+     [
+      "Rallus aquaticus",
+      6.735
+     ],
+     [
+      "Pachyramphus viridis",
+      6.705
+     ]
+    ],
+    [
+     [
+      "Sturnus vulgaris",
+      7.617
+     ],
+     [
+      "Buteo jamaicensis",
+      6.403
+     ],
+     [
+      "Syrigma sibilatrix",
+      6.274
+     ]
+    ]
+   ],
+   "target_class": "Orcinus orca",
+   "target_rank_of": 14795,
+   "target_ranks": [
+    246,
+    392,
+    221,
+    304
+   ]
+  },
+  "vessel": {
+   "windows": [
+    "orcasound_vessels:Boat_10/OS_8_31_2017_09_51_00_@train_5s#00000",
+    "orcasound_vessels:Boat_10/OS_8_31_2017_09_51_00_@train_5s#00001",
+    "orcasound_vessels:Boat_10/OS_8_31_2017_09_51_00_@train_5s#00002",
+    "orcasound_vessels:Boat_10/OS_8_31_2017_09_51_00_@train_5s#00003"
+   ],
+   "top3": [
+    [
+     [
+      "Vehicle",
+      6.777
+     ],
+     [
+      "Mechanisms",
+      6.678
+     ],
+     [
+      "Rain",
+      6.661
+     ]
+    ],
+    [
+     [
+      "Rain",
+      7.004
+     ],
+     [
+      "Vehicle",
+      6.993
+     ],
+     [
+      "Animal",
+      6.745
+     ]
+    ],
+    [
+     [
+      "Vehicle",
+      7.657
+     ],
+     [
+      "Domestic_sounds_and_home_sounds",
+      7.373
+     ],
+     [
+      "Human_group_actions",
+      6.981
+     ]
+    ],
+    [
+     [
+      "Domestic_sounds_and_home_sounds",
+      7.256
+     ],
+     [
+      "Tringa nebularia",
+      6.899
+     ],
+     [
+      "Vehicle",
+      6.577
+     ]
+    ]
+   ],
+   "target_class": "Vehicle",
+   "target_rank_of": 14795,
+   "target_ranks": [
+    1,
+    2,
+    1,
+    3
+   ]
+  }
+ }
+}

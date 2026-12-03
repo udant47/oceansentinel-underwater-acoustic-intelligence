@@ -1,0 +1,83 @@
+# Phase 2 preprocessing configuration. Loaded with:
+#   load_config(overrides=["configs/datasets.yaml", "configs/preprocess.yaml"])
+# Backbone input values are the verified ones documented in docs/preprocessing/BACKBONE_SPEC.md.
+
+preprocess:
+  version: "p2.0"
+  output_dir: data/processed            # metadata only (window manifests, QC); no audio copies
+  reports_dir: outputs/reports/preprocess
+  workers: 4
+  block_seconds: 60                     # streaming block for QC statistics
+
+  channels:
+    # auto (decided per recording): identical -> first channel; anti-phase (corr < anti_phase_corr),
+    # one channel much louder (> energy_select_db) or independent sensors (corr < coherent_corr)
+    # -> louder channel; coherent channels -> average. See Experiment A.
+    policy: auto
+    identical_tolerance: 0.0            # max |L-R| in int samples treated as identical
+    anti_phase_corr: -0.3
+    energy_select_db: 6.0
+    coherent_corr: 0.5
+    analysis_seconds: 120               # analysed span per recording (spread across the file)
+
+  resampling:
+    method: polyphase                   # scipy.signal.resample_poly (see Experiment B)
+    kaiser_beta: 5.0                    # scipy default window ('kaiser', 5.0)
+
+  normalization:
+    # Stored audio is never changed. Adapters apply only what each pretrained model expects
+    # (Perch: per-frame mean removal + peak 0.25, as in perch-hoplite; PANNs/AST: none).
+    # Recording-level gain is kept in metadata so intensity information is not lost.
+    default: none                       # none | peak | rms | recording_rms
+    rms_target_dbfs: -30.0
+    peak_target: 0.95
+
+  qc:
+    silence_frame_s: 0.1
+    max_block_samples: 2000000          # streaming block cap (bounds RAM for 250 kHz audio)
+    silence_dbfs: -80.0                 # frame RMS below this counts as silent (digital silence level)
+    clip_threshold: 0.999
+    clip_ratio_warning: 0.0005
+    clip_ratio_invalid: 0.05
+    dc_warning: 0.02
+    silence_ratio_warning: 0.5
+    silence_ratio_invalid: 0.98         # (near-)digital silence, not "quiet ocean"
+    dropout_min_s: 0.05                 # runs of exactly repeated samples longer than this are dropouts
+    jump_db_warning: 30.0               # frame-to-frame RMS jump (abrupt gain change / glitch)
+    bands_hz: [[10, 100], [100, 1000], [1000, 4000], [4000, 8000], [8000, 16000]]
+
+  windows:
+    # Configs are shared across backbones where the model input allows it (Perch + PANNs share 5 s).
+    train_5s:   {window_s: 5.0,   hop_s: 2.5, backbones: [perch, panns_cnn14]}
+    infer_5s:   {window_s: 5.0,   hop_s: 1.0, backbones: [perch, panns_cnn14]}
+    train_ast:  {window_s: 10.24, hop_s: 5.12, backbones: [ast]}
+    infer_ast:  {window_s: 10.24, hop_s: 1.0, backbones: [ast]}
+    min_event_overlap_s: 0.5            # positive if overlap >= min(this, event duration)
+    exhaustive_scopes: [srkw_call]      # scopes where unlabelled time is a verified negative
+
+  backbones:
+    perch:
+      version: "Perch 2.0 (Kaggle google/bird-vocalization-classifier/tensorFlow2/perch_v2, v2)"
+      sample_rate: 32000
+      window_samples: 160000
+      normalization: perch_hoplite      # per-frame mean removal then peak-normalise to target_peak
+      target_peak: 0.25
+      embedding_dim: 1536
+    panns_cnn14:
+      version: "Cnn14_mAP=0.431.pth (Zenodo 3987831)"
+      sample_rate: 32000
+      n_fft: 1024
+      hop_length: 320
+      n_mels: 64
+      fmin: 50
+      fmax: 14000
+      amin: 1.0e-10
+      embedding_dim: 2048
+    ast:
+      version: "MIT/ast-finetuned-audioset-10-10-0.4593 (Hugging Face)"
+      sample_rate: 16000
+      num_mel_bins: 128
+      max_length: 1024
+      mean: -4.2677393
+      std: 4.5689974
+      embedding_dim: 768

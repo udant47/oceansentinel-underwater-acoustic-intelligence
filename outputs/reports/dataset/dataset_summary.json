@@ -1,0 +1,486 @@
+{
+  "counts": {
+    "recordings": 113,
+    "annotations": 2611,
+    "manifest_rows": 2622
+  },
+  "integrity": {
+    "files": 113,
+    "status_counts": {
+      "ok": 113
+    },
+    "issue_counts": {},
+    "duplicate_filenames": {},
+    "invalid_metadata": []
+  },
+  "duplicates": {
+    "exact_file": 0,
+    "exact_audio": 0,
+    "near_duplicate": 1,
+    "time_overlap": 5
+  },
+  "annotation_findings": {
+    "UNCERTAIN_LABEL(warning)": 118,
+    "OVERLAP_SAME_CLASS(info)": 111,
+    "OVERLAP_WITH_EXCLUDED(warning)": 26,
+    "DUPLICATE_EVENT(warning)": 19
+  },
+  "classes": {
+    "baleen_whale": {
+      "role": "supervised",
+      "recordings": 7,
+      "events": 1501,
+      "recording_level_labels": 0,
+      "event_seconds": 1583.8,
+      "audio_hours": 3.349,
+      "sites": [
+        "orcasound_lab"
+      ],
+      "sources": [
+        "orcasound_humpback"
+      ],
+      "groups": 3,
+      "storage_mb": 993.2,
+      "confidence": {
+        "human_verified": 1501
+      },
+      "original_labels": {
+        "Whup": 223,
+        "Grunt": 214,
+        "Ascending moan": 190,
+        "Moan": 168,
+        "Growl": 132,
+        "Chirp": 101,
+        "Upsweep": 84,
+        "Shriek": 78,
+        "Buzz": 62,
+        "Descending moan": 50,
+        "Cry": 38,
+        "Trumpet": 35,
+        "Bellow": 33,
+        "Creak": 30,
+        "Pop": 29,
+        "Thwop": 15,
+        "Vibrate": 4,
+        "Harmonica": 3,
+        "Sigh": 2,
+        "whup": 1,
+        "Piccalo": 1,
+        "Downsweep": 1,
+        "Asceding moan": 1,
+        "Whuo": 1,
+        "Knock": 1,
+        "Bark": 1,
+        "Ascening moan": 1,
+        "Gunt": 1,
+        "Chrip": 1
+      }
+    },
+    "sperm_whale_novel": {
+      "role": "unknown_holdout",
+      "recordings": 2,
+      "events": 0,
+      "recording_level_labels": 2,
+      "event_seconds": 0,
+      "audio_hours": 0.517,
+      "sites": [
+        "lime_kiln",
+        "orcasound_lab"
+      ],
+      "sources": [
+        "orcasound_sperm_whale"
+      ],
+      "groups": 2,
+      "storage_mb": 106.9,
+      "confidence": {
+        "recording_level_weak": 2
+      },
+      "original_labels": {
+        "sperm_whale_present_recording_level": 2
+      }
+    },
+    "toothed_whale": {
+      "role": "supervised",
+      "recordings": 68,
+      "events": 965,
+      "recording_level_labels": 0,
+      "event_seconds": 1702.16,
+      "audio_hours": 1.64,
+      "sites": [
+        "orcasound_lab"
+      ],
+      "sources": [
+        "orcasound_podcast"
+      ],
+      "groups": 10,
+      "storage_mb": 285.1,
+      "confidence": {
+        "human_verified": 961,
+        "human_verified_label_normalized": 4
+      },
+      "original_labels": {
+        "SRKW_call": 547,
+        "call": 336,
+        "buzz": 14,
+        "call (S16)": 12,
+        "call (S7)": 9,
+        "call (S10)": 5,
+        "call (S3)": 5,
+        "call (S17)": 5,
+        "call (S4)": 4,
+        "call (S10?)": 4,
+        "call (S6?)": 3,
+        "whistle": 3,
+        "call (S36?)": 2,
+        "call (S40?)": 2,
+        "call (S17?)": 2,
+        "call (S37)": 2,
+        "HF buzz": 2,
+        "ca ll": 1,
+        "c all": 1,
+        "call (S7?)": 1,
+        "call (S9)": 1,
+        "call (S16?)": 1,
+        "call (S36)": 1,
+        "cll": 1,
+        "cal'": 1
+      }
+    },
+    "unlabeled": {
+      "role": "unlabeled",
+      "recordings": 8,
+      "events": 0,
+      "recording_level_labels": 8,
+      "event_seconds": 0,
+      "audio_hours": 1.333,
+      "sites": [
+        "mars_monterey_bay"
+      ],
+      "sources": [
+        "mbari_pacific_sound"
+      ],
+      "groups": 8,
+      "storage_mb": 97.3,
+      "confidence": {
+        "none": 8
+      },
+      "original_labels": {
+        "unlabeled": 8
+      }
+    },
+    "vessel": {
+      "role": "supervised",
+      "recordings": 17,
+      "events": 0,
+      "recording_level_labels": 17,
+      "event_seconds": 0,
+      "audio_hours": 1.418,
+      "sites": [
+        "orcasound_lab"
+      ],
+      "sources": [
+        "orcasound_vessels"
+      ],
+      "groups": 15,
+      "storage_mb": 557.9,
+      "confidence": {
+        "recording_level_weak": 17
+      },
+      "original_labels": {
+        "boat_passage": 15,
+        "ship_passage": 2
+      }
+    }
+  },
+  "splits": {
+    "test": {
+      "recordings": 23,
+      "groups": 8,
+      "hours": 1.289,
+      "sites": [
+        "orcasound_lab"
+      ],
+      "negative_only_recordings": 2,
+      "classes": {
+        "baleen_whale": {
+          "units": 369,
+          "event_seconds": 334.4
+        },
+        "toothed_whale": {
+          "units": 146,
+          "event_seconds": 270.3
+        },
+        "vessel": {
+          "units": 2,
+          "event_seconds": 0.0
+        }
+      }
+    },
+    "train": {
+      "recordings": 54,
+      "groups": 22,
+      "hours": 4.176,
+      "sites": [
+        "orcasound_lab"
+      ],
+      "negative_only_recordings": 8,
+      "classes": {
+        "baleen_whale": {
+          "units": 1116,
+          "event_seconds": 1220.4
+        },
+        "toothed_whale": {
+          "units": 674,
+          "event_seconds": 1150.8
+        },
+        "vessel": {
+          "units": 12,
+          "event_seconds": 0.0
+        }
+      }
+    },
+    "unknown_eval": {
+      "recordings": 2,
+      "groups": 2,
+      "hours": 0.517,
+      "sites": [
+        "lime_kiln",
+        "orcasound_lab"
+      ],
+      "negative_only_recordings": 0,
+      "classes": {
+        "sperm_whale_novel": {
+          "units": 2,
+          "event_seconds": 0.0
+        }
+      }
+    },
+    "unlabeled": {
+      "recordings": 8,
+      "groups": 8,
+      "hours": 1.333,
+      "sites": [
+        "mars_monterey_bay"
+      ],
+      "negative_only_recordings": 0,
+      "classes": {
+        "unlabeled": {
+          "units": 8,
+          "event_seconds": 0.0
+        }
+      }
+    },
+    "val": {
+      "recordings": 26,
+      "groups": 7,
+      "hours": 1.123,
+      "sites": [
+        "orcasound_lab"
+      ],
+      "negative_only_recordings": 1,
+      "classes": {
+        "baleen_whale": {
+          "units": 16,
+          "event_seconds": 28.3
+        },
+        "toothed_whale": {
+          "units": 145,
+          "event_seconds": 280.6
+        },
+        "vessel": {
+          "units": 3,
+          "event_seconds": 0.0
+        }
+      }
+    }
+  },
+  "sources": {
+    "mbari_pacific_sound": {
+      "recordings": 8,
+      "hours": 1.333,
+      "storage_mb": 97.3,
+      "sample_rates": {
+        "16000": 8
+      },
+      "channels": {
+        "1": 8
+      },
+      "formats": {
+        "FLAC/PCM_24": 8
+      },
+      "sites": {
+        "mars_monterey_bay": 8
+      },
+      "license": [
+        "CC BY 4.0"
+      ]
+    },
+    "orcasound_humpback": {
+      "recordings": 7,
+      "hours": 3.349,
+      "storage_mb": 993.2,
+      "sample_rates": {
+        "44100": 7
+      },
+      "channels": {
+        "2": 6,
+        "1": 1
+      },
+      "formats": {
+        "FLAC/PCM_16": 7
+      },
+      "sites": {
+        "orcasound_lab": 7
+      },
+      "license": [
+        "CC BY-NC-SA 4.0"
+      ]
+    },
+    "orcasound_podcast": {
+      "recordings": 79,
+      "hours": 1.827,
+      "storage_mb": 319.5,
+      "sample_rates": {
+        "20000": 79
+      },
+      "channels": {
+        "1": 79
+      },
+      "formats": {
+        "FLAC/PCM_24": 75,
+        "WAV/FLOAT": 4
+      },
+      "sites": {
+        "orcasound_lab": 79
+      },
+      "license": [
+        "CC BY-NC-SA 4.0"
+      ]
+    },
+    "orcasound_sperm_whale": {
+      "recordings": 2,
+      "hours": 0.517,
+      "storage_mb": 106.9,
+      "sample_rates": {
+        "250000": 1,
+        "44100": 1
+      },
+      "channels": {
+        "1": 2
+      },
+      "formats": {
+        "FLAC/PCM_16": 2
+      },
+      "sites": {
+        "lime_kiln": 1,
+        "orcasound_lab": 1
+      },
+      "license": [
+        "CC BY-NC-SA 4.0"
+      ]
+    },
+    "orcasound_vessels": {
+      "recordings": 17,
+      "hours": 1.418,
+      "storage_mb": 557.9,
+      "sample_rates": {
+        "44100": 17
+      },
+      "channels": {
+        "2": 17
+      },
+      "formats": {
+        "FLAC/PCM_16": 17
+      },
+      "sites": {
+        "orcasound_lab": 17
+      },
+      "license": [
+        "CC BY-NC-SA 4.0"
+      ]
+    }
+  },
+  "split_notes": [
+    "cross-site: 'baleen_whale' recorded at 1 site(s); infeasible",
+    "cross-site: 'toothed_whale' recorded at 1 site(s); infeasible",
+    "cross-site: 'vessel' recorded at 1 site(s); infeasible"
+  ],
+  "cross_site": {},
+  "n_groups": 47,
+  "leakage_checks": [
+    {
+      "name": "every_recording_assigned",
+      "passed": true,
+      "violations": [],
+      "detail": ""
+    },
+    {
+      "name": "group_single_split",
+      "passed": true,
+      "violations": [],
+      "detail": ""
+    },
+    {
+      "name": "session_single_split",
+      "passed": true,
+      "violations": [],
+      "detail": ""
+    },
+    {
+      "name": "file_hash_single_split",
+      "passed": true,
+      "violations": [],
+      "detail": ""
+    },
+    {
+      "name": "exact_audio_pairs_single_split",
+      "passed": true,
+      "violations": [],
+      "detail": "0 pair(s) checked"
+    },
+    {
+      "name": "near_duplicate_pairs_single_split",
+      "passed": true,
+      "violations": [],
+      "detail": "1 pair(s) checked"
+    },
+    {
+      "name": "time_overlap_pairs_single_split",
+      "passed": true,
+      "violations": [],
+      "detail": "5 pair(s) checked"
+    },
+    {
+      "name": "unknown_holdout_not_in_supervised_splits",
+      "passed": true,
+      "violations": [],
+      "detail": ""
+    },
+    {
+      "name": "unlabeled_not_in_supervised_splits",
+      "passed": true,
+      "violations": [],
+      "detail": ""
+    },
+    {
+      "name": "windows_inherit_recording_split",
+      "passed": true,
+      "violations": [],
+      "detail": "{'val': 1608, 'test': 1847, 'train': 5997, 'unknown_eval': 743, 'unlabeled': 1912} windows (5.0s, hop 2.5s); 244 flagged uncertain"
+    },
+    {
+      "name": "cross_site_sites_disjoint",
+      "passed": true,
+      "violations": [],
+      "detail": "no cross-site split"
+    }
+  ],
+  "timings_s": {
+    "read_sources_and_hash": 1.38,
+    "integrity_audit": 11.07,
+    "content_hash_and_fingerprint": 39.73,
+    "near_duplicate_search_5385_pairs": 4.16,
+    "grouping_and_splits": 0.0
+  },
+  "excluded_recordings": []
+}

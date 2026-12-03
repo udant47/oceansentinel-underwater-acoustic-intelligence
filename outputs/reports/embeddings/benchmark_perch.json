@@ -1,0 +1,59 @@
+{
+  "n_windows": 64,
+  "input_shape": [
+    160000
+  ],
+  "runs": {
+    "cpu_fp32_bs1": {
+      "windows_per_s": 4.0,
+      "s_per_audio_hour_at_train_hop": 360.1,
+      "peak_rss_mb": 1880.4,
+      "peak_vram_mb": null,
+      "cosine_vs_reference_min": {
+        "embedding": 1.0
+      }
+    },
+    "cpu_fp32_bs8": {
+      "windows_per_s": 10.41,
+      "s_per_audio_hour_at_train_hop": 138.3,
+      "peak_rss_mb": 1995.5,
+      "peak_vram_mb": null,
+      "cosine_vs_reference_min": {
+        "embedding": 1.0
+      }
+    },
+    "cpu_fp32_bs32": {
+      "windows_per_s": 11.98,
+      "s_per_audio_hour_at_train_hop": 120.2,
+      "peak_rss_mb": 3293.6,
+      "peak_vram_mb": null,
+      "cosine_vs_reference_min": {
+        "embedding": 1.0
+      }
+    }
+  },
+  "determinism_max_abs_diff": {
+    "embedding": 0.0
+  },
+  "batch1_vs_batchN_max_abs_diff": {
+    "embedding": 0.0
+  },
+  "reference": "cpu_fp32_bs1",
+  "fp16_storage_roundtrip": {
+    "embedding": {
+      "cosine_min": 0.9999999,
+      "max_abs_err": 0.00024378299713134766,
+      "max_abs_value": 0.778788149356842
+    }
+  },
+  "embedding_stats": {
+    "embedding": {
+      "dim": 1536,
+      "norm_mean": 3.749,
+      "norm_std": 0.359,
+      "frac_zero_dims": 0.0,
+      "duplicate_rows": 0,
+      "finite": true
+    }
+  }
+}

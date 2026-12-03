@@ -1,0 +1,5 @@
+# Default local development install (framework-free core + test tools).
+# Backbone-specific stacks live in requirements/torch.txt and requirements/perch-tf.txt
+# and are installed into separate environments; see docs/ENVIRONMENT.md.
+-r requirements/base.txt
+-r requirements/dev.txt

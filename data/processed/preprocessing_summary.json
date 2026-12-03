@@ -1,0 +1,171 @@
+{
+  "preprocess_version": "p2.0",
+  "recordings": 113,
+  "audio_hours": 8.444,
+  "workers": 4,
+  "elapsed_s": 30.68,
+  "s_per_audio_hour": 3.63,
+  "peak_rss_mb": 1075.6,
+  "recording_qc": {
+    "valid": 113
+  },
+  "recording_qc_reasons": {},
+  "channel_methods": {
+    "orcasound_podcast:first": 79,
+    "orcasound_humpback:mean": 6,
+    "orcasound_humpback:first": 1,
+    "orcasound_vessels:energy_select": 17,
+    "orcasound_sperm_whale:first": 2,
+    "mbari_pacific_sound:first": 8
+  },
+  "windows": {
+    "train_5s": {
+      "windows": 12107,
+      "by_split_status": {
+        "test/negative": 257,
+        "test/partial": 44,
+        "test/positive": 712,
+        "test/unannotated": 591,
+        "test/uncertain": 3,
+        "test/weak": 240,
+        "train/negative": 598,
+        "train/partial": 124,
+        "train/positive": 2188,
+        "train/unannotated": 1588,
+        "train/uncertain": 60,
+        "train/weak": 1439,
+        "unknown_eval/unknown_holdout": 743,
+        "unlabeled/unlabeled": 1912,
+        "val/negative": 304,
+        "val/partial": 21,
+        "val/positive": 236,
+        "val/unannotated": 687,
+        "val/weak": 360
+      },
+      "by_qc": {
+        "valid": 11863,
+        "uncertain": 244
+      },
+      "by_label": {
+        "(none)": 4277,
+        "toothed_whale": 1292,
+        "baleen_whale": 1844,
+        "vessel": 2039,
+        "sperm_whale_novel": 743,
+        "unlabeled": 1912
+      }
+    },
+    "infer_5s": {
+      "windows": 30025,
+      "by_split_status": {
+        "test/negative": 621,
+        "test/partial": 117,
+        "test/positive": 1761,
+        "test/unannotated": 1471,
+        "test/uncertain": 6,
+        "test/weak": 594,
+        "train/negative": 1445,
+        "train/partial": 320,
+        "train/positive": 5417,
+        "train/unannotated": 3971,
+        "train/uncertain": 154,
+        "train/weak": 3563,
+        "unknown_eval/unknown_holdout": 1853,
+        "unlabeled/unlabeled": 4768,
+        "val/negative": 739,
+        "val/partial": 51,
+        "val/positive": 566,
+        "val/unannotated": 1717,
+        "val/weak": 891
+      },
+      "by_qc": {
+        "valid": 29417,
+        "uncertain": 608
+      },
+      "by_label": {
+        "(none)": 10612,
+        "toothed_whale": 3141,
+        "baleen_whale": 4603,
+        "vessel": 5048,
+        "sperm_whale_novel": 1853,
+        "unlabeled": 4768
+      }
+    },
+    "train_ast": {
+      "windows": 5844,
+      "by_split_status": {
+        "test/negative": 89,
+        "test/partial": 11,
+        "test/positive": 436,
+        "test/unannotated": 234,
+        "test/weak": 116,
+        "train/negative": 205,
+        "train/partial": 16,
+        "train/positive": 1266,
+        "train/unannotated": 688,
+        "train/uncertain": 22,
+        "train/weak": 696,
+        "unknown_eval/unknown_holdout": 362,
+        "unlabeled/unlabeled": 936,
+        "val/negative": 114,
+        "val/partial": 2,
+        "val/positive": 145,
+        "val/unannotated": 332,
+        "val/weak": 174
+      },
+      "by_qc": {
+        "valid": 5663,
+        "uncertain": 181
+      },
+      "by_label": {
+        "(none)": 1713,
+        "toothed_whale": 760,
+        "baleen_whale": 1087,
+        "vessel": 986,
+        "sperm_whale_novel": 362,
+        "unlabeled": 936
+      }
+    },
+    "infer_ast": {
+      "windows": 29444,
+      "by_split_status": {
+        "test/negative": 433,
+        "test/partial": 44,
+        "test/positive": 2185,
+        "test/unannotated": 1209,
+        "test/weak": 583,
+        "train/negative": 985,
+        "train/partial": 106,
+        "train/positive": 6385,
+        "train/unannotated": 3502,
+        "train/uncertain": 113,
+        "train/weak": 3498,
+        "unknown_eval/unknown_holdout": 1842,
+        "unlabeled/unlabeled": 4728,
+        "val/negative": 529,
+        "val/partial": 26,
+        "val/positive": 706,
+        "val/unannotated": 1697,
+        "val/weak": 873
+      },
+      "by_qc": {
+        "valid": 28514,
+        "uncertain": 930
+      },
+      "by_label": {
+        "(none)": 8644,
+        "toothed_whale": 3764,
+        "baleen_whale": 5512,
+        "vessel": 4954,
+        "sperm_whale_novel": 1842,
+        "unlabeled": 4728
+      }
+    }
+  },
+  "manifest_bytes": {
+    "infer_5s.csv.gz": 442160,
+    "infer_ast.csv.gz": 397504,
+    "train_5s.csv.gz": 205789,
+    "train_ast.csv.gz": 109558
+  }
+}

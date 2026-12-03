@@ -1,0 +1,68 @@
+{
+ "backbone": "perch",
+ "windows": 4600,
+ "carriers": {
+  "background": 100,
+  "srkw": 100
+ },
+ "carrier_recordings": {
+  "background": 21,
+  "srkw": 21
+ },
+ "specs": {
+  "background": [
+   "clean",
+   "inject:upsweep@-10",
+   "inject:upsweep@0",
+   "inject:upsweep@5",
+   "inject:upsweep@10",
+   "inject:upsweep@20",
+   "inject:whistle@-10",
+   "inject:whistle@0",
+   "inject:whistle@5",
+   "inject:whistle@10",
+   "inject:whistle@20",
+   "inject:clicks@-10",
+   "inject:clicks@0",
+   "inject:clicks@5",
+   "inject:clicks@10",
+   "inject:clicks@20",
+   "inject:vessel@-10",
+   "inject:vessel@0",
+   "inject:vessel@5",
+   "inject:vessel@10",
+   "inject:vessel@20",
+   "noise:white@20",
+   "noise:white@10",
+   "noise:white@5",
+   "noise:white@0",
+   "noise:vessel@20",
+   "noise:vessel@10",
+   "noise:vessel@5",
+   "noise:vessel@0",
+   "gain:-10",
+   "gain:10",
+   "lowpass:4000",
+   "lowpass:8000"
+  ],
+  "srkw": [
+   "clean",
+   "noise:white@20",
+   "noise:white@10",
+   "noise:white@5",
+   "noise:white@0",
+   "noise:vessel@20",
+   "noise:vessel@10",
+   "noise:vessel@5",
+   "noise:vessel@0",
+   "gain:-10",
+   "gain:10",
+   "lowpass:4000",
+   "lowpass:8000"
+  ]
+ },
+ "elapsed_s": 784.6,
+ "windows_per_s": 5.86,
+ "peak_rss_mb": 2453.4,
+ "file_mb": 12.19
+}

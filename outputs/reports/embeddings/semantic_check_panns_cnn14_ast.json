@@ -1,0 +1,450 @@
+{
+ "panns_cnn14": {
+  "baleen_whale": {
+   "windows": [
+    "orcasound_humpback:OS_10_28_2021_19_24_00_@train_5s#00088",
+    "orcasound_humpback:OS_10_28_2021_20_25_00_HB@train_5s#00546",
+    "orcasound_humpback:OS_10_28_2021_19_24_00_@train_5s#00099",
+    "orcasound_humpback:OS_10_28_2021_18_54_00_@train_5s#00436"
+   ],
+   "top3": [
+    [
+     [
+      "Vehicle",
+      0.203
+     ],
+     [
+      "Animal",
+      0.101
+     ],
+     [
+      "Engine",
+      0.093
+     ]
+    ],
+    [
+     [
+      "Ratchet, pawl",
+      0.132
+     ],
+     [
+      "Mechanisms",
+      0.117
+     ],
+     [
+      "Sewing machine",
+      0.1
+     ]
+    ],
+    [
+     [
+      "Engine",
+      0.174
+     ],
+     [
+      "Animal",
+      0.119
+     ],
+     [
+      "Vehicle",
+      0.081
+     ]
+    ],
+    [
+     [
+      "Pour",
+      0.369
+     ],
+     [
+      "Boiling",
+      0.266
+     ],
+     [
+      "Speech",
+      0.247
+     ]
+    ]
+   ],
+   "target_class": "Whale vocalization",
+   "target_rank_of": 527,
+   "target_ranks": [
+    219,
+    54,
+    289,
+    28
+   ]
+  },
+  "toothed_whale": {
+   "windows": [
+    "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562340736_0008@train_5s#00015",
+    "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562340736_0008@train_5s#00016",
+    "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562340736_0010@train_5s#00007",
+    "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562340736_0010@train_5s#00008"
+   ],
+   "top3": [
+    [
+     [
+      "Animal",
+      0.5
+     ],
+     [
+      "Domestic animals, pets",
+      0.254
+     ],
+     [
+      "Cat",
+      0.234
+     ]
+    ],
+    [
+     [
+      "Animal",
+      0.688
+     ],
+     [
+      "Cat",
+      0.384
+     ],
+     [
+      "Domestic animals, pets",
+      0.335
+     ]
+    ],
+    [
+     [
+      "Animal",
+      0.189
+     ],
+     [
+      "Outside, rural or natural",
+      0.142
+     ],
+     [
+      "Environmental noise",
+      0.122
+     ]
+    ],
+    [
+     [
+      "Dental drill, dentist's drill",
+      0.162
+     ],
+     [
+      "Animal",
+      0.16
+     ],
+     [
+      "Outside, rural or natural",
+      0.079
+     ]
+    ]
+   ],
+   "target_class": "Whale vocalization",
+   "target_rank_of": 527,
+   "target_ranks": [
+    209,
+    93,
+    236,
+    243
+   ]
+  },
+  "vessel": {
+   "windows": [
+    "orcasound_vessels:Boat_10/OS_8_31_2017_09_51_00_@train_5s#00000",
+    "orcasound_vessels:Boat_10/OS_8_31_2017_09_51_00_@train_5s#00001",
+    "orcasound_vessels:Boat_10/OS_8_31_2017_09_51_00_@train_5s#00002",
+    "orcasound_vessels:Boat_10/OS_8_31_2017_09_51_00_@train_5s#00003"
+   ],
+   "top3": [
+    [
+     [
+      "Vehicle",
+      0.38
+     ],
+     [
+      "Train",
+      0.262
+     ],
+     [
+      "Rain",
+      0.243
+     ]
+    ],
+    [
+     [
+      "Train",
+      0.352
+     ],
+     [
+      "Vehicle",
+      0.347
+     ],
+     [
+      "Rail transport",
+      0.28
+     ]
+    ],
+    [
+     [
+      "Train",
+      0.299
+     ],
+     [
+      "Vehicle",
+      0.287
+     ],
+     [
+      "Rail transport",
+      0.25
+     ]
+    ],
+    [
+     [
+      "Train",
+      0.367
+     ],
+     [
+      "Rail transport",
+      0.311
+     ],
+     [
+      "Rain",
+      0.283
+     ]
+    ]
+   ],
+   "target_class": "Boat, Water vehicle",
+   "target_rank_of": 527,
+   "target_ranks": [
+    23,
+    19,
+    15,
+    40
+   ]
+  }
+ },
+ "ast": {
+  "baleen_whale": {
+   "windows": [
+    "orcasound_humpback:OS_10_28_2021_20_25_00_HB@train_ast#00266",
+    "orcasound_humpback:OS_10_28_2021_19_24_00_@train_ast#00043",
+    "orcasound_humpback:OS_10_28_2021_19_24_00_@train_ast#00042",
+    "orcasound_humpback:OS_10_28_2021_18_54_00_@train_ast#00151"
+   ],
+   "top3": [
+    [
+     [
+      "Rain on surface",
+      0.087
+     ],
+     [
+      "Whale vocalization",
+      0.084
+     ],
+     [
+      "Rain",
+      0.053
+     ]
+    ],
+    [
+     [
+      "Animal",
+      0.396
+     ],
+     [
+      "Wild animals",
+      0.222
+     ],
+     [
+      "Purr",
+      0.157
+     ]
+    ],
+    [
+     [
+      "Animal",
+      0.532
+     ],
+     [
+      "Wild animals",
+      0.348
+     ],
+     [
+      "Roaring cats (lions, tigers)",
+      0.134
+     ]
+    ],
+    [
+     [
+      "Animal",
+      0.379
+     ],
+     [
+      "Raindrop",
+      0.114
+     ],
+     [
+      "Pour",
+      0.1
+     ]
+    ]
+   ],
+   "target_class": "Whale vocalization",
+   "target_rank_of": 527,
+   "target_ranks": [
+    2,
+    18,
+    11,
+    23
+   ]
+  },
+  "toothed_whale": {
+   "windows": [
+    "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562340736_0016@train_ast#00009",
+    "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562340736_0016@train_ast#00010",
+    "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562340736_0008@train_ast#00007",
+    "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562340736_0010@train_ast#00003"
+   ],
+   "top3": [
+    [
+     [
+      "Animal",
+      0.211
+     ],
+     [
+      "Cat",
+      0.127
+     ],
+     [
+      "Domestic animals, pets",
+      0.123
+     ]
+    ],
+    [
+     [
+      "Animal",
+      0.182
+     ],
+     [
+      "Patter",
+      0.103
+     ],
+     [
+      "Domestic animals, pets",
+      0.083
+     ]
+    ],
+    [
+     [
+      "Insect",
+      0.306
+     ],
+     [
+      "Animal",
+      0.131
+     ],
+     [
+      "Bird",
+      0.131
+     ]
+    ],
+    [
+     [
+      "Outside, rural or natural",
+      0.138
+     ],
+     [
+      "Dental drill, dentist's drill",
+      0.116
+     ],
+     [
+      "Electric toothbrush",
+      0.094
+     ]
+    ]
+   ],
+   "target_class": "Whale vocalization",
+   "target_rank_of": 527,
+   "target_ranks": [
+    180,
+    247,
+    106,
+    241
+   ]
+  },
+  "vessel": {
+   "windows": [
+    "orcasound_vessels:Boat_10/OS_8_31_2017_09_51_00_@train_ast#00000",
+    "orcasound_vessels:Boat_10/OS_8_31_2017_09_51_00_@train_ast#00001",
+    "orcasound_vessels:Boat_10/OS_8_31_2017_09_51_00_@train_ast#00002",
+    "orcasound_vessels:Boat_10/OS_8_31_2017_09_51_00_@train_ast#00003"
+   ],
+   "top3": [
+    [
+     [
+      "Music",
+      0.128
+     ],
+     [
+      "Engine",
+      0.062
+     ],
+     [
+      "Heavy engine (low frequency)",
+      0.051
+     ]
+    ],
+    [
+     [
+      "Train",
+      0.1
+     ],
+     [
+      "Music",
+      0.099
+     ],
+     [
+      "Speech",
+      0.097
+     ]
+    ],
+    [
+     [
+      "Train",
+      0.199
+     ],
+     [
+      "Rail transport",
+      0.137
+     ],
+     [
+      "Railroad car, train wagon",
+      0.137
+     ]
+    ],
+    [
+     [
+      "Rain",
+      0.307
+     ],
+     [
+      "Rain on surface",
+      0.282
+     ],
+     [
+      "Train",
+      0.156
+     ]
+    ]
+   ],
+   "target_class": "Boat, Water vehicle",
+   "target_rank_of": 527,
+   "target_ranks": [
+    40,
+    33,
+    15,
+    17
+   ]
+  }
+ }
+}

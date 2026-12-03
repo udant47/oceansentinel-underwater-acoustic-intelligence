@@ -1,0 +1,22 @@
+# Phase 5 open-set protocol (docs/openset/PROTOCOL.md). Pre-registered before scoring.
+openset:
+  reports_dir: outputs/reports/phase5
+  model_dir: outputs/models/phase5
+  backbone: perch
+  challenger: ast
+  chain_matched_dir: data/embeddings/_p5_chainmatched
+  chain_match_rate: 20000              # Pod.Cast source rate
+  methods:
+    max_probability: {}
+    energy_binary: {}
+    mahalanobis:
+      pca_dims: [32, 128]
+      covariance: [ledoit_wolf]
+      normalize: [standard]
+    knn:
+      k: [1, 10]
+      metric: [cosine]
+  known_acceptance_target: 0.95
+  low_confidence_error_coverage: 0.5
+  bootstrap: {n: 2000, seed: 7}
+  seed: 0

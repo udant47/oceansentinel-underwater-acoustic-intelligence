@@ -1,0 +1,114 @@
+recording_id,split,group_id,source_dataset,status,label,n_windows,negative_reliability
+mbari_pacific_sound:MARS_20160115T020000Z_10min,unlabeled,g0000,mbari_pacific_sound,unlabeled_exploratory,,239,
+mbari_pacific_sound:MARS_20160415T140000Z_10min,unlabeled,g0001,mbari_pacific_sound,unlabeled_exploratory,,239,
+mbari_pacific_sound:MARS_20160815T080000Z_10min,unlabeled,g0002,mbari_pacific_sound,unlabeled_exploratory,,239,
+mbari_pacific_sound:MARS_20161115T200000Z_10min,unlabeled,g0003,mbari_pacific_sound,unlabeled_exploratory,,239,
+mbari_pacific_sound:MARS_20190215T110000Z_10min,unlabeled,g0004,mbari_pacific_sound,unlabeled_exploratory,,239,
+mbari_pacific_sound:MARS_20190915T230000Z_10min,unlabeled,g0005,mbari_pacific_sound,unlabeled_exploratory,,239,
+mbari_pacific_sound:MARS_20220615T050000Z_10min,unlabeled,g0006,mbari_pacific_sound,unlabeled_exploratory,,239,
+mbari_pacific_sound:MARS_20240315T170000Z_10min,unlabeled,g0007,mbari_pacific_sound,unlabeled_exploratory,,239,
+orcasound_humpback:211026-133018-OS-humpback-47min-clip,test,g0008,orcasound_humpback,negative,other,1127,weak (vessel absence unverified)
+orcasound_humpback:OS_10_03_2021_19_34_00_,val,g0009,orcasound_humpback,negative,other,720,weak (vessel absence unverified)
+orcasound_humpback:OS_10_28_2021_18_54_00_,train,g0010,orcasound_humpback,negative,other,720,weak (vessel absence unverified)
+orcasound_humpback:OS_10_28_2021_1900_HB,train,g0010,orcasound_humpback,negative,other,94,weak (vessel absence unverified)
+orcasound_humpback:OS_10_28_2021_19_24_00_,train,g0010,orcasound_humpback,negative,other,720,weak (vessel absence unverified)
+orcasound_humpback:OS_10_28_2021_19_55_00_,train,g0010,orcasound_humpback,negative,other,720,weak (vessel absence unverified)
+orcasound_humpback:OS_10_28_2021_20_25_00_HB,train,g0010,orcasound_humpback,negative,other,720,weak (vessel absence unverified)
+orcasound_podcast:OS_SVeirs_07_05_2019_08_24_00/OS_7_05_2019_08_24_00_,train,g0011,orcasound_podcast,negative,other,720,weak (vessel absence unverified)
+orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562337136_0004,val,g0012,orcasound_podcast,negative,other,24,weak (vessel absence unverified)
+orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562337136_0005,val,g0012,orcasound_podcast,negative,other,24,weak (vessel absence unverified)
+orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562337136_0006,val,g0012,orcasound_podcast,negative,other,24,weak (vessel absence unverified)
+orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562337136_000a,val,g0012,orcasound_podcast,negative,other,24,weak (vessel absence unverified)
+orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562337136_000b,val,g0012,orcasound_podcast,negative,other,24,weak (vessel absence unverified)
+orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562337136_000c,val,g0012,orcasound_podcast,negative,other,24,weak (vessel absence unverified)
+orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562337136_000d,val,g0012,orcasound_podcast,negative,other,24,weak (vessel absence unverified)
+orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562337136_000e,val,g0012,orcasound_podcast,negative,other,24,weak (vessel absence unverified)
+orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562337136_0010,val,g0012,orcasound_podcast,negative,other,24,weak (vessel absence unverified)
+orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562337136_0012,val,g0012,orcasound_podcast,negative,other,24,weak (vessel absence unverified)
+orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562337136_0013,val,g0012,orcasound_podcast,negative,other,24,weak (vessel absence unverified)
+orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562337136_0017,val,g0012,orcasound_podcast,negative,other,24,weak (vessel absence unverified)
+orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562337136_0018,val,g0012,orcasound_podcast,negative,other,24,weak (vessel absence unverified)
+orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562337136_0019,val,g0012,orcasound_podcast,negative,other,24,weak (vessel absence unverified)
+orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562337136_001a,val,g0012,orcasound_podcast,negative,other,24,weak (vessel absence unverified)
+orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562337136_001b,val,g0012,orcasound_podcast,negative,other,24,weak (vessel absence unverified)
+orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562337136_001c,val,g0012,orcasound_podcast,negative,other,24,weak (vessel absence unverified)
+orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562340736_0001,train,g0011,orcasound_podcast,negative,other,24,weak (vessel absence unverified)
+orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562340736_0004,train,g0011,orcasound_podcast,negative,other,24,weak (vessel absence unverified)
+orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562340736_0005,train,g0011,orcasound_podcast,negative,other,24,weak (vessel absence unverified)
+orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562340736_0006,train,g0011,orcasound_podcast,negative,other,24,weak (vessel absence unverified)
+orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562340736_0007,train,g0011,orcasound_podcast,negative,other,24,weak (vessel absence unverified)
+orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562340736_0008,train,g0011,orcasound_podcast,negative,other,24,weak (vessel absence unverified)
+orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562340736_0009,train,g0011,orcasound_podcast,negative,other,24,weak (vessel absence unverified)
+orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562340736_000a,train,g0011,orcasound_podcast,negative,other,24,weak (vessel absence unverified)
+orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562340736_000b,train,g0011,orcasound_podcast,negative,other,24,weak (vessel absence unverified)
+orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562340736_000c,train,g0011,orcasound_podcast,negative,other,24,weak (vessel absence unverified)
+orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562340736_000d,train,g0011,orcasound_podcast,negative,other,24,weak (vessel absence unverified)
+orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562340736_000e,train,g0011,orcasound_podcast,negative,other,24,weak (vessel absence unverified)
+orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562340736_000f,train,g0011,orcasound_podcast,negative,other,24,weak (vessel absence unverified)
+orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562340736_0010,train,g0011,orcasound_podcast,negative,other,24,weak (vessel absence unverified)
+orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562340736_0011,train,g0011,orcasound_podcast,negative,other,24,weak (vessel absence unverified)
+orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562340736_0012,train,g0011,orcasound_podcast,negative,other,24,weak (vessel absence unverified)
+orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562340736_0013,train,g0011,orcasound_podcast,negative,other,24,weak (vessel absence unverified)
+orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562340736_0014,train,g0011,orcasound_podcast,negative,other,24,weak (vessel absence unverified)
+orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562340736_0015,train,g0011,orcasound_podcast,negative,other,24,weak (vessel absence unverified)
+orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562340736_0016,train,g0011,orcasound_podcast,negative,other,24,weak (vessel absence unverified)
+orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562340736_0017,train,g0011,orcasound_podcast,negative,other,24,weak (vessel absence unverified)
+orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562340736_0018,train,g0011,orcasound_podcast,negative,other,24,weak (vessel absence unverified)
+orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562340736_0019,train,g0011,orcasound_podcast,negative,other,24,weak (vessel absence unverified)
+orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562340736_001b,train,g0011,orcasound_podcast,negative,other,24,weak (vessel absence unverified)
+orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562340736_001c,train,g0011,orcasound_podcast,negative,other,24,weak (vessel absence unverified)
+orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562344334_0001,test,g0013,orcasound_podcast,negative,other,24,weak (vessel absence unverified)
+orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562344334_0002,test,g0013,orcasound_podcast,negative,other,24,weak (vessel absence unverified)
+orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562344334_0003,test,g0013,orcasound_podcast,negative,other,24,weak (vessel absence unverified)
+orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562344334_0004,test,g0013,orcasound_podcast,negative,other,24,weak (vessel absence unverified)
+orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562344334_0005,test,g0013,orcasound_podcast,negative,other,24,weak (vessel absence unverified)
+orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562344334_0006,test,g0013,orcasound_podcast,negative,other,24,weak (vessel absence unverified)
+orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562344334_0007,test,g0013,orcasound_podcast,negative,other,24,weak (vessel absence unverified)
+orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562344334_0008,test,g0013,orcasound_podcast,negative,other,24,weak (vessel absence unverified)
+orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562344334_000a,test,g0013,orcasound_podcast,negative,other,24,weak (vessel absence unverified)
+orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562344334_000b,test,g0013,orcasound_podcast,negative,other,24,weak (vessel absence unverified)
+orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562344334_000c,test,g0013,orcasound_podcast,negative,other,24,weak (vessel absence unverified)
+orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562344334_000d,test,g0013,orcasound_podcast,negative,other,24,weak (vessel absence unverified)
+orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562344334_000e,test,g0013,orcasound_podcast,negative,other,24,weak (vessel absence unverified)
+orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562344334_000f,test,g0013,orcasound_podcast,negative,other,24,weak (vessel absence unverified)
+orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562344334_001c,test,g0013,orcasound_podcast,negative,other,24,weak (vessel absence unverified)
+orcasound_podcast:OrcasoundLab09272017_Test/OS_9_27_2017_08_14_00__0001,val,g0014,orcasound_podcast,negative,other,24,weak (vessel absence unverified)
+orcasound_podcast:OrcasoundLab09272017_Test/OS_9_27_2017_08_19_00__0002,test,g0015,orcasound_podcast,negative,other,24,weak (vessel absence unverified)
+orcasound_podcast:OrcasoundLab09272017_Test/OS_9_27_2017_08_25_00__0003,train,g0016,orcasound_podcast,negative,other,24,weak (vessel absence unverified)
+orcasound_podcast:OrcasoundLab09272017_Test/OS_9_27_2017_08_25_00__0004,train,g0016,orcasound_podcast,negative,other,24,weak (vessel absence unverified)
+orcasound_podcast:OrcasoundLab09272017_Test/OS_9_27_2017_08_30_00__0001,val,g0017,orcasound_podcast,negative,other,24,weak (vessel absence unverified)
+orcasound_podcast:OrcasoundLab09272017_Test/OS_9_27_2017_08_30_00__0002,val,g0017,orcasound_podcast,negative,other,24,weak (vessel absence unverified)
+orcasound_podcast:OrcasoundLab09272017_Test/OS_9_27_2017_08_30_00__0003,val,g0017,orcasound_podcast,negative,other,24,weak (vessel absence unverified)
+orcasound_podcast:OrcasoundLab09272017_Test/OS_9_27_2017_08_35_00__0004,train,g0018,orcasound_podcast,negative,other,24,weak (vessel absence unverified)
+orcasound_podcast:OrcasoundLab09272017_Test/OS_9_27_2017_09_02_00__0002,test,g0019,orcasound_podcast,negative,other,24,weak (vessel absence unverified)
+orcasound_podcast:OrcasoundLab09272017_Test/OS_9_27_2017_09_34_00__0002,test,g0020,orcasound_podcast,negative,other,24,weak (vessel absence unverified)
+orcasound_podcast:OrcasoundLab09272017_Test/OS_9_27_2017_10_28_00__0001,val,g0021,orcasound_podcast,negative,other,24,weak (vessel absence unverified)
+orcasound_podcast:OrcasoundLab09272017_Test/OS_9_27_2017_10_49_00__0003,train,g0022,orcasound_podcast,negative,other,24,weak (vessel absence unverified)
+orcasound_podcast:OrcasoundLab09272017_Test/OS_9_27_2017_11_00_00__0004,train,g0023,orcasound_podcast,negative,other,24,weak (vessel absence unverified)
+orcasound_podcast:OrcasoundLab09272017_Test/OS_9_27_2017_11_05_00__0000,train,g0024,orcasound_podcast,negative,other,24,weak (vessel absence unverified)
+orcasound_podcast:OrcasoundLab09272017_Test/OS_9_27_2017_11_26_00__0000,train,g0025,orcasound_podcast,negative,other,24,weak (vessel absence unverified)
+orcasound_podcast:OrcasoundLab09272017_Test/OS_9_27_2017_11_26_00__0002,train,g0025,orcasound_podcast,negative,other,24,weak (vessel absence unverified)
+orcasound_podcast:OrcasoundLab09272017_Test/OS_9_27_2017_11_32_00__0002,test,g0026,orcasound_podcast,negative,other,24,weak (vessel absence unverified)
+orcasound_podcast:OrcasoundLab09272017_Test/OS_9_27_2017_11_32_00__0003,test,g0026,orcasound_podcast,negative,other,24,weak (vessel absence unverified)
+orcasound_podcast:OrcasoundLab09272017_Test/OS_9_27_2017_11_42_00__0000,train,g0027,orcasound_podcast,negative,other,24,weak (vessel absence unverified)
+orcasound_podcast:OrcasoundLab09272017_Test/OS_9_27_2017_11_53_00__0001,train,g0028,orcasound_podcast,negative,other,24,weak (vessel absence unverified)
+orcasound_podcast:OrcasoundLab09272017_Test/OS_9_27_2017_11_58_00__0003,train,g0029,orcasound_podcast,negative,other,24,weak (vessel absence unverified)
+orcasound_sperm_whale:lime_kiln/LK_20180401_065700_000,unknown_eval,g0030,orcasound_sperm_whale,unknown_eval,,23,
+orcasound_sperm_whale:orcasound_lab/OS_3_31_2018_20_20_00_,unknown_eval,g0031,orcasound_sperm_whale,unknown_eval,,720,
+orcasound_vessels:Boat_1/OS_8_30_2017_13_28_00_,test,g0032,orcasound_vessels,positive,vessel,120,
+orcasound_vessels:Boat_10/OS_8_31_2017_09_51_00_,train,g0033,orcasound_vessels,positive,vessel,120,
+orcasound_vessels:Boat_11/OS_8_31_2017_10_12_00_,train,g0034,orcasound_vessels,positive,vessel,120,
+orcasound_vessels:Boat_12/OS_8_31_2017_10_44_00_,train,g0035,orcasound_vessels,positive,vessel,120,
+orcasound_vessels:Boat_13/OS_8_31_2017_11_26_00_,train,g0036,orcasound_vessels,positive,vessel,120,
+orcasound_vessels:Boat_19/OS_8_29_2017_10_33_00_,train,g0037,orcasound_vessels,positive,vessel,120,
+orcasound_vessels:Boat_2/OS_8_30_2017_09_46_00_,train,g0038,orcasound_vessels,positive,vessel,119,
+orcasound_vessels:Boat_3/OS_8_30_2017_09_56_00_,train,g0039,orcasound_vessels,positive,vessel,120,
+orcasound_vessels:Boat_4/OS_8_30_2017_17_23_00_,train,g0040,orcasound_vessels,positive,vessel,120,
+orcasound_vessels:Boat_5/OS_8_31_2017_07_30_00_,val,g0041,orcasound_vessels,positive,vessel,120,
+orcasound_vessels:Boat_6/OS_8_31_2017_07_35_00_,val,g0041,orcasound_vessels,positive,vessel,120,
+orcasound_vessels:Boat_7/OS_8_31_2017_07_41_00_,train,g0042,orcasound_vessels,positive,vessel,120,
+orcasound_vessels:Boat_8/OS_8_31_2017_09_01_00_,train,g0043,orcasound_vessels,positive,vessel,120,
+orcasound_vessels:Boat_9/OS_8_31_2017_09_45_00_,test,g0044,orcasound_vessels,positive,vessel,120,
+orcasound_vessels:Boats_15_16/OS_8_31_2017_12_03_00_,train,g0045,orcasound_vessels,positive,vessel,120,
+orcasound_vessels:Ship_1/OS_8_31_2017_08_12_00_,val,g0046,orcasound_vessels,positive,vessel,120,
+orcasound_vessels:Ship_2_3/OS_8_29_2017_10_28_00_,train,g0037,orcasound_vessels,positive,vessel,120,

@@ -1,0 +1,10 @@
+# Audio Spectrogram Transformer (Gong et al., 2021), AudioSet fine-tuned.
+backbone:
+  name: ast
+  framework: pytorch
+  sample_rate: 16000
+  window_seconds: 10.24       # 1024 frames x 10 ms hop
+  hop_seconds: 5.0
+  input: kaldi_fbank          # 128 mel bins, 25 ms window, 10 ms hop, dataset-level normalization
+  embedding_dim: 768
+  normalize: none

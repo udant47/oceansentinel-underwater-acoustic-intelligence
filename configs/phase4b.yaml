@@ -1,0 +1,27 @@
+# Pre-registered Phase 4B protocol (see docs/training/OPTIMIZATION_PROTOCOL.md).
+phase4b:
+  reports_dir: outputs/reports/phase4b
+  model_dir: outputs/models/phase4b
+  primary_task: srkw_detection
+  primary_backbone: perch
+  challenger_backbone: ast
+  fold_seeds: [1337, 2024, 7]
+  folds: 5
+  adoption_margin: 0.005
+  reference: {scaler: standard, penalty: l2, C: 1.0, class_weight: balanced}
+  ablations:
+    scaling: [none, standard, robust]
+    class_weight: [balanced, none]
+    penalty:
+      - {penalty: l2, C: 0.01}
+      - {penalty: l2, C: 0.1}
+      - {penalty: l2, C: 1.0}
+      - {penalty: l2, C: 10.0}
+      - {penalty: l1, C: 0.1}
+      - {penalty: l1, C: 1.0}
+      - {penalty: elasticnet, C: 1.0, l1_ratio: 0.5}
+    family: [linear_svm_platt, ridge, lda_shrinkage, mlp64x1, mlp128x1, mlp256x1, mlp128x2]
+    partial: [exclude, coverage, overlap]
+  optuna: {trials: 30, seed: 42, objective_fold_seed: 1337, recheck_top: 5}
+  threshold: {stable_range: 0.15, target_recall: 0.90, target_precision: 0.95}
+  bootstrap: {n: 2000, seed: 7}

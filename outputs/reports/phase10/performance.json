@@ -1,0 +1,47 @@
+{
+ "first_data_load_s": 0.97,
+ "server_startup_to_health_s": 3.54,
+ "page_render_headless_s": {
+  "overview": {
+   "s": 3.25,
+   "errors": 0
+  },
+  "recordings": {
+   "s": 0.82,
+   "errors": 0
+  },
+  "timeline": {
+   "s": 0.22,
+   "errors": 0
+  },
+  "events": {
+   "s": 0.27,
+   "errors": 0
+  },
+  "anomaly": {
+   "s": 0.15,
+   "errors": 0
+  },
+  "xai": {
+   "s": 1.42,
+   "errors": 0
+  },
+  "analytics": {
+   "s": 0.53,
+   "errors": 0
+  },
+  "reports": {
+   "s": 0.11,
+   "errors": 0
+  }
+ },
+ "knn_reference_fit_s": 0.16,
+ "knn_query_ms": 6.49,
+ "xai_on_demand_s": 22.8,
+ "xai_worker_reported_s": 20.8,
+ "xai_cached_s": 0.002,
+ "csv_export_s": 0.003,
+ "pdf_export_s": 3.92,
+ "pdf_kb": 1606,
+ "csv_rows": 112
+}

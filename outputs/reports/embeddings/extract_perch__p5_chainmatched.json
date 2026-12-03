@@ -1,0 +1,52 @@
+{
+  "backbone": "perch",
+  "embedder": {
+    "name": "perch",
+    "layers": [
+      "embedding"
+    ],
+    "dims": {
+      "embedding": 1536
+    },
+    "device": "cpu",
+    "precision": "fp32",
+    "tensorflow": "2.22.0",
+    "outputs": [
+      "embedding",
+      "label",
+      "spatial_embedding",
+      "spectrogram"
+    ]
+  },
+  "batch_size": 16,
+  "elapsed_s": 183.2,
+  "peak_rss_mb": 2158.8,
+  "peak_vram_mb": null,
+  "splits": {
+    "val": {
+      "windows": 720,
+      "skipped_existing": 0,
+      "recordings": 1,
+      "audio_s": 1800.32,
+      "load_s": 2.6323544000042602,
+      "prep_s": 2.4314233997138217,
+      "model_s": 67.23778760014102
+    },
+    "test": {
+      "windows": 1127,
+      "skipped_existing": 0,
+      "recordings": 1,
+      "audio_s": 2820.0,
+      "load_s": 4.388102300115861,
+      "prep_s": 3.862041499465704,
+      "model_s": 102.10253070003819
+    }
+  },
+  "files_mb": {
+    "test.h5": 3.76,
+    "val.h5": 2.4
+  },
+  "windows_embedded": 1847,
+  "windows_per_s": 10.08,
+  "s_per_audio_hour": 142.7
+}

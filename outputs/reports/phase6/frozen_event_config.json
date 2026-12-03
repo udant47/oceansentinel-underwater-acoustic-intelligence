@@ -1,0 +1,30 @@
+{
+ "segmentation": {
+  "min_positive_windows": 3,
+  "max_lowconf_bridge": 0,
+  "max_negative_gap": 0,
+  "boundary_shrink_s": 2.0,
+  "min_duration_s": 0.0,
+  "extend_with_lowconf_edges": true,
+  "window_s": 5.0
+ },
+ "matching": {
+  "iou_thresholds": [
+   0.1,
+   0.3,
+   0.5
+  ],
+  "primary_iou": 0.3
+ },
+ "ground_truth": {
+  "primary": "bouts",
+  "bout_gap_s": 2.0,
+  "secondary": "calls",
+  "ignore_overlap_fraction": 0.5
+ },
+ "classifier": "outputs/models/phase4b/perch_srkw_selected.joblib",
+ "openset_policy": "outputs/models/phase5/openset_policy.joblib",
+ "selected_on": "val only (test annotations unused)",
+ "frozen_at": "2026-12-01T23:40:03",
+ "sha256": "a5438ccc24744fe1490bbef20cf32a58f558dd42de0e43aa69529b7c2ed0271c"
+}

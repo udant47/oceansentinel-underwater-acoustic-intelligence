@@ -1,0 +1,10 @@
+# PANNs CNN14 (Kong et al., 2020), AudioSet-pretrained.
+backbone:
+  name: panns_cnn14
+  framework: pytorch
+  sample_rate: 32000          # a 16 kHz variant also exists
+  window_seconds: 5.0         # trained on 10 s clips but fully convolutional; window length is a tunable
+  hop_seconds: 2.5
+  input: waveform             # model contains its own STFT + 64-bin log-mel front end
+  embedding_dim: 2048
+  normalize: none

@@ -1,0 +1,107 @@
+{
+  "n_windows": 96,
+  "input_shape": [
+    160000
+  ],
+  "runs": {
+    "cuda_fp32_bs32": {
+      "windows_per_s": 244.38,
+      "s_per_audio_hour_at_train_hop": 5.9,
+      "peak_rss_mb": 1855.8,
+      "peak_vram_mb": 1149.3,
+      "cosine_vs_reference_min": {
+        "embedding": 1.0,
+        "pooled": 1.0
+      }
+    },
+    "cpu_fp32_bs8": {
+      "windows_per_s": 12.24,
+      "s_per_audio_hour_at_train_hop": 117.6,
+      "peak_rss_mb": 1927.6,
+      "peak_vram_mb": null,
+      "cosine_vs_reference_min": {
+        "embedding": 1.0,
+        "pooled": 0.999999
+      }
+    },
+    "cuda_fp32_bs8": {
+      "windows_per_s": 177.25,
+      "s_per_audio_hour_at_train_hop": 8.1,
+      "peak_rss_mb": 1975.1,
+      "peak_vram_mb": 540.2,
+      "cosine_vs_reference_min": {
+        "embedding": 1.0,
+        "pooled": 1.0
+      }
+    },
+    "cuda_fp32_bs64": {
+      "windows_per_s": 237.93,
+      "s_per_audio_hour_at_train_hop": 6.1,
+      "peak_rss_mb": 1973.6,
+      "peak_vram_mb": 1966.2,
+      "cosine_vs_reference_min": {
+        "embedding": 1.0,
+        "pooled": 1.0
+      }
+    },
+    "cuda_fp16_bs32": {
+      "windows_per_s": 399.22,
+      "s_per_audio_hour_at_train_hop": 3.6,
+      "peak_rss_mb": 2211.9,
+      "peak_vram_mb": 889.0,
+      "cosine_vs_reference_min": {
+        "embedding": NaN,
+        "pooled": NaN
+      }
+    },
+    "cuda_fp16_bs64": {
+      "windows_per_s": 408.54,
+      "s_per_audio_hour_at_train_hop": 3.5,
+      "peak_rss_mb": 2257.1,
+      "peak_vram_mb": 1438.8,
+      "cosine_vs_reference_min": {
+        "embedding": NaN,
+        "pooled": NaN
+      }
+    }
+  },
+  "determinism_max_abs_diff": {
+    "embedding": 0.0,
+    "pooled": 0.0
+  },
+  "batch1_vs_batchN_max_abs_diff": {
+    "embedding": 0.0017214715480804443,
+    "pooled": 0.0003124326467514038
+  },
+  "reference": "cuda_fp32_bs32",
+  "fp16_storage_roundtrip": {
+    "embedding": {
+      "cosine_min": 0.9999999,
+      "max_abs_err": 0.0009450912475585938,
+      "max_abs_value": 3.248539447784424
+    },
+    "pooled": {
+      "cosine_min": 0.9999999,
+      "max_abs_err": 0.00023669004440307617,
+      "max_abs_value": 0.6644509434700012
+    }
+  },
+  "embedding_stats": {
+    "embedding": {
+      "dim": 2048,
+      "norm_mean": 11.021,
+      "norm_std": 0.906,
+      "frac_zero_dims": 0.6768,
+      "duplicate_rows": 0,
+      "finite": true
+    },
+    "pooled": {
+      "dim": 2048,
+      "norm_mean": 1.825,
+      "norm_std": 0.431,
+      "frac_zero_dims": 0.0576,
+      "duplicate_rows": 0,
+      "finite": true
+    }
+  }
+}

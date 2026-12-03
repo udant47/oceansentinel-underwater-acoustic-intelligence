@@ -1,0 +1,1061 @@
+{
+ "orcasound_podcast:OrcasoundLab09272017_Test/OS_9_27_2017_08_14_00__0001": {
+  "archive": "OrcasoundLab09272017_Test",
+  "data_source": "Orcasound_PodCast_Round3",
+  "stream_start_local": "2017-09-27T08:14:00",
+  "rms_dbfs": -39.41,
+  "peak_dbfs": -0.32,
+  "clip_fraction": 0.0,
+  "audio_sha256": "ee94e70d39f88755f5c77e72e890d7f5fd992b96c0100f403c7bbb090594b366",
+  "fingerprint_frames": 241
+ },
+ "orcasound_podcast:OrcasoundLab09272017_Test/OS_9_27_2017_08_19_00__0002": {
+  "archive": "OrcasoundLab09272017_Test",
+  "data_source": "Orcasound_PodCast_Round3",
+  "stream_start_local": "2017-09-27T08:19:00",
+  "rms_dbfs": -34.72,
+  "peak_dbfs": -0.93,
+  "clip_fraction": 0.0,
+  "audio_sha256": "0a2dc5af5a2396fdc42b03c8b729a8c6e248659e78e12c66e14b453622090a35",
+  "fingerprint_frames": 241
+ },
+ "orcasound_podcast:OrcasoundLab09272017_Test/OS_9_27_2017_08_25_00__0003": {
+  "archive": "OrcasoundLab09272017_Test",
+  "data_source": "Orcasound_PodCast_Round3",
+  "stream_start_local": "2017-09-27T08:25:00",
+  "rms_dbfs": -36.63,
+  "peak_dbfs": -0.3,
+  "clip_fraction": 0.0,
+  "audio_sha256": "6e1072da49ac2e5c05a7632b7103fb7a0680c8b570083c19969c71b8a4f1c6ae",
+  "fingerprint_frames": 241
+ },
+ "orcasound_podcast:OrcasoundLab09272017_Test/OS_9_27_2017_08_25_00__0004": {
+  "archive": "OrcasoundLab09272017_Test",
+  "data_source": "Orcasound_PodCast_Round3",
+  "stream_start_local": "2017-09-27T08:25:00",
+  "rms_dbfs": -36.34,
+  "peak_dbfs": -1.78,
+  "clip_fraction": 0.0,
+  "audio_sha256": "c03efb5403c33a4fd893b4e1922b813ebd9050e8160d6e3acbcbad39db3f5619",
+  "fingerprint_frames": 241
+ },
+ "orcasound_podcast:OrcasoundLab09272017_Test/OS_9_27_2017_08_30_00__0001": {
+  "archive": "OrcasoundLab09272017_Test",
+  "data_source": "Orcasound_PodCast_Round3",
+  "stream_start_local": "2017-09-27T08:30:00",
+  "rms_dbfs": -37.44,
+  "peak_dbfs": -3.36,
+  "clip_fraction": 0.0,
+  "audio_sha256": "d1f85b753a558a042a2b053758ab65066d7e4c17195deb5ef664ffda96a1109b",
+  "fingerprint_frames": 241
+ },
+ "orcasound_podcast:OrcasoundLab09272017_Test/OS_9_27_2017_08_30_00__0002": {
+  "archive": "OrcasoundLab09272017_Test",
+  "data_source": "Orcasound_PodCast_Round3",
+  "stream_start_local": "2017-09-27T08:30:00",
+  "rms_dbfs": -37.2,
+  "peak_dbfs": 1.12,
+  "clip_fraction": 1.6326530612244897e-06,
+  "audio_sha256": "1f2f36500f6097c5f2be919f5fcb99f7bc5fb85f8c6cbb5405a3016a40fc93d6",
+  "fingerprint_frames": 241
+ },
+ "orcasound_podcast:OrcasoundLab09272017_Test/OS_9_27_2017_08_30_00__0003": {
+  "archive": "OrcasoundLab09272017_Test",
+  "data_source": "Orcasound_PodCast_Round3",
+  "stream_start_local": "2017-09-27T08:30:00",
+  "rms_dbfs": -36.98,
+  "peak_dbfs": -0.74,
+  "clip_fraction": 0.0,
+  "audio_sha256": "b3881824ba5cb45c0ea194b24d73cd7fe41a7151a7b85a12cd643f2f8c206437",
+  "fingerprint_frames": 241
+ },
+ "orcasound_podcast:OrcasoundLab09272017_Test/OS_9_27_2017_08_35_00__0004": {
+  "archive": "OrcasoundLab09272017_Test",
+  "data_source": "Orcasound_PodCast_Round3",
+  "stream_start_local": "2017-09-27T08:35:00",
+  "rms_dbfs": -36.78,
+  "peak_dbfs": 0.27,
+  "clip_fraction": 8.163265306122448e-06,
+  "audio_sha256": "35761d4c2301cc1e17de9f66b41000406abed298abcb143819809e134446fbd8",
+  "fingerprint_frames": 241
+ },
+ "orcasound_podcast:OrcasoundLab09272017_Test/OS_9_27_2017_09_02_00__0002": {
+  "archive": "OrcasoundLab09272017_Test",
+  "data_source": "Orcasound_PodCast_Round3",
+  "stream_start_local": "2017-09-27T09:02:00",
+  "rms_dbfs": -28.78,
+  "peak_dbfs": -2.26,
+  "clip_fraction": 0.0,
+  "audio_sha256": "f594dc6d8d1168549f4e2dcb550ff2bc869539cf1baf99aa930c9f84d4bf9219",
+  "fingerprint_frames": 241
+ },
+ "orcasound_podcast:OrcasoundLab09272017_Test/OS_9_27_2017_09_34_00__0002": {
+  "archive": "OrcasoundLab09272017_Test",
+  "data_source": "Orcasound_PodCast_Round3",
+  "stream_start_local": "2017-09-27T09:34:00",
+  "rms_dbfs": -32.85,
+  "peak_dbfs": -2.05,
+  "clip_fraction": 0.0,
+  "audio_sha256": "39515f9e4d98b75f7c791d9c8c1bf38578bfee06335c7551c64a51da434c15c8",
+  "fingerprint_frames": 241
+ },
+ "orcasound_podcast:OrcasoundLab09272017_Test/OS_9_27_2017_10_28_00__0001": {
+  "archive": "OrcasoundLab09272017_Test",
+  "data_source": "Orcasound_PodCast_Round3",
+  "stream_start_local": "2017-09-27T10:28:00",
+  "rms_dbfs": -25.74,
+  "peak_dbfs": -4.37,
+  "clip_fraction": 0.0,
+  "audio_sha256": "2f0117e67982176d134bd1379bb93797cfbf203bda061adb14031fba5b697389",
+  "fingerprint_frames": 241
+ },
+ "orcasound_podcast:OrcasoundLab09272017_Test/OS_9_27_2017_10_49_00__0003": {
+  "archive": "OrcasoundLab09272017_Test",
+  "data_source": "Orcasound_PodCast_Round3",
+  "stream_start_local": "2017-09-27T10:49:00",
+  "rms_dbfs": -34.55,
+  "peak_dbfs": -2.87,
+  "clip_fraction": 0.0,
+  "audio_sha256": "ff6340a2fe9239de290de5001f4774025c17ef4c85f3acdb986a81750eb736f9",
+  "fingerprint_frames": 241
+ },
+ "orcasound_podcast:OrcasoundLab09272017_Test/OS_9_27_2017_11_00_00__0004": {
+  "archive": "OrcasoundLab09272017_Test",
+  "data_source": "Orcasound_PodCast_Round3",
+  "stream_start_local": "2017-09-27T11:00:00",
+  "rms_dbfs": -34.13,
+  "peak_dbfs": 0.03,
+  "clip_fraction": 8.163265306122449e-07,
+  "audio_sha256": "1826d74bbbe2e5594a8b31f3769b4c48bf29eb7e3fdcab9c1a2a39b99ffcf89b",
+  "fingerprint_frames": 241
+ },
+ "orcasound_podcast:OrcasoundLab09272017_Test/OS_9_27_2017_11_05_00__0000": {
+  "archive": "OrcasoundLab09272017_Test",
+  "data_source": "Orcasound_PodCast_Round3",
+  "stream_start_local": "2017-09-27T11:05:00",
+  "rms_dbfs": -34.72,
+  "peak_dbfs": 1.57,
+  "clip_fraction": 2.4489795918367347e-06,
+  "audio_sha256": "0b2ffa9cdf344337ef04bf83a8b50b49cf9393429972a800be2511b94b1dd7a6",
+  "fingerprint_frames": 241
+ },
+ "orcasound_podcast:OrcasoundLab09272017_Test/OS_9_27_2017_11_26_00__0000": {
+  "archive": "OrcasoundLab09272017_Test",
+  "data_source": "Orcasound_PodCast_Round3",
+  "stream_start_local": "2017-09-27T11:26:00",
+  "rms_dbfs": -39.58,
+  "peak_dbfs": -4.49,
+  "clip_fraction": 0.0,
+  "audio_sha256": "3189bf94b664d635edb3c880dbc4712fbe191a9edbd39038bd3155f1abe8f850",
+  "fingerprint_frames": 241
+ },
+ "orcasound_podcast:OrcasoundLab09272017_Test/OS_9_27_2017_11_26_00__0002": {
+  "archive": "OrcasoundLab09272017_Test",
+  "data_source": "Orcasound_PodCast_Round3",
+  "stream_start_local": "2017-09-27T11:26:00",
+  "rms_dbfs": -39.18,
+  "peak_dbfs": -2.8,
+  "clip_fraction": 0.0,
+  "audio_sha256": "d716317df74ac64ae95a7ed82ac0bef9843f8e4fee2ac6214ad9665f747872ba",
+  "fingerprint_frames": 241
+ },
+ "orcasound_podcast:OrcasoundLab09272017_Test/OS_9_27_2017_11_32_00__0002": {
+  "archive": "OrcasoundLab09272017_Test",
+  "data_source": "Orcasound_PodCast_Round3",
+  "stream_start_local": "2017-09-27T11:32:00",
+  "rms_dbfs": -38.77,
+  "peak_dbfs": -4.58,
+  "clip_fraction": 0.0,
+  "audio_sha256": "302e272e24432326a037aac9f9631ce0f99e0f7249ef744ee606fd05745d8617",
+  "fingerprint_frames": 241
+ },
+ "orcasound_podcast:OrcasoundLab09272017_Test/OS_9_27_2017_11_32_00__0003": {
+  "archive": "OrcasoundLab09272017_Test",
+  "data_source": "Orcasound_PodCast_Round3",
+  "stream_start_local": "2017-09-27T11:32:00",
+  "rms_dbfs": -37.58,
+  "peak_dbfs": -0.21,
+  "clip_fraction": 0.0,
+  "audio_sha256": "c28e418eb13555a31af5f452dcb3571dd71a3919bb4a565a15d1611308b4d87e",
+  "fingerprint_frames": 241
+ },
+ "orcasound_podcast:OrcasoundLab09272017_Test/OS_9_27_2017_11_42_00__0000": {
+  "archive": "OrcasoundLab09272017_Test",
+  "data_source": "Orcasound_PodCast_Round3",
+  "stream_start_local": "2017-09-27T11:42:00",
+  "rms_dbfs": -36.86,
+  "peak_dbfs": -3.36,
+  "clip_fraction": 0.0,
+  "audio_sha256": "06181830421898226b5906633dd7eec611b397abff51ba168f4490e91ce821a5",
+  "fingerprint_frames": 241
+ },
+ "orcasound_podcast:OrcasoundLab09272017_Test/OS_9_27_2017_11_53_00__0001": {
+  "archive": "OrcasoundLab09272017_Test",
+  "data_source": "Orcasound_PodCast_Round3",
+  "stream_start_local": "2017-09-27T11:53:00",
+  "rms_dbfs": -39.32,
+  "peak_dbfs": -1.27,
+  "clip_fraction": 0.0,
+  "audio_sha256": "64b28747d6f8e977cb66487cd93f5885c3dc4d18fb9aa96c14d8e99aa3a03297",
+  "fingerprint_frames": 241
+ },
+ "orcasound_podcast:OrcasoundLab09272017_Test/OS_9_27_2017_11_58_00__0003": {
+  "archive": "OrcasoundLab09272017_Test",
+  "data_source": "Orcasound_PodCast_Round3",
+  "stream_start_local": "2017-09-27T11:58:00",
+  "rms_dbfs": -38.59,
+  "peak_dbfs": -2.15,
+  "clip_fraction": 0.0,
+  "audio_sha256": "2cb5af91e3052111ea6ac485295e6d097f5f7c9ac0b74538e77f5369cd829f14",
+  "fingerprint_frames": 241
+ },
+ "orcasound_podcast:OS_SVeirs_07_05_2019_08_24_00/OS_7_05_2019_08_24_00_": {
+  "archive": "OS_SVeirs_07_05_2019_08_24_00",
+  "data_source": "",
+  "stream_start_local": "2019-07-05T08:24:00",
+  "rms_dbfs": -33.68,
+  "peak_dbfs": -2.24,
+  "clip_fraction": 0.0,
+  "audio_sha256": "e5c75614e745b0c234b1df0e54c9d0157e04fb4cd718f27fea9707f05a96c959",
+  "fingerprint_frames": 7196
+ },
+ "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562337136_0004": {
+  "archive": "OrcasoundLab07052019_PodCastRound2",
+  "data_source": "Orcasound_PodCast_Round2",
+  "stream_start_local": "",
+  "rms_dbfs": -40.79,
+  "peak_dbfs": -12.91,
+  "clip_fraction": 0.0,
+  "audio_sha256": "e0468c72f71c0eb34b28bcfd5398da9876f8c499ce1fb4eac95a7169cc6e96ff",
+  "fingerprint_frames": 241
+ },
+ "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562337136_0005": {
+  "archive": "OrcasoundLab07052019_PodCastRound2",
+  "data_source": "Orcasound_PodCast_Round2",
+  "stream_start_local": "",
+  "rms_dbfs": -39.74,
+  "peak_dbfs": -4.31,
+  "clip_fraction": 0.0,
+  "audio_sha256": "dd7fc22c91b86258757ed68f354c3258dce6c9a375da9cb560623d63fcf2745c",
+  "fingerprint_frames": 241
+ },
+ "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562337136_0006": {
+  "archive": "OrcasoundLab07052019_PodCastRound2",
+  "data_source": "Orcasound_PodCast_Round2",
+  "stream_start_local": "",
+  "rms_dbfs": -31.48,
+  "peak_dbfs": -4.78,
+  "clip_fraction": 0.0,
+  "audio_sha256": "267f2fde93997e2176103b1ddfa3cd5c76bc1e52fa62fbb91ee1693218a30da8",
+  "fingerprint_frames": 241
+ },
+ "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562337136_000a": {
+  "archive": "OrcasoundLab07052019_PodCastRound2",
+  "data_source": "Orcasound_PodCast_Round2",
+  "stream_start_local": "",
+  "rms_dbfs": -36.19,
+  "peak_dbfs": -9.47,
+  "clip_fraction": 0.0,
+  "audio_sha256": "b218bff150d5db148401aa5d8a067ef2442fc47f51ff66d0cfae28f1a7642e08",
+  "fingerprint_frames": 241
+ },
+ "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562337136_000b": {
+  "archive": "OrcasoundLab07052019_PodCastRound2",
+  "data_source": "Orcasound_PodCast_Round2",
+  "stream_start_local": "",
+  "rms_dbfs": -33.88,
+  "peak_dbfs": -2.03,
+  "clip_fraction": 0.0,
+  "audio_sha256": "55f1a2b08d8500167d084f6d26140fa79e3d402d0fd80750b4242dd1184e1c52",
+  "fingerprint_frames": 241
+ },
+ "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562337136_000c": {
+  "archive": "OrcasoundLab07052019_PodCastRound2",
+  "data_source": "Orcasound_PodCast_Round2",
+  "stream_start_local": "",
+  "rms_dbfs": -31.46,
+  "peak_dbfs": -7.95,
+  "clip_fraction": 0.0,
+  "audio_sha256": "cb6aa2ad35840097ffe5c6b83eec17a345668dcaa9467daae9c0a9f96e98e6ef",
+  "fingerprint_frames": 241
+ },
+ "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562337136_000d": {
+  "archive": "OrcasoundLab07052019_PodCastRound2",
+  "data_source": "Orcasound_PodCast_Round2",
+  "stream_start_local": "",
+  "rms_dbfs": -30.03,
+  "peak_dbfs": -5.01,
+  "clip_fraction": 0.0,
+  "audio_sha256": "22af9fe8482546b8b66061cb19887bd1cf20c8488da3c1b8f4aa9fd321c61162",
+  "fingerprint_frames": 241
+ },
+ "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562337136_000e": {
+  "archive": "OrcasoundLab07052019_PodCastRound2",
+  "data_source": "Orcasound_PodCast_Round2",
+  "stream_start_local": "",
+  "rms_dbfs": -27.91,
+  "peak_dbfs": -5.68,
+  "clip_fraction": 0.0,
+  "audio_sha256": "01abc2c8487fdd4939b770c118f384150ccdb3c0a2d1a4d1009688872cab4357",
+  "fingerprint_frames": 241
+ },
+ "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562337136_0010": {
+  "archive": "OrcasoundLab07052019_PodCastRound2",
+  "data_source": "Orcasound_PodCast_Round2",
+  "stream_start_local": "",
+  "rms_dbfs": -26.77,
+  "peak_dbfs": -3.6,
+  "clip_fraction": 0.0,
+  "audio_sha256": "89010f32378d582132e8c85d7d763e5521b245d59c84c914bceeb55355d5e2f0",
+  "fingerprint_frames": 241
+ },
+ "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562337136_0012": {
+  "archive": "OrcasoundLab07052019_PodCastRound2",
+  "data_source": "Orcasound_PodCast_Round2",
+  "stream_start_local": "",
+  "rms_dbfs": -26.77,
+  "peak_dbfs": -5.66,
+  "clip_fraction": 0.0,
+  "audio_sha256": "76561db51729973c88e921a9dabd1a843ebaa70bd79e3771e4919b58364a6579",
+  "fingerprint_frames": 241
+ },
+ "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562337136_0013": {
+  "archive": "OrcasoundLab07052019_PodCastRound2",
+  "data_source": "Orcasound_PodCast_Round2",
+  "stream_start_local": "",
+  "rms_dbfs": -24.96,
+  "peak_dbfs": -4.25,
+  "clip_fraction": 0.0,
+  "audio_sha256": "77682fb237de8ed887886a84446af424c5ac1ae515760d55b56af0d2143fbb93",
+  "fingerprint_frames": 241
+ },
+ "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562337136_0017": {
+  "archive": "OrcasoundLab07052019_PodCastRound2",
+  "data_source": "Orcasound_PodCast_Round2",
+  "stream_start_local": "",
+  "rms_dbfs": -22.85,
+  "peak_dbfs": -3.15,
+  "clip_fraction": 0.0,
+  "audio_sha256": "a5206f13e1b9cc72327253ca526adfe2f9cc5040f359dee11520029252459a53",
+  "fingerprint_frames": 241
+ },
+ "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562337136_0018": {
+  "archive": "OrcasoundLab07052019_PodCastRound2",
+  "data_source": "Orcasound_PodCast_Round2",
+  "stream_start_local": "",
+  "rms_dbfs": -23.08,
+  "peak_dbfs": -3.02,
+  "clip_fraction": 0.0,
+  "audio_sha256": "5cd46371066f12eb01f926a6bf9f21304cb047e15825ac53e6ef642a90ba979a",
+  "fingerprint_frames": 241
+ },
+ "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562337136_0019": {
+  "archive": "OrcasoundLab07052019_PodCastRound2",
+  "data_source": "Orcasound_PodCast_Round2",
+  "stream_start_local": "",
+  "rms_dbfs": -23.1,
+  "peak_dbfs": -2.19,
+  "clip_fraction": 0.0,
+  "audio_sha256": "1b25e72f238cd50d879690d79924aca58fb66350049eb9123a5ddaa5af11ff1a",
+  "fingerprint_frames": 241
+ },
+ "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562337136_001a": {
+  "archive": "OrcasoundLab07052019_PodCastRound2",
+  "data_source": "Orcasound_PodCast_Round2",
+  "stream_start_local": "",
+  "rms_dbfs": -23.27,
+  "peak_dbfs": -3.04,
+  "clip_fraction": 0.0,
+  "audio_sha256": "d5f98b319c5a455a5a59f2152930511d788df353c4b1d07c7de3b24fab70834a",
+  "fingerprint_frames": 241
+ },
+ "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562337136_001b": {
+  "archive": "OrcasoundLab07052019_PodCastRound2",
+  "data_source": "Orcasound_PodCast_Round2",
+  "stream_start_local": "",
+  "rms_dbfs": -25.1,
+  "peak_dbfs": -2.12,
+  "clip_fraction": 0.0,
+  "audio_sha256": "578b8d6087d8cfcd6ee6328a20614d5fd5a9435a93aef03fc80aa463c45ed324",
+  "fingerprint_frames": 241
+ },
+ "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562337136_001c": {
+  "archive": "OrcasoundLab07052019_PodCastRound2",
+  "data_source": "Orcasound_PodCast_Round2",
+  "stream_start_local": "",
+  "rms_dbfs": -24.4,
+  "peak_dbfs": -1.91,
+  "clip_fraction": 0.0,
+  "audio_sha256": "6a4e81fddd215fd6aa4977d4d5516e0cddadec66801e7098bbf5e77ba9a448ce",
+  "fingerprint_frames": 241
+ },
+ "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562340736_0001": {
+  "archive": "OrcasoundLab07052019_PodCastRound2",
+  "data_source": "Orcasound_PodCast_Round2",
+  "stream_start_local": "",
+  "rms_dbfs": -38.86,
+  "peak_dbfs": -9.1,
+  "clip_fraction": 0.0,
+  "audio_sha256": "cef536f96f916b4f2f2f0e6a56adc6d11bbd18214ea720315b8415754f4c834f",
+  "fingerprint_frames": 241
+ },
+ "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562340736_0004": {
+  "archive": "OrcasoundLab07052019_PodCastRound2",
+  "data_source": "Orcasound_PodCast_Round2",
+  "stream_start_local": "",
+  "rms_dbfs": -36.87,
+  "peak_dbfs": -10.09,
+  "clip_fraction": 0.0,
+  "audio_sha256": "ffb07192519c64b39726cb459878db9f94c376b714f2ca48403afd220ec7b3db",
+  "fingerprint_frames": 241
+ },
+ "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562340736_0005": {
+  "archive": "OrcasoundLab07052019_PodCastRound2",
+  "data_source": "Orcasound_PodCast_Round2",
+  "stream_start_local": "",
+  "rms_dbfs": -38.9,
+  "peak_dbfs": -8.99,
+  "clip_fraction": 0.0,
+  "audio_sha256": "3d25136ee7a467c166c4ea76ff9ca291d5727f7b8b570ef3131be3d402fd85bb",
+  "fingerprint_frames": 241
+ },
+ "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562340736_0006": {
+  "archive": "OrcasoundLab07052019_PodCastRound2",
+  "data_source": "Orcasound_PodCast_Round2",
+  "stream_start_local": "",
+  "rms_dbfs": -40.5,
+  "peak_dbfs": -4.3,
+  "clip_fraction": 0.0,
+  "audio_sha256": "15c590a98334b3d0370c8176223a8be764ec14cf967c3d6622b975916287aabe",
+  "fingerprint_frames": 241
+ },
+ "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562340736_0007": {
+  "archive": "OrcasoundLab07052019_PodCastRound2",
+  "data_source": "Orcasound_PodCast_Round2",
+  "stream_start_local": "",
+  "rms_dbfs": -40.33,
+  "peak_dbfs": -10.56,
+  "clip_fraction": 0.0,
+  "audio_sha256": "cb251d8336da33e72dd72e2d63f3cbc2cda90ee471f386cac09969d17148fe59",
+  "fingerprint_frames": 241
+ },
+ "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562340736_0008": {
+  "archive": "OrcasoundLab07052019_PodCastRound2",
+  "data_source": "Orcasound_PodCast_Round2",
+  "stream_start_local": "",
+  "rms_dbfs": -38.86,
+  "peak_dbfs": -8.37,
+  "clip_fraction": 0.0,
+  "audio_sha256": "277c038f5ac7e4dbc535f1186c68b711fd86b1137171b5e86dc6dfebb40bd437",
+  "fingerprint_frames": 241
+ },
+ "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562340736_0009": {
+  "archive": "OrcasoundLab07052019_PodCastRound2",
+  "data_source": "Orcasound_PodCast_Round2",
+  "stream_start_local": "",
+  "rms_dbfs": -38.98,
+  "peak_dbfs": -6.77,
+  "clip_fraction": 0.0,
+  "audio_sha256": "eb4a9f033931e7156dc49610f5ad437830b1e85b6675b85ac52267ac3664ea0a",
+  "fingerprint_frames": 241
+ },
+ "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562340736_000a": {
+  "archive": "OrcasoundLab07052019_PodCastRound2",
+  "data_source": "Orcasound_PodCast_Round2",
+  "stream_start_local": "",
+  "rms_dbfs": -38.07,
+  "peak_dbfs": -5.62,
+  "clip_fraction": 0.0,
+  "audio_sha256": "16d4580b39858b926c70e9be4e25a6bd4251dec24af9d2cc5a8c3b098535528d",
+  "fingerprint_frames": 241
+ },
+ "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562340736_000b": {
+  "archive": "OrcasoundLab07052019_PodCastRound2",
+  "data_source": "Orcasound_PodCast_Round2",
+  "stream_start_local": "",
+  "rms_dbfs": -39.17,
+  "peak_dbfs": -7.99,
+  "clip_fraction": 0.0,
+  "audio_sha256": "cd70ed9fd05fdd67a04eedd2188b774a21791a14116840eeaeec303d3251598b",
+  "fingerprint_frames": 241
+ },
+ "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562340736_000c": {
+  "archive": "OrcasoundLab07052019_PodCastRound2",
+  "data_source": "Orcasound_PodCast_Round2",
+  "stream_start_local": "",
+  "rms_dbfs": -37.93,
+  "peak_dbfs": -4.72,
+  "clip_fraction": 0.0,
+  "audio_sha256": "ba6734a72e867d0c8ff13eb1ff7b542316b8b005ba603f8cd0ea0e18e85e9dc4",
+  "fingerprint_frames": 241
+ },
+ "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562340736_000d": {
+  "archive": "OrcasoundLab07052019_PodCastRound2",
+  "data_source": "Orcasound_PodCast_Round2",
+  "stream_start_local": "",
+  "rms_dbfs": -37.79,
+  "peak_dbfs": -10.13,
+  "clip_fraction": 0.0,
+  "audio_sha256": "a6a80d0a9e3ba0e947f7ff0c444ecfa5b6c485282534adeb777e18156753ab0d",
+  "fingerprint_frames": 241
+ },
+ "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562340736_000e": {
+  "archive": "OrcasoundLab07052019_PodCastRound2",
+  "data_source": "Orcasound_PodCast_Round2",
+  "stream_start_local": "",
+  "rms_dbfs": -37.78,
+  "peak_dbfs": -2.42,
+  "clip_fraction": 0.0,
+  "audio_sha256": "4db93eb2d4d6327128875538179dffadbff5fefdc96316f1714087300b2b2cf1",
+  "fingerprint_frames": 241
+ },
+ "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562340736_000f": {
+  "archive": "OrcasoundLab07052019_PodCastRound2",
+  "data_source": "Orcasound_PodCast_Round2",
+  "stream_start_local": "",
+  "rms_dbfs": -36.83,
+  "peak_dbfs": -8.11,
+  "clip_fraction": 0.0,
+  "audio_sha256": "0a1039b3264807991edd6d774340342603ee5b38ba266b523fa3fe2c76440740",
+  "fingerprint_frames": 241
+ },
+ "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562340736_0010": {
+  "archive": "OrcasoundLab07052019_PodCastRound2",
+  "data_source": "Orcasound_PodCast_Round2",
+  "stream_start_local": "",
+  "rms_dbfs": -24.63,
+  "peak_dbfs": -1.61,
+  "clip_fraction": 0.0,
+  "audio_sha256": "e53e3e0a7ffe71fde62850c5cb7dc5fa3c4a5913406213f13d6c11d956ecb85a",
+  "fingerprint_frames": 241
+ },
+ "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562340736_0011": {
+  "archive": "OrcasoundLab07052019_PodCastRound2",
+  "data_source": "Orcasound_PodCast_Round2",
+  "stream_start_local": "",
+  "rms_dbfs": -16.51,
+  "peak_dbfs": -1.51,
+  "clip_fraction": 0.0,
+  "audio_sha256": "56c04b184bde85db2f67a874296afa2a610a540c1d80eccf63920adee5b701a4",
+  "fingerprint_frames": 241
+ },
+ "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562340736_0012": {
+  "archive": "OrcasoundLab07052019_PodCastRound2",
+  "data_source": "Orcasound_PodCast_Round2",
+  "stream_start_local": "",
+  "rms_dbfs": -34.97,
+  "peak_dbfs": -7.24,
+  "clip_fraction": 0.0,
+  "audio_sha256": "0fbc578fdf450e62070956637ec99503d246f82966195149e52fd65f2cc803a0",
+  "fingerprint_frames": 241
+ },
+ "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562340736_0013": {
+  "archive": "OrcasoundLab07052019_PodCastRound2",
+  "data_source": "Orcasound_PodCast_Round2",
+  "stream_start_local": "",
+  "rms_dbfs": -38.25,
+  "peak_dbfs": -8.88,
+  "clip_fraction": 0.0,
+  "audio_sha256": "d034134d26e13c7e1c5ca5c41ed9dbcb1ace98826ffa614e7c6754af61b98c25",
+  "fingerprint_frames": 241
+ },
+ "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562340736_0014": {
+  "archive": "OrcasoundLab07052019_PodCastRound2",
+  "data_source": "Orcasound_PodCast_Round2",
+  "stream_start_local": "",
+  "rms_dbfs": -37.37,
+  "peak_dbfs": -4.03,
+  "clip_fraction": 0.0,
+  "audio_sha256": "825d38858e2ec7b4b28e90af7235f76fdf5bd41fa5541057b959ad4f1ad2cfc0",
+  "fingerprint_frames": 241
+ },
+ "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562340736_0015": {
+  "archive": "OrcasoundLab07052019_PodCastRound2",
+  "data_source": "Orcasound_PodCast_Round2",
+  "stream_start_local": "",
+  "rms_dbfs": -37.74,
+  "peak_dbfs": -7.83,
+  "clip_fraction": 0.0,
+  "audio_sha256": "d911fd3eaa46af69f6d0765086a779fcc06244e66d78f53a20d6dced7eca12bd",
+  "fingerprint_frames": 241
+ },
+ "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562340736_0016": {
+  "archive": "OrcasoundLab07052019_PodCastRound2",
+  "data_source": "Orcasound_PodCast_Round2",
+  "stream_start_local": "",
+  "rms_dbfs": -35.54,
+  "peak_dbfs": -5.47,
+  "clip_fraction": 0.0,
+  "audio_sha256": "928143eb37a9352e86840ee518844471edb1b65dd4ec2dd03c67b3523f8d02b9",
+  "fingerprint_frames": 241
+ },
+ "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562340736_0017": {
+  "archive": "OrcasoundLab07052019_PodCastRound2",
+  "data_source": "Orcasound_PodCast_Round2",
+  "stream_start_local": "",
+  "rms_dbfs": -37.77,
+  "peak_dbfs": -5.79,
+  "clip_fraction": 0.0,
+  "audio_sha256": "cd1386b29d99ad5d3be4a25ae14ea64f634fddb08ed73a15c1d0b2959daf81b6",
+  "fingerprint_frames": 241
+ },
+ "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562340736_0018": {
+  "archive": "OrcasoundLab07052019_PodCastRound2",
+  "data_source": "Orcasound_PodCast_Round2",
+  "stream_start_local": "",
+  "rms_dbfs": -36.94,
+  "peak_dbfs": -5.13,
+  "clip_fraction": 0.0,
+  "audio_sha256": "40c972a1bc570ef3c1202f1262afcfb94e59893c3e68c6914bd6b495307b9826",
+  "fingerprint_frames": 241
+ },
+ "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562340736_0019": {
+  "archive": "OrcasoundLab07052019_PodCastRound2",
+  "data_source": "Orcasound_PodCast_Round2",
+  "stream_start_local": "",
+  "rms_dbfs": -34.41,
+  "peak_dbfs": -10.31,
+  "clip_fraction": 0.0,
+  "audio_sha256": "8322fcce7412b0c3b2e004779f9d911bda817b778bb8b0f6d75d86dbb36bcd83",
+  "fingerprint_frames": 241
+ },
+ "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562340736_001b": {
+  "archive": "OrcasoundLab07052019_PodCastRound2",
+  "data_source": "Orcasound_PodCast_Round2",
+  "stream_start_local": "",
+  "rms_dbfs": -32.73,
+  "peak_dbfs": -8.88,
+  "clip_fraction": 0.0,
+  "audio_sha256": "fe63d626a9b6d92f57412bdc4923609d1a60b1ad26e3e25cc90bb8d96e18eea3",
+  "fingerprint_frames": 241
+ },
+ "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562340736_001c": {
+  "archive": "OrcasoundLab07052019_PodCastRound2",
+  "data_source": "Orcasound_PodCast_Round2",
+  "stream_start_local": "",
+  "rms_dbfs": -32.64,
+  "peak_dbfs": -3.68,
+  "clip_fraction": 0.0,
+  "audio_sha256": "73b8d9fe19a6d69f76e91e99ace63f78aff553390e0327c1becd5904e5472137",
+  "fingerprint_frames": 241
+ },
+ "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562344334_0001": {
+  "archive": "OrcasoundLab07052019_PodCastRound2",
+  "data_source": "Orcasound_PodCast_Round2",
+  "stream_start_local": "",
+  "rms_dbfs": -33.2,
+  "peak_dbfs": -12.26,
+  "clip_fraction": 0.0,
+  "audio_sha256": "c1da39f3210f23777a482fd2a02b2cde7d4ab59a2492d123bbb9eebc298c4d69",
+  "fingerprint_frames": 241
+ },
+ "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562344334_0002": {
+  "archive": "OrcasoundLab07052019_PodCastRound2",
+  "data_source": "Orcasound_PodCast_Round2",
+  "stream_start_local": "",
+  "rms_dbfs": -33.95,
+  "peak_dbfs": -4.25,
+  "clip_fraction": 0.0,
+  "audio_sha256": "a61b29b0ef05fa6b256a6dc80f2b7447c4e4fcf1ef38f3c9de8408ec350cfaff",
+  "fingerprint_frames": 241
+ },
+ "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562344334_0003": {
+  "archive": "OrcasoundLab07052019_PodCastRound2",
+  "data_source": "Orcasound_PodCast_Round2",
+  "stream_start_local": "",
+  "rms_dbfs": -33.07,
+  "peak_dbfs": -6.75,
+  "clip_fraction": 0.0,
+  "audio_sha256": "fbd69e9250be6962ca1dba935771ea1c10889c5af94e89eb1b8a0f4d2580da8d",
+  "fingerprint_frames": 241
+ },
+ "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562344334_0004": {
+  "archive": "OrcasoundLab07052019_PodCastRound2",
+  "data_source": "Orcasound_PodCast_Round2",
+  "stream_start_local": "",
+  "rms_dbfs": -32.54,
+  "peak_dbfs": -4.29,
+  "clip_fraction": 0.0,
+  "audio_sha256": "0d1c26114a74e15f06b1590ff74a43acf2ac6ed94bd02011455cfca7c04cb61b",
+  "fingerprint_frames": 241
+ },
+ "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562344334_0005": {
+  "archive": "OrcasoundLab07052019_PodCastRound2",
+  "data_source": "Orcasound_PodCast_Round2",
+  "stream_start_local": "",
+  "rms_dbfs": -32.59,
+  "peak_dbfs": -8.6,
+  "clip_fraction": 0.0,
+  "audio_sha256": "80e758518725e11b0070b55cd49bca1e33b0fff841c5728d9d723ac5f133c071",
+  "fingerprint_frames": 241
+ },
+ "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562344334_0006": {
+  "archive": "OrcasoundLab07052019_PodCastRound2",
+  "data_source": "Orcasound_PodCast_Round2",
+  "stream_start_local": "",
+  "rms_dbfs": -31.53,
+  "peak_dbfs": -3.75,
+  "clip_fraction": 0.0,
+  "audio_sha256": "3c5d05a57caa5c094d724353e3adf9513c55455670755614fbfd924a6be91039",
+  "fingerprint_frames": 241
+ },
+ "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562344334_0007": {
+  "archive": "OrcasoundLab07052019_PodCastRound2",
+  "data_source": "Orcasound_PodCast_Round2",
+  "stream_start_local": "",
+  "rms_dbfs": -29.97,
+  "peak_dbfs": -4.96,
+  "clip_fraction": 0.0,
+  "audio_sha256": "92474e64759e03a0a3149098f1374019f019500279b94ab8adaaeaaa87dcc4d1",
+  "fingerprint_frames": 241
+ },
+ "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562344334_0008": {
+  "archive": "OrcasoundLab07052019_PodCastRound2",
+  "data_source": "Orcasound_PodCast_Round2",
+  "stream_start_local": "",
+  "rms_dbfs": -32.72,
+  "peak_dbfs": -6.9,
+  "clip_fraction": 0.0,
+  "audio_sha256": "32087a0e4473e0c28b6345bf81e3962aeaa90cad65d98e5088aa289fd93d90dd",
+  "fingerprint_frames": 241
+ },
+ "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562344334_000a": {
+  "archive": "OrcasoundLab07052019_PodCastRound2",
+  "data_source": "Orcasound_PodCast_Round2",
+  "stream_start_local": "",
+  "rms_dbfs": -31.78,
+  "peak_dbfs": -9.66,
+  "clip_fraction": 0.0,
+  "audio_sha256": "e2ffa47791eb1298d054c24f6f4f84ef96fa5eeb5ef713b7ac816e20307db7d4",
+  "fingerprint_frames": 241
+ },
+ "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562344334_000b": {
+  "archive": "OrcasoundLab07052019_PodCastRound2",
+  "data_source": "Orcasound_PodCast_Round2",
+  "stream_start_local": "",
+  "rms_dbfs": -28.62,
+  "peak_dbfs": -2.8,
+  "clip_fraction": 0.0,
+  "audio_sha256": "1947e4da1ec975f15ecf3778ea5429cc922b485d84308be3b97fb013c1133d17",
+  "fingerprint_frames": 241
+ },
+ "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562344334_000c": {
+  "archive": "OrcasoundLab07052019_PodCastRound2",
+  "data_source": "Orcasound_PodCast_Round2",
+  "stream_start_local": "",
+  "rms_dbfs": -31.88,
+  "peak_dbfs": -4.22,
+  "clip_fraction": 0.0,
+  "audio_sha256": "df34148f997c72278c29ee2ea44a1f5b0ae2ff9cbe093c70771111b94e0a5d4a",
+  "fingerprint_frames": 241
+ },
+ "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562344334_000d": {
+  "archive": "OrcasoundLab07052019_PodCastRound2",
+  "data_source": "Orcasound_PodCast_Round2",
+  "stream_start_local": "",
+  "rms_dbfs": -31.76,
+  "peak_dbfs": -4.35,
+  "clip_fraction": 0.0,
+  "audio_sha256": "285c9ca030354c3e6c48cef2b188584d428d5e7592152b21ba6bf01e6d569c64",
+  "fingerprint_frames": 241
+ },
+ "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562344334_000e": {
+  "archive": "OrcasoundLab07052019_PodCastRound2",
+  "data_source": "Orcasound_PodCast_Round2",
+  "stream_start_local": "",
+  "rms_dbfs": -31.34,
+  "peak_dbfs": -3.1,
+  "clip_fraction": 0.0,
+  "audio_sha256": "10728db3c530a78f8d5f981ce28e34f107ac1a7d07ea4b5a73af58f89762f415",
+  "fingerprint_frames": 241
+ },
+ "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562344334_000f": {
+  "archive": "OrcasoundLab07052019_PodCastRound2",
+  "data_source": "Orcasound_PodCast_Round2",
+  "stream_start_local": "",
+  "rms_dbfs": -30.98,
+  "peak_dbfs": -3.37,
+  "clip_fraction": 0.0,
+  "audio_sha256": "74ade3457c8cced397b4666998702fb176152065fd6374698fc1640939df06df",
+  "fingerprint_frames": 241
+ },
+ "orcasound_podcast:OrcasoundLab07052019_PodCastRound2/1562344334_001c": {
+  "archive": "OrcasoundLab07052019_PodCastRound2",
+  "data_source": "Orcasound_PodCast_Round2",
+  "stream_start_local": "",
+  "rms_dbfs": -34.43,
+  "peak_dbfs": -4.42,
+  "clip_fraction": 0.0,
+  "audio_sha256": "332d67a3b1088b4d01528fede489b191453a8506c6c6af23e54dea28b69bffb5",
+  "fingerprint_frames": 241
+ },
+ "orcasound_humpback:211026-133018-OS-humpback-47min-clip": {
+  "channels_identical": false,
+  "rms_dbfs": -44.77,
+  "peak_dbfs": 0.0,
+  "clip_fraction": 1.6082082951383864e-08,
+  "audio_sha256": "5a4ef5f472c256ec80dc9dd4f98eb551187d34c4bc112d161aef002e7225d2ad",
+  "fingerprint_frames": 11276
+ },
+ "orcasound_humpback:OS_10_03_2021_19_34_00_": {
+  "channels_identical": false,
+  "rms_dbfs": -31.6,
+  "peak_dbfs": -1.47,
+  "clip_fraction": 0.0,
+  "audio_sha256": "9fa03f8799bdcfc0b49be237265fc36fd5122113f266ff83c2313c59bd116ba4",
+  "fingerprint_frames": 7197
+ },
+ "orcasound_humpback:OS_10_28_2021_18_54_00_": {
+  "channels_identical": false,
+  "rms_dbfs": -36.07,
+  "peak_dbfs": -1.47,
+  "clip_fraction": 0.0,
+  "audio_sha256": "7c4a96698a20d7047c252a9f0cc50e72596e1ee347caad5b9a869af63a727c68",
+  "fingerprint_frames": 7196
+ },
+ "orcasound_humpback:OS_10_28_2021_1900_HB": {
+  "rms_dbfs": -34.2,
+  "peak_dbfs": -0.4,
+  "clip_fraction": 0.0,
+  "audio_sha256": "1874899a3da2f7272f0602ebfeddcbcbc9ed19965e49c50a8211be927bf3532d",
+  "fingerprint_frames": 944
+ },
+ "orcasound_humpback:OS_10_28_2021_19_24_00_": {
+  "channels_identical": false,
+  "rms_dbfs": -33.96,
+  "peak_dbfs": -1.47,
+  "clip_fraction": 0.0,
+  "audio_sha256": "bc67fde7963fa5927e1e777fc93f9e90dfc6e24157704ab88e6a38460fff94d8",
+  "fingerprint_frames": 7196
+ },
+ "orcasound_humpback:OS_10_28_2021_19_55_00_": {
+  "channels_identical": false,
+  "rms_dbfs": -34.42,
+  "peak_dbfs": -1.47,
+  "clip_fraction": 0.0,
+  "audio_sha256": "434853ff3e3cc0f5b5af1b7ce0cf1a66cf51eeb8bf80b3e633c45721143b73cb",
+  "fingerprint_frames": 7196
+ },
+ "orcasound_humpback:OS_10_28_2021_20_25_00_HB": {
+  "channels_identical": false,
+  "rms_dbfs": -25.83,
+  "peak_dbfs": -1.47,
+  "clip_fraction": 0.0,
+  "audio_sha256": "e03635f087a07d14203e8ca9988d16be4ed50077fca3f3077897471bd4734f19",
+  "fingerprint_frames": 7196
+ },
+ "orcasound_vessels:Boat_1/OS_8_30_2017_13_28_00_": {
+  "channels_identical": false,
+  "rms_dbfs": -28.23,
+  "peak_dbfs": -2.46,
+  "clip_fraction": 0.0,
+  "audio_sha256": "75e42fab362a77577a063c8a69322dbe15079aac2f8b0e811170359df27f3014",
+  "fingerprint_frames": 1196
+ },
+ "orcasound_vessels:Boat_10/OS_8_31_2017_09_51_00_": {
+  "channels_identical": false,
+  "rms_dbfs": -30.6,
+  "peak_dbfs": -4.2,
+  "clip_fraction": 0.0,
+  "audio_sha256": "2cfc9f88abedd53a01539494bfa4cb85e64896af4181bfce9fbd94d5f101c39e",
+  "fingerprint_frames": 1196
+ },
+ "orcasound_vessels:Boat_11/OS_8_31_2017_10_12_00_": {
+  "channels_identical": false,
+  "rms_dbfs": -33.73,
+  "peak_dbfs": -3.24,
+  "clip_fraction": 0.0,
+  "audio_sha256": "744bf8b43760ac78562242f2af9031926c7c4c8984076d215cf1206027cfb1ae",
+  "fingerprint_frames": 1197
+ },
+ "orcasound_vessels:Boat_12/OS_8_31_2017_10_44_00_": {
+  "channels_identical": false,
+  "rms_dbfs": -29.57,
+  "peak_dbfs": -5.55,
+  "clip_fraction": 0.0,
+  "audio_sha256": "dd5e1f8dcd543f504f6b339b0935c7c5c0f070811ebb5e861fc245df24123a40",
+  "fingerprint_frames": 1196
+ },
+ "orcasound_vessels:Boat_13/OS_8_31_2017_11_26_00_": {
+  "channels_identical": false,
+  "rms_dbfs": -40.55,
+  "peak_dbfs": -5.49,
+  "clip_fraction": 0.0,
+  "audio_sha256": "8e4b81fa42b495527eb0954c49a0abee076088dfff00977422fc382b336ffd3d",
+  "fingerprint_frames": 1196
+ },
+ "orcasound_vessels:Boat_19/OS_8_29_2017_10_33_00_": {
+  "channels_identical": false,
+  "rms_dbfs": -33.67,
+  "peak_dbfs": -4.03,
+  "clip_fraction": 0.0,
+  "audio_sha256": "142a62bec9bfab9364a0193a48d8c3af4fc4155e97813b67edb3138ced480bac",
+  "fingerprint_frames": 1197
+ },
+ "orcasound_vessels:Boat_2/OS_8_30_2017_09_46_00_": {
+  "channels_identical": false,
+  "rms_dbfs": -34.02,
+  "peak_dbfs": -0.57,
+  "clip_fraction": 0.0,
+  "audio_sha256": "c49fce693a2991c0ce3a7426c6103bdb9bc41363dff65805ced83db496f3e020",
+  "fingerprint_frames": 1195
+ },
+ "orcasound_vessels:Boat_3/OS_8_30_2017_09_56_00_": {
+  "channels_identical": false,
+  "rms_dbfs": -34.96,
+  "peak_dbfs": -0.02,
+  "clip_fraction": 0.0,
+  "audio_sha256": "59364c94619ca7eafb0b609b3eae82906adc80010504d7b573e5ffe460f168e9",
+  "fingerprint_frames": 1196
+ },
+ "orcasound_vessels:Boat_4/OS_8_30_2017_17_23_00_": {
+  "channels_identical": false,
+  "rms_dbfs": -38.89,
+  "peak_dbfs": -5.63,
+  "clip_fraction": 0.0,
+  "audio_sha256": "4c3ac96440e13aa70d7ea29fb991e5c628620233b96c13b6eec9165d9ee6f8d3",
+  "fingerprint_frames": 1197
+ },
+ "orcasound_vessels:Boat_5/OS_8_31_2017_07_30_00_": {
+  "channels_identical": false,
+  "rms_dbfs": -33.09,
+  "peak_dbfs": -4.83,
+  "clip_fraction": 0.0,
+  "audio_sha256": "38b51ca7a75da99a3d6aec7f525408b0349c265495768e9f3845acbbb4da69c6",
+  "fingerprint_frames": 1196
+ },
+ "orcasound_vessels:Boat_6/OS_8_31_2017_07_35_00_": {
+  "channels_identical": false,
+  "rms_dbfs": -41.08,
+  "peak_dbfs": -3.75,
+  "clip_fraction": 0.0,
+  "audio_sha256": "2cd71123633f0d14ac2ef625d5eb0b3d52fe902ef84168aba3a76622ce72d354",
+  "fingerprint_frames": 1196
+ },
+ "orcasound_vessels:Boat_7/OS_8_31_2017_07_41_00_": {
+  "channels_identical": false,
+  "rms_dbfs": -30.45,
+  "peak_dbfs": -5.22,
+  "clip_fraction": 0.0,
+  "audio_sha256": "9479c0930792e2ec40d1f959aacbee60179ef98f43e767c648d2d8835670f03f",
+  "fingerprint_frames": 1196
+ },
+ "orcasound_vessels:Boat_8/OS_8_31_2017_09_01_00_": {
+  "channels_identical": false,
+  "rms_dbfs": -39.47,
+  "peak_dbfs": -0.62,
+  "clip_fraction": 0.0,
+  "audio_sha256": "16c67752e01dc8a1406f7d2c9d445a843f840dbdbcb4247fcb77d15fd88d85e4",
+  "fingerprint_frames": 1197
+ },
+ "orcasound_vessels:Boat_9/OS_8_31_2017_09_45_00_": {
+  "channels_identical": false,
+  "rms_dbfs": -28.98,
+  "peak_dbfs": -5.06,
+  "clip_fraction": 0.0,
+  "audio_sha256": "d0a449823f00cbdd9f8989ce4783986c004cde2bcaa70551290e8d3263704a45",
+  "fingerprint_frames": 1197
+ },
+ "orcasound_vessels:Boats_15_16/OS_8_31_2017_12_03_00_": {
+  "channels_identical": false,
+  "rms_dbfs": -31.72,
+  "peak_dbfs": -5.12,
+  "clip_fraction": 0.0,
+  "audio_sha256": "18ac39016713cdc7bf782b4b3403ee1747a94a0975f884dc5b107d4dd7043d46",
+  "fingerprint_frames": 1197
+ },
+ "orcasound_vessels:Ship_1/OS_8_31_2017_08_12_00_": {
+  "channels_identical": false,
+  "rms_dbfs": -27.16,
+  "peak_dbfs": -3.85,
+  "clip_fraction": 0.0,
+  "audio_sha256": "2b8710f1181f2afbf3f8fe529e2082da6f5d420de5ce4b4d34ce84072a7b023e",
+  "fingerprint_frames": 1196
+ },
+ "orcasound_vessels:Ship_2_3/OS_8_29_2017_10_28_00_": {
+  "channels_identical": false,
+  "rms_dbfs": -29.3,
+  "peak_dbfs": -5.39,
+  "clip_fraction": 0.0,
+  "audio_sha256": "64d9d5ecdb92de5fc52e672c8feeefb99e729952df524c8dc8689e5d30c66967",
+  "fingerprint_frames": 1197
+ },
+ "orcasound_sperm_whale:lime_kiln/LK_20180401_065700_000": {
+  "rms_dbfs": -24.94,
+  "peak_dbfs": -11.12,
+  "clip_fraction": 0.0,
+  "audio_sha256": "dd5ecfc7221040fc9e469d5a97a890cd27b8dcb28c386ef5995ee4ea28239828",
+  "fingerprint_frames": 236
+ },
+ "orcasound_sperm_whale:orcasound_lab/OS_3_31_2018_20_20_00_": {
+  "rms_dbfs": -33.9,
+  "peak_dbfs": -0.0,
+  "clip_fraction": 1.385616332536835e-07,
+  "audio_sha256": "d977e568eab1d61ec121c9afa25480cc13735d3c4b05d70ccfd98debca7b7c41",
+  "fingerprint_frames": 7196
+ },
+ "mbari_pacific_sound:MARS_20160115T020000Z_10min": {
+  "excerpt_of": "2016/01/MARS-20160115T000000Z-16kHz.wav",
+  "rms_dbfs": -49.43,
+  "peak_dbfs": -47.61,
+  "clip_fraction": 0.0,
+  "audio_sha256": "75a60810d4a4e9fd22eaed097d5261a4ec676d0feb249be42bb296e4a00e3d0d",
+  "fingerprint_frames": 2396
+ },
+ "mbari_pacific_sound:MARS_20160415T140000Z_10min": {
+  "excerpt_of": "2016/04/MARS-20160415T000000Z-16kHz.wav",
+  "rms_dbfs": -49.43,
+  "peak_dbfs": -45.04,
+  "clip_fraction": 0.0,
+  "audio_sha256": "29fed5a57258f1aa989e93b53df2a57b7bbb4af781ff07f5f444a7cbddf6c1a4",
+  "fingerprint_frames": 2396
+ },
+ "mbari_pacific_sound:MARS_20160815T080000Z_10min": {
+  "excerpt_of": "2016/08/MARS-20160815T000000Z-16kHz.wav",
+  "rms_dbfs": -49.44,
+  "peak_dbfs": -46.21,
+  "clip_fraction": 0.0,
+  "audio_sha256": "d4f07009432799eec12eeaec8800d09837ba73d18b8249aeb4040ae4c786b9d5",
+  "fingerprint_frames": 2396
+ },
+ "mbari_pacific_sound:MARS_20161115T200000Z_10min": {
+  "excerpt_of": "2016/11/MARS-20161115T000000Z-16kHz.wav",
+  "rms_dbfs": -49.44,
+  "peak_dbfs": -48.64,
+  "clip_fraction": 0.0,
+  "audio_sha256": "987f823d6422ce3dc34067b6f02e821a99fa83be304b964f246abd598d03d5b6",
+  "fingerprint_frames": 2396
+ },
+ "mbari_pacific_sound:MARS_20190215T110000Z_10min": {
+  "excerpt_of": "2019/02/MARS-20190215T000000Z-16kHz.wav",
+  "rms_dbfs": -48.77,
+  "peak_dbfs": -47.45,
+  "clip_fraction": 0.0,
+  "audio_sha256": "46e008d261335f7bf4f9f149f0bda971629b51d58e3096a31d85e74d350641a1",
+  "fingerprint_frames": 2396
+ },
+ "mbari_pacific_sound:MARS_20190915T230000Z_10min": {
+  "excerpt_of": "2019/09/MARS-20190915T000000Z-16kHz.wav",
+  "rms_dbfs": -48.75,
+  "peak_dbfs": -46.02,
+  "clip_fraction": 0.0,
+  "audio_sha256": "bb95ce92295cecc118a128a0be030a6f6e1e98bfe7b262e06eb1a4eb2b5a2547",
+  "fingerprint_frames": 2396
+ },
+ "mbari_pacific_sound:MARS_20220615T050000Z_10min": {
+  "excerpt_of": "2022/06/MARS-20220615T000000Z-16kHz.wav",
+  "rms_dbfs": -48.7,
+  "peak_dbfs": -46.43,
+  "clip_fraction": 0.0,
+  "audio_sha256": "c5f0447d44c82a1fbc0e3ca72eb14a670aefdb2f3bca4baacaee27c45e6c47ad",
+  "fingerprint_frames": 2396
+ },
+ "mbari_pacific_sound:MARS_20240315T170000Z_10min": {
+  "excerpt_of": "2024/03/MARS-20240315T000000Z-16kHz.wav",
+  "rms_dbfs": -48.71,
+  "peak_dbfs": -46.0,
+  "clip_fraction": 0.0,
+  "audio_sha256": "072b12b963b1e872b19d5613f5ce5ddec31eb82b25cd38837bb22a8e62784347",
+  "fingerprint_frames": 2396
+ }
+}

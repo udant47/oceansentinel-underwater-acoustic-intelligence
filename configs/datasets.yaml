@@ -1,0 +1,129 @@
+# Phase 1 dataset selection, taxonomy and split policy.
+# Every remote object below was listed/inspected on 2026-11-30 (see docs/datasets/SOURCES.md).
+# Loaded with:  load_config(overrides=["configs/datasets.yaml"])
+
+datasets:
+  raw_root: data/raw
+  manifest_dir: data/manifests
+  reports_dir: outputs/reports/dataset
+  download_ledger: data/manifests/download_ledger.jsonl
+  download_tmp: cache/downloads
+  site_aliases: {"Orcasound Lab Hydrophone": orcasound_lab}
+
+  sources:
+    orcasound_podcast:
+      enabled: true
+      license: CC BY-NC-SA 4.0
+      license_url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+      license_evidence: https://registry.opendata.aws/orcasound/
+      base_url: https://acoustic-sandbox.s3.amazonaws.com
+      # Pod.Cast human-labelled SRKW call segments. TSVs list positive segments only; the rest
+      # of each file is "no SRKW call annotated" (annotation_scope = srkw_call).
+      archives:
+        - labeled-data/detection/test/OrcasoundLab09272017_Test.tar.gz
+        - labeled-data/detection/test/OS_SVeirs_07_05_2019_08_24_00.tar.gz
+        - labeled-data/detection/train/OrcasoundLab07052019_PodCastRound2.tar.gz
+      original_label: SRKW_call        # used when a TSV has no label/tag column
+      species: Orcinus orca (Southern Resident killer whale)
+      # Label normalisation for matching only; the raw tag is always kept as original_label.
+      # Parenthesised call-type codes, e.g. "call (S10?)", are stripped before matching.
+      label_aliases: {"SRKWs": SRKW_call, "SRKW": SRKW_call, "c all": call, "ca ll": call, "cal'": call, "cll": call}
+      uncertain_labels: ["?"]
+
+    orcasound_humpback:
+      enabled: true
+      license: CC BY-NC-SA 4.0
+      license_url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+      license_evidence: https://registry.opendata.aws/orcasound/
+      base_url: https://acoustic-sandbox.s3.amazonaws.com
+      prefix: humpbacks/Emily-Vierling-Orcasound-data/Em_HW_data
+      # Raven selection tables (one per FLAC), annotator Emily Vierling (README, Dec 2021).
+      species: Megaptera novaeangliae (humpback whale)
+      site_id: orcasound_lab
+      uncertain_call_types: [Whistle, Unknown_1, Unknown_2, Unknown_3, Unknown]
+
+    orcasound_vessels:
+      enabled: true
+      license: CC BY-NC-SA 4.0
+      license_url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+      license_evidence: https://registry.opendata.aws/orcasound/
+      base_url: https://acoustic-sandbox.s3.amazonaws.com
+      prefix: 2017_8_VesselsAndWavS/LaurenFiles
+      # One passage folder = one documented vessel passage (photos + range track). Only the
+      # middle 5-min WAV of each passage is downloaded (closest-approach not guaranteed).
+      files_per_passage: 1
+      site_id: orcasound_lab
+
+    orcasound_sperm_whale:
+      enabled: true
+      license: CC BY-NC-SA 4.0
+      license_url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+      license_evidence: https://registry.opendata.aws/orcasound/
+      base_url: https://acoustic-sandbox.s3.amazonaws.com
+      # Recording-level weak label only (folder name, 2018 "Yukusam" sperm whale visit).
+      # Used ONLY as a held-out novel-class set for unknown-class rejection.
+      files:
+        - {key: 2018-sperm-whale-Yukusam/raw/lime-kiln-smru/LK_20180401_065700_000.wav, site_id: lime_kiln}
+        - {key: 2018-sperm-whale-Yukusam/raw/orcasound-lab/OS_3_31_2018_20_20_00_.wav, site_id: orcasound_lab}
+      species: Physeter macrocephalus (sperm whale)
+
+    mbari_pacific_sound:
+      enabled: true
+      license: CC BY 4.0
+      license_url: https://creativecommons.org/licenses/by/4.0/
+      license_evidence: https://registry.opendata.aws/pacific-sound/
+      base_url: https://pacific-sound-16khz.s3.amazonaws.com
+      site_id: mars_monterey_bay
+      hydrophone_id: MARS
+      # Unlabelled long-term recordings: byte-range excerpts only (each day file is ~4.1 GB).
+      excerpt_minutes: 10
+      excerpts:   # day (UTC) and excerpt start (UTC, HH:MM) chosen to span seasons, years and day/night
+        - {day: "2016-01-15", start: "02:00"}
+        - {day: "2016-04-15", start: "14:00"}
+        - {day: "2016-08-15", start: "08:00"}
+        - {day: "2016-11-15", start: "20:00"}
+        - {day: "2019-02-15", start: "11:00"}
+        - {day: "2019-09-15", start: "23:00"}
+        - {day: "2022-06-15", start: "05:00"}
+        - {day: "2024-03-15", start: "17:00"}
+
+  excluded_sources:
+    watkins:
+      reason: "Site redirected to maintenance.whoi.edu on 2026-11-30; terms forbid reposting, so third-party mirrors were not used."
+    deepship:
+      reason: "Only ~3 of 47 h are public on GitHub (rest by e-mail request); repository has no licence; single site; vessel-type task."
+    shipsear:
+      reason: "Full database only by e-mail request to the authors; vessel-type task."
+
+taxonomy:
+  # Supervised classes actually supported by verified annotations (see docs/datasets/TAXONOMY.md).
+  supervised_classes: [baleen_whale, toothed_whale, vessel]
+  # Classes withheld from supervised training, evaluated only as unknown/novel.
+  unknown_holdout_classes: [sperm_whale_novel]
+  # Not classes: present only for anomaly detection / timelines.
+  unlabeled_classes: [unlabeled]
+  mapping:   # source -> original label -> mapped label (null = excluded from supervised use)
+    orcasound_podcast:
+      SRKW_call: toothed_whale
+      call: toothed_whale         # SRKW pulsed call (S-number = SRKW call catalogue type)
+      buzz: toothed_whale         # echolocation buzz in an SRKW encounter
+      hf buzz: toothed_whale
+      whistle: toothed_whale
+    orcasound_humpback:
+      "*": baleen_whale           # every humpback call type, except uncertain_call_types (excluded)
+    orcasound_vessels:
+      boat_passage: vessel
+      ship_passage: vessel
+    orcasound_sperm_whale:
+      sperm_whale_present_recording_level: sperm_whale_novel
+    mbari_pacific_sound:
+      unlabeled: unlabeled
+  unsupported_proposed_classes:
+    background_ambient: "No source provides verified 'ambient only' labels; gaps between annotated calls may contain vessels or other sounds."
+    other_biological: "No candidate source provides annotated fish or snapping-shrimp sounds."
+
+splits:
+  seed: 1337
+  fractions: {train: 0.70, val: 0.15, test: 0.15}
+  near_duplicate_threshold: 0.6     # fraction of shared fingerprint shingles to link two recordings
+  cross_site_holdout: true          # hold out a whole site per class where >= 2 sites exist

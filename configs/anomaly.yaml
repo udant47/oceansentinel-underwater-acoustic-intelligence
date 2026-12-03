@@ -1,0 +1,39 @@
+# Phase 7 anomaly detection protocol (docs/anomaly/PROTOCOL.md). Fixed before validation scoring.
+anomaly:
+  reports_dir: outputs/reports/phase7
+  output_dir: outputs/phase7
+  backbones: [perch, ast]              # perch primary, ast challenger (train_5s / train_ast stores)
+  infer_embeddings_dir: data/embeddings/infer/perch
+  synthetic_dir: data/embeddings/_p7_synthetic
+  baselines:                           # see anomaly/baseline.py for the rules
+    - podcast_background
+    - extended_background
+    - extended_robust                  # extended_background minus the 5 % most isolated reference windows
+    - extended_conditional             # one reference per recording chain (source sample rate)
+    - site_all
+  robust_trim_frac: 0.05
+  conditional_min_n: 100
+  methods:
+    knn: {k: [1, 5, 10, 20], metric: [cosine, euclidean], agg: [kth, mean, median], standardize: [true, false]}
+    iforest: {n_estimators: [200], pca_dims: [null, 32, 128], seeds: [0, 1, 2, 3, 4]}
+    mahalanobis: {pca_dims: [16, 32, 64, 128, 256, null], covariance: [ledoit_wolf, oas]}
+    pca_recon: {dims: [8, 16, 32, 64, 128]}
+    autoencoder: {bottleneck: [16, 32, 64], hidden: [256], seeds: [0, 1, 2], baselines: [podcast_background, extended_background]}
+  # primary validation metric: mean of (a) AUROC SRKW-call windows vs Pod.Cast SRKW-negative windows (same
+  # chain) and (b) AUROC humpback-call windows vs humpback unannotated gaps (same chain; gaps unverified)
+  selection: {metric: primary, tie_tolerance: 0.01, max_other_chain_background_flag: 0.05,   # amendment 1
+              family_order: [knn, mahalanobis, pca_recon, iforest, autoencoder, ensemble],
+              baseline_order: [podcast_background, extended_background, extended_robust, extended_conditional, site_all]}
+  thresholds:
+    percentiles: [95.0, 97.5, 99.0]    # of validation Pod.Cast SRKW-negative (normal) scores
+    robust_z: 3.0
+    final: val_p97.5                   # pre-registered operating point (2.5 % target false-flag rate)
+  temporal:
+    grid: {smooth_windows: [1, 3], min_windows: [1, 2, 3], max_gap_windows: [0, 1]}
+    boundary_shrink_s: 2.0
+    tie_tolerance: 0.01
+  integration:
+    out_of_condition_fraction: 0.5     # recording flagged if > 50 % of its windows are anomalous vs podcast_background
+    deploy_rule: {max_recall_drop: 0.02, min_f1_gain: 0.01}
+  bootstrap: {n: 2000, seed: 7}
+  seed: 0

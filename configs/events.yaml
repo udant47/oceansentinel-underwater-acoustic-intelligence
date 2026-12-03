@@ -1,0 +1,29 @@
+# Phase 6 temporal event detection. Classifier, calibration and open-set policy stay frozen (Phase 4B/5).
+events:
+  embeddings_dir: data/embeddings/infer/perch
+  window_manifest: infer_5s
+  output_dir: outputs/phase6
+  reports_dir: outputs/reports/phase6
+  splits_dev: [val, unknown_eval, unlabeled]       # test predictions are only produced in the final stage
+  window_s: 5.0
+  hop_s: 1.0
+  # Ground truth (pre-declared before any evaluation):
+  ground_truth:
+    primary: bouts               # eligible Pod.Cast calls merged when the silent gap < bout_gap_s
+    bout_gap_s: 2.0              # ~ temporal resolution of 1 s hop + 0.5 s minimum overlap
+    secondary: calls             # individual eligible calls, reported as well
+    ignore_overlap_fraction: 0.5 # predicted events lying >= 50 % on uncertain ('?') annotations are not counted as FP
+  matching:
+    iou_thresholds: [0.1, 0.3, 0.5]
+    primary_iou: 0.3
+  # Small validation grid (only temporal parameters are tuned)
+  grid:
+    min_positive_windows: [1, 2, 3]
+    max_lowconf_bridge: [0, 1, 2]        # low-confidence windows that may bridge two positive runs
+    max_negative_gap: [0, 1, 2]          # negative windows that may be bridged between positive runs
+    boundary_shrink_s: [0.0, 2.0]        # 0 = union of window spans; 2 = window-centre (1 s) frames
+    min_duration_s: [0.0, 2.0]
+  extend_with_lowconf_edges: true        # adjacent low-confidence windows extend an event (never start one)
+  selection:
+    metric: f1_at_primary_iou_bouts
+    tie_tolerance: 0.01                  # within this, prefer fewer bridges / simpler rules

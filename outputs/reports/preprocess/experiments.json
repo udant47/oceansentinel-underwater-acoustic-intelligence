@@ -1,0 +1,895 @@
+{
+  "note": "development data only (train/val + non-supervised sets); test untouched",
+  "A_channels": {
+    "recordings": [
+      {
+        "recording_id": "orcasound_humpback:OS_10_03_2021_19_34_00_",
+        "source": "orcasound_humpback",
+        "split": "val",
+        "corr": 1.0,
+        "level_diff_db": 0.35,
+        "downmix_gain_db": -0.0,
+        "chosen": "mean",
+        "reason": "coherent channels (corr 1.00, level diff 0.3 dB)",
+        "event_snr_median_db": {
+          "left": 6.38,
+          "right": 6.38,
+          "mean": 6.38,
+          "energy_select": 6.38
+        },
+        "events_measured": 16
+      },
+      {
+        "recording_id": "orcasound_humpback:OS_10_28_2021_18_54_00_",
+        "source": "orcasound_humpback",
+        "split": "train",
+        "corr": 1.0,
+        "level_diff_db": 0.34,
+        "downmix_gain_db": -0.0,
+        "chosen": "mean",
+        "reason": "coherent channels (corr 1.00, level diff 0.3 dB)",
+        "event_snr_median_db": {
+          "left": 8.14,
+          "right": 8.14,
+          "mean": 8.14,
+          "energy_select": 8.14
+        },
+        "events_measured": 85
+      },
+      {
+        "recording_id": "orcasound_humpback:OS_10_28_2021_19_24_00_",
+        "source": "orcasound_humpback",
+        "split": "train",
+        "corr": 1.0,
+        "level_diff_db": 0.35,
+        "downmix_gain_db": -0.0,
+        "chosen": "mean",
+        "reason": "coherent channels (corr 1.00, level diff 0.3 dB)",
+        "event_snr_median_db": {
+          "left": 7.27,
+          "right": 7.27,
+          "mean": 7.27,
+          "energy_select": 7.27
+        },
+        "events_measured": 105
+      },
+      {
+        "recording_id": "orcasound_humpback:OS_10_28_2021_19_55_00_",
+        "source": "orcasound_humpback",
+        "split": "train",
+        "corr": 1.0,
+        "level_diff_db": 0.35,
+        "downmix_gain_db": -0.0,
+        "chosen": "mean",
+        "reason": "coherent channels (corr 1.00, level diff 0.3 dB)",
+        "event_snr_median_db": {
+          "left": 6.63,
+          "right": 6.63,
+          "mean": 6.63,
+          "energy_select": 6.63
+        },
+        "events_measured": 105
+      },
+      {
+        "recording_id": "orcasound_humpback:OS_10_28_2021_20_25_00_HB",
+        "source": "orcasound_humpback",
+        "split": "train",
+        "corr": 1.0,
+        "level_diff_db": 0.35,
+        "downmix_gain_db": -0.0,
+        "chosen": "mean",
+        "reason": "coherent channels (corr 1.00, level diff 0.3 dB)",
+        "event_snr_median_db": {
+          "left": 5.44,
+          "right": 5.44,
+          "mean": 5.44,
+          "energy_select": 5.44
+        },
+        "events_measured": 94
+      },
+      {
+        "recording_id": "orcasound_vessels:Boat_10/OS_8_31_2017_09_51_00_",
+        "source": "orcasound_vessels",
+        "split": "train",
+        "corr": 0.006,
+        "level_diff_db": 5.1,
+        "downmix_gain_db": -2.65,
+        "chosen": "energy_select",
+        "reason": "independent channels (corr 0.01)",
+        "passage_contrast_db_10_1000hz": {
+          "left": 8.65,
+          "right": 5.32,
+          "mean": 5.3,
+          "energy_select": 5.32
+        }
+      },
+      {
+        "recording_id": "orcasound_vessels:Boat_11/OS_8_31_2017_10_12_00_",
+        "source": "orcasound_vessels",
+        "split": "train",
+        "corr": 0.0,
+        "level_diff_db": 2.66,
+        "downmix_gain_db": -2.91,
+        "chosen": "energy_select",
+        "reason": "independent channels (corr 0.00)",
+        "passage_contrast_db_10_1000hz": {
+          "left": 3.26,
+          "right": 3.5,
+          "mean": 3.32,
+          "energy_select": 3.5
+        }
+      },
+      {
+        "recording_id": "orcasound_vessels:Boat_12/OS_8_31_2017_10_44_00_",
+        "source": "orcasound_vessels",
+        "split": "train",
+        "corr": 0.01,
+        "level_diff_db": 1.36,
+        "downmix_gain_db": -2.94,
+        "chosen": "energy_select",
+        "reason": "independent channels (corr 0.01)",
+        "passage_contrast_db_10_1000hz": {
+          "left": 6.24,
+          "right": 6.64,
+          "mean": 6.38,
+          "energy_select": 6.64
+        }
+      },
+      {
+        "recording_id": "orcasound_vessels:Boat_13/OS_8_31_2017_11_26_00_",
+        "source": "orcasound_vessels",
+        "split": "train",
+        "corr": 0.007,
+        "level_diff_db": 0.95,
+        "downmix_gain_db": -2.97,
+        "chosen": "energy_select",
+        "reason": "independent channels (corr 0.01)",
+        "passage_contrast_db_10_1000hz": {
+          "left": 4.24,
+          "right": 8.49,
+          "mean": 6.43,
+          "energy_select": 8.49
+        }
+      },
+      {
+        "recording_id": "orcasound_vessels:Boat_19/OS_8_29_2017_10_33_00_",
+        "source": "orcasound_vessels",
+        "split": "train",
+        "corr": 0.0,
+        "level_diff_db": 5.24,
+        "downmix_gain_db": -2.65,
+        "chosen": "energy_select",
+        "reason": "independent channels (corr 0.00)",
+        "passage_contrast_db_10_1000hz": {
+          "left": 3.61,
+          "right": 4.23,
+          "mean": 4.11,
+          "energy_select": 4.23
+        }
+      },
+      {
+        "recording_id": "orcasound_vessels:Boat_2/OS_8_30_2017_09_46_00_",
+        "source": "orcasound_vessels",
+        "split": "train",
+        "corr": 0.008,
+        "level_diff_db": 4.88,
+        "downmix_gain_db": -2.67,
+        "chosen": "energy_select",
+        "reason": "independent channels (corr 0.01)",
+        "passage_contrast_db_10_1000hz": {
+          "left": 7.84,
+          "right": 7.96,
+          "mean": 7.33,
+          "energy_select": 7.96
+        }
+      },
+      {
+        "recording_id": "orcasound_vessels:Boat_3/OS_8_30_2017_09_56_00_",
+        "source": "orcasound_vessels",
+        "split": "train",
+        "corr": 0.001,
+        "level_diff_db": 1.62,
+        "downmix_gain_db": -2.97,
+        "chosen": "energy_select",
+        "reason": "independent channels (corr 0.00)",
+        "passage_contrast_db_10_1000hz": {
+          "left": 3.4,
+          "right": 6.37,
+          "mean": 5.08,
+          "energy_select": 6.37
+        }
+      },
+      {
+        "recording_id": "orcasound_vessels:Boat_4/OS_8_30_2017_17_23_00_",
+        "source": "orcasound_vessels",
+        "split": "train",
+        "corr": 0.008,
+        "level_diff_db": 0.51,
+        "downmix_gain_db": -2.97,
+        "chosen": "energy_select",
+        "reason": "independent channels (corr 0.01)",
+        "passage_contrast_db_10_1000hz": {
+          "left": 5.53,
+          "right": 5.81,
+          "mean": 5.96,
+          "energy_select": 5.81
+        }
+      },
+      {
+        "recording_id": "orcasound_vessels:Boat_5/OS_8_31_2017_07_30_00_",
+        "source": "orcasound_vessels",
+        "split": "val",
+        "corr": -0.001,
+        "level_diff_db": 5.56,
+        "downmix_gain_db": -2.62,
+        "chosen": "energy_select",
+        "reason": "independent channels (corr -0.00)",
+        "passage_contrast_db_10_1000hz": {
+          "left": 13.1,
+          "right": 20.82,
+          "mean": 18.09,
+          "energy_select": 20.82
+        }
+      },
+      {
+        "recording_id": "orcasound_vessels:Boat_6/OS_8_31_2017_07_35_00_",
+        "source": "orcasound_vessels",
+        "split": "val",
+        "corr": 0.005,
+        "level_diff_db": 2.74,
+        "downmix_gain_db": -2.88,
+        "chosen": "energy_select",
+        "reason": "independent channels (corr 0.01)",
+        "passage_contrast_db_10_1000hz": {
+          "left": 5.92,
+          "right": 11.67,
+          "mean": 8.14,
+          "energy_select": 11.67
+        }
+      },
+      {
+        "recording_id": "orcasound_vessels:Boat_7/OS_8_31_2017_07_41_00_",
+        "source": "orcasound_vessels",
+        "split": "train",
+        "corr": 0.0,
+        "level_diff_db": 0.79,
+        "downmix_gain_db": -3.0,
+        "chosen": "energy_select",
+        "reason": "independent channels (corr 0.00)",
+        "passage_contrast_db_10_1000hz": {
+          "left": 6.16,
+          "right": 12.54,
+          "mean": 9.94,
+          "energy_select": 12.54
+        }
+      },
+      {
+        "recording_id": "orcasound_vessels:Boat_8/OS_8_31_2017_09_01_00_",
+        "source": "orcasound_vessels",
+        "split": "train",
+        "corr": 0.015,
+        "level_diff_db": 0.85,
+        "downmix_gain_db": -2.94,
+        "chosen": "energy_select",
+        "reason": "independent channels (corr 0.01)",
+        "passage_contrast_db_10_1000hz": {
+          "left": 5.49,
+          "right": 5.61,
+          "mean": 5.08,
+          "energy_select": 5.49
+        }
+      },
+      {
+        "recording_id": "orcasound_vessels:Boats_15_16/OS_8_31_2017_12_03_00_",
+        "source": "orcasound_vessels",
+        "split": "train",
+        "corr": 0.004,
+        "level_diff_db": 1.74,
+        "downmix_gain_db": -2.95,
+        "chosen": "energy_select",
+        "reason": "independent channels (corr 0.00)",
+        "passage_contrast_db_10_1000hz": {
+          "left": 3.15,
+          "right": 4.56,
+          "mean": 4.2,
+          "energy_select": 4.56
+        }
+      },
+      {
+        "recording_id": "orcasound_vessels:Ship_1/OS_8_31_2017_08_12_00_",
+        "source": "orcasound_vessels",
+        "split": "val",
+        "corr": 0.091,
+        "level_diff_db": 9.58,
+        "downmix_gain_db": -1.81,
+        "chosen": "energy_select",
+        "reason": "channel levels differ by 9.6 dB",
+        "passage_contrast_db_10_1000hz": {
+          "left": 8.85,
+          "right": 13.3,
+          "mean": 13.06,
+          "energy_select": 13.3
+        }
+      },
+      {
+        "recording_id": "orcasound_vessels:Ship_2_3/OS_8_29_2017_10_28_00_",
+        "source": "orcasound_vessels",
+        "split": "train",
+        "corr": -0.014,
+        "level_diff_db": 6.72,
+        "downmix_gain_db": -2.5,
+        "chosen": "energy_select",
+        "reason": "channel levels differ by 6.7 dB",
+        "passage_contrast_db_10_1000hz": {
+          "left": 5.1,
+          "right": 7.46,
+          "mean": 7.33,
+          "energy_select": 7.46
+        }
+      }
+    ]
+  },
+  "B_resampling": {
+    "synthetic": {
+      "16000->16000": {
+        "polyphase_kaiser5": {
+          "passband_max_err_db": 0.0,
+          "err_at_0.9_nyquist_db": 0.0,
+          "alias_attenuation_min_db": null,
+          "edge_leak_rms": 0.0,
+          "s_per_audio_hour": 0.02
+        },
+        "polyphase_kaiser10": {
+          "passband_max_err_db": 0.0,
+          "err_at_0.9_nyquist_db": 0.0,
+          "alias_attenuation_min_db": null,
+          "edge_leak_rms": 0.0,
+          "s_per_audio_hour": 0.01
+        },
+        "fft": {
+          "passband_max_err_db": 0.0,
+          "err_at_0.9_nyquist_db": 0.0,
+          "alias_attenuation_min_db": null,
+          "edge_leak_rms": 0.0,
+          "s_per_audio_hour": 0.88
+        },
+        "torchaudio_sinc": {
+          "passband_max_err_db": 0.0,
+          "err_at_0.9_nyquist_db": 0.0,
+          "alias_attenuation_min_db": null,
+          "edge_leak_rms": 0.0,
+          "s_per_audio_hour": 0.0
+        }
+      },
+      "16000->32000": {
+        "polyphase_kaiser5": {
+          "passband_max_err_db": 0.018,
+          "err_at_0.9_nyquist_db": -0.67,
+          "alias_attenuation_min_db": null,
+          "edge_leak_rms": 0.0,
+          "s_per_audio_hour": 1.3
+        },
+        "polyphase_kaiser10": {
+          "passband_max_err_db": 0.165,
+          "err_at_0.9_nyquist_db": -1.52,
+          "alias_attenuation_min_db": null,
+          "edge_leak_rms": 0.0,
+          "s_per_audio_hour": 1.32
+        },
+        "fft": {
+          "passband_max_err_db": 0.0,
+          "err_at_0.9_nyquist_db": 0.0,
+          "alias_attenuation_min_db": null,
+          "edge_leak_rms": 0.0046,
+          "s_per_audio_hour": 1.31
+        },
+        "torchaudio_sinc": {
+          "passband_max_err_db": 0.526,
+          "err_at_0.9_nyquist_db": -2.43,
+          "alias_attenuation_min_db": null,
+          "edge_leak_rms": 0.0,
+          "s_per_audio_hour": 0.68
+        }
+      },
+      "20000->16000": {
+        "polyphase_kaiser5": {
+          "passband_max_err_db": 0.018,
+          "err_at_0.9_nyquist_db": -0.66,
+          "alias_attenuation_min_db": null,
+          "edge_leak_rms": 0.0,
+          "s_per_audio_hour": 1.0
+        },
+        "polyphase_kaiser10": {
+          "passband_max_err_db": 0.165,
+          "err_at_0.9_nyquist_db": -1.52,
+          "alias_attenuation_min_db": null,
+          "edge_leak_rms": 0.0,
+          "s_per_audio_hour": 1.15
+        },
+        "fft": {
+          "passband_max_err_db": 0.0,
+          "err_at_0.9_nyquist_db": 0.0,
+          "alias_attenuation_min_db": null,
+          "edge_leak_rms": 0.0039,
+          "s_per_audio_hour": 0.99
+        },
+        "torchaudio_sinc": {
+          "passband_max_err_db": 0.526,
+          "err_at_0.9_nyquist_db": -2.43,
+          "alias_attenuation_min_db": null,
+          "edge_leak_rms": 0.0,
+          "s_per_audio_hour": 0.32
+        }
+      },
+      "20000->32000": {
+        "polyphase_kaiser5": {
+          "passband_max_err_db": 0.017,
+          "err_at_0.9_nyquist_db": -0.66,
+          "alias_attenuation_min_db": null,
+          "edge_leak_rms": 0.0,
+          "s_per_audio_hour": 2.03
+        },
+        "polyphase_kaiser10": {
+          "passband_max_err_db": 0.165,
+          "err_at_0.9_nyquist_db": -1.52,
+          "alias_attenuation_min_db": null,
+          "edge_leak_rms": 0.0,
+          "s_per_audio_hour": 2.09
+        },
+        "fft": {
+          "passband_max_err_db": 0.0,
+          "err_at_0.9_nyquist_db": 0.0,
+          "alias_attenuation_min_db": null,
+          "edge_leak_rms": 0.004,
+          "s_per_audio_hour": 1.78
+        },
+        "torchaudio_sinc": {
+          "passband_max_err_db": 0.526,
+          "err_at_0.9_nyquist_db": -2.43,
+          "alias_attenuation_min_db": null,
+          "edge_leak_rms": 0.0,
+          "s_per_audio_hour": 0.37
+        }
+      },
+      "44100->16000": {
+        "polyphase_kaiser5": {
+          "passband_max_err_db": 0.018,
+          "err_at_0.9_nyquist_db": -0.66,
+          "alias_attenuation_min_db": 57.3,
+          "edge_leak_rms": 0.0,
+          "s_per_audio_hour": 3.27
+        },
+        "polyphase_kaiser10": {
+          "passband_max_err_db": 0.165,
+          "err_at_0.9_nyquist_db": -1.52,
+          "alias_attenuation_min_db": 49.7,
+          "edge_leak_rms": 0.0,
+          "s_per_audio_hour": 3.09
+        },
+        "fft": {
+          "passband_max_err_db": 0.0,
+          "err_at_0.9_nyquist_db": 0.0,
+          "alias_attenuation_min_db": 170.8,
+          "edge_leak_rms": 0.0119,
+          "s_per_audio_hour": 1.64
+        },
+        "torchaudio_sinc": {
+          "passband_max_err_db": 0.526,
+          "err_at_0.9_nyquist_db": -2.43,
+          "alias_attenuation_min_db": 45.3,
+          "edge_leak_rms": 0.0,
+          "s_per_audio_hour": 0.45
+        }
+      },
+      "44100->32000": {
+        "polyphase_kaiser5": {
+          "passband_max_err_db": 0.018,
+          "err_at_0.9_nyquist_db": -0.66,
+          "alias_attenuation_min_db": 57.3,
+          "edge_leak_rms": 0.0,
+          "s_per_audio_hour": 2.32
+        },
+        "polyphase_kaiser10": {
+          "passband_max_err_db": 0.165,
+          "err_at_0.9_nyquist_db": -1.52,
+          "alias_attenuation_min_db": 49.7,
+          "edge_leak_rms": 0.0,
+          "s_per_audio_hour": 3.23
+        },
+        "fft": {
+          "passband_max_err_db": 0.0,
+          "err_at_0.9_nyquist_db": 0.0,
+          "alias_attenuation_min_db": 170.7,
+          "edge_leak_rms": 0.0037,
+          "s_per_audio_hour": 2.01
+        },
+        "torchaudio_sinc": {
+          "passband_max_err_db": 0.527,
+          "err_at_0.9_nyquist_db": -2.43,
+          "alias_attenuation_min_db": 45.3,
+          "edge_leak_rms": 0.0,
+          "s_per_audio_hour": 0.63
+        }
+      },
+      "250000->16000": {
+        "polyphase_kaiser5": {
+          "passband_max_err_db": 0.018,
+          "err_at_0.9_nyquist_db": -0.66,
+          "alias_attenuation_min_db": 57.3,
+          "edge_leak_rms": 0.0,
+          "s_per_audio_hour": 12.68
+        },
+        "polyphase_kaiser10": {
+          "passband_max_err_db": 0.165,
+          "err_at_0.9_nyquist_db": -1.52,
+          "alias_attenuation_min_db": 49.7,
+          "edge_leak_rms": 0.0,
+          "s_per_audio_hour": 12.64
+        },
+        "fft": {
+          "passband_max_err_db": 0.0,
+          "err_at_0.9_nyquist_db": 0.0,
+          "alias_attenuation_min_db": 171.2,
+          "edge_leak_rms": 0.0171,
+          "s_per_audio_hour": 9.97
+        },
+        "torchaudio_sinc": {
+          "passband_max_err_db": 0.526,
+          "err_at_0.9_nyquist_db": -2.43,
+          "alias_attenuation_min_db": 45.3,
+          "edge_leak_rms": 0.0,
+          "s_per_audio_hour": 1.46
+        }
+      },
+      "250000->32000": {
+        "polyphase_kaiser5": {
+          "passband_max_err_db": 0.018,
+          "err_at_0.9_nyquist_db": -0.66,
+          "alias_attenuation_min_db": 57.3,
+          "edge_leak_rms": 0.0,
+          "s_per_audio_hour": 12.53
+        },
+        "polyphase_kaiser10": {
+          "passband_max_err_db": 0.165,
+          "err_at_0.9_nyquist_db": -1.52,
+          "alias_attenuation_min_db": 49.7,
+          "edge_leak_rms": 0.0,
+          "s_per_audio_hour": 12.65
+        },
+        "fft": {
+          "passband_max_err_db": 0.0,
+          "err_at_0.9_nyquist_db": 0.0,
+          "alias_attenuation_min_db": 171.1,
+          "edge_leak_rms": 0.0113,
+          "s_per_audio_hour": 9.52
+        },
+        "torchaudio_sinc": {
+          "passband_max_err_db": 0.526,
+          "err_at_0.9_nyquist_db": -2.43,
+          "alias_attenuation_min_db": 45.3,
+          "edge_leak_rms": 0.0,
+          "s_per_audio_hour": 1.45
+        }
+      }
+    },
+    "energy_above_nyquist": {
+      "orcasound_podcast@20000": {
+        ">8kHz": 0.01029,
+        "example": "orcasound_podcast:OrcasoundLab09272017_Test/OS_9_27_2017_08_14_00__0001"
+      },
+      "orcasound_humpback@44100": {
+        ">8kHz": 0.0918,
+        ">16kHz": 0.01582,
+        "example": "orcasound_humpback:OS_10_03_2021_19_34_00_"
+      },
+      "orcasound_vessels@44100": {
+        ">8kHz": 0.00855,
+        ">16kHz": 0.00233,
+        "example": "orcasound_vessels:Boat_10/OS_8_31_2017_09_51_00_"
+      },
+      "orcasound_sperm_whale@250000": {
+        ">8kHz": 0.00079,
+        ">16kHz": 0.00023,
+        "example": "orcasound_sperm_whale:lime_kiln/LK_20180401_065700_000"
+      },
+      "orcasound_sperm_whale@44100": {
+        ">8kHz": 0.03854,
+        ">16kHz": 0.01327,
+        "example": "orcasound_sperm_whale:orcasound_lab/OS_3_31_2018_20_20_00_"
+      },
+      "mbari_pacific_sound@16000": {
+        "example": "mbari_pacific_sound:MARS_20160115T020000Z_10min"
+      }
+    }
+  },
+  "C_normalization": {
+    "median_window_rms_dbfs_by_label": {
+      "negative(srkw-scope)": -36.89,
+      "toothed_whale": -36.09,
+      "baleen_whale": -34.5,
+      "vessel": -30.48
+    },
+    "iqr_window_rms_db_by_label": {
+      "negative(srkw-scope)": 10.92,
+      "toothed_whale": 4.93,
+      "baleen_whale": 8.13,
+      "vessel": 8.95
+    },
+    "between_label_median_range_db": 6.41,
+    "mean_within_recording_std_db_by_source": {
+      "orcasound_podcast": 1.19,
+      "orcasound_humpback": 3.01,
+      "orcasound_vessels": 3.12
+    },
+    "effect": {
+      "none": "keeps all level differences",
+      "peak/rms per window": "sets every window to the same level: removes the between-label and within-recording differences above",
+      "recording_rms": "keeps within-recording differences, removes between-recording gain"
+    }
+  },
+  "D_window_size": {
+    "event_duration_s": {
+      "toothed_whale": {
+        "p5": 0.81,
+        "p50": 1.56,
+        "p95": 2.97,
+        "max": 14.01,
+        "n": 819
+      },
+      "baleen_whale": {
+        "p5": 0.15,
+        "p50": 0.75,
+        "p95": 3.05,
+        "max": 5.54,
+        "n": 1132
+      }
+    },
+    "2.0s/hop1.0s": {
+      "events_fully_inside_some_window": 0.5925,
+      "median_event_fraction_of_window": 0.653
+    },
+    "3.0s/hop1.5s": {
+      "events_fully_inside_some_window": 0.8293,
+      "median_event_fraction_of_window": 0.435
+    },
+    "5.0s/hop2.5s": {
+      "events_fully_inside_some_window": 0.9713,
+      "median_event_fraction_of_window": 0.261
+    },
+    "10.24s/hop5.12s": {
+      "events_fully_inside_some_window": 0.9979,
+      "median_event_fraction_of_window": 0.127
+    }
+  },
+  "E_qc": {
+    "recording_metric_ranges": {
+      "orcasound_podcast": {
+        "rms_dbfs_min_med_max": [
+          -40.79,
+          -36.78,
+          -16.51
+        ],
+        "peak_dbfs": [
+          -12.91,
+          -4.3,
+          1.57
+        ],
+        "silence_ratio": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "clip_ratio": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max_rms_jump_db": [
+          2.78,
+          7.89,
+          20.44
+        ],
+        "dyn_range_db": [
+          2.17,
+          3.72,
+          17.73
+        ]
+      },
+      "orcasound_humpback": {
+        "rms_dbfs_min_med_max": [
+          -36.07,
+          -34.08,
+          -25.83
+        ],
+        "peak_dbfs": [
+          -1.47,
+          -1.47,
+          -0.4
+        ],
+        "silence_ratio": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "clip_ratio": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max_rms_jump_db": [
+          11.93,
+          16.46,
+          24.48
+        ],
+        "dyn_range_db": [
+          5.01,
+          11.855,
+          15.98
+        ]
+      },
+      "orcasound_vessels": {
+        "rms_dbfs_min_med_max": [
+          -37.64,
+          -28.61,
+          -21.74
+        ],
+        "peak_dbfs": [
+          -2.19,
+          -0.02,
+          0.0
+        ],
+        "silence_ratio": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "clip_ratio": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max_rms_jump_db": [
+          4.48,
+          13.9,
+          23.08
+        ],
+        "dyn_range_db": [
+          4.5,
+          7.98,
+          21.64
+        ]
+      },
+      "orcasound_sperm_whale": {
+        "rms_dbfs_min_med_max": [
+          -33.9,
+          -29.42,
+          -24.94
+        ],
+        "peak_dbfs": [
+          -11.12,
+          -5.56,
+          0.0
+        ],
+        "silence_ratio": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "clip_ratio": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max_rms_jump_db": [
+          6.31,
+          15.005,
+          23.7
+        ],
+        "dyn_range_db": [
+          4.83,
+          7.035,
+          9.24
+        ]
+      },
+      "mbari_pacific_sound": {
+        "rms_dbfs_min_med_max": [
+          -49.44,
+          -49.1,
+          -48.7
+        ],
+        "peak_dbfs": [
+          -48.64,
+          -46.32,
+          -45.04
+        ],
+        "silence_ratio": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "clip_ratio": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max_rms_jump_db": [
+          0.1,
+          0.31,
+          1.11
+        ],
+        "dyn_range_db": [
+          0.19,
+          0.745,
+          0.95
+        ]
+      }
+    },
+    "positive_windows_lost_by_amplitude_rule": {
+      "reject_windows_below_-60dBFS": 0.0,
+      "reject_windows_below_-50dBFS": 0.0,
+      "reject_windows_below_-40dBFS": 0.1056
+    },
+    "n_positive_windows": 2424
+  },
+  "F_alignment": {
+    "usable_events": 1951,
+    "events_with_positive_window": 1951,
+    "events_missed": 0,
+    "events_at_file_boundary": 24,
+    "boundary_events_with_positive_window": 24,
+    "negative_windows_overlapping_uncertain_annotations": 0,
+    "dev_window_label_status": {
+      "negative": 902,
+      "positive": 2424,
+      "partial": 145,
+      "uncertain": 60,
+      "unannotated": 2275,
+      "weak": 1799
+    }
+  },
+  "G_performance": {
+    "pipeline_workers_1": {
+      "recordings": 15,
+      "audio_h": 1.087,
+      "elapsed_s": 9.65,
+      "s_per_audio_hour": 8.88,
+      "peak_rss_mb": 886.2
+    },
+    "pipeline_workers_4": {
+      "recordings": 15,
+      "audio_h": 1.087,
+      "elapsed_s": 6.63,
+      "s_per_audio_hour": 6.1,
+      "peak_rss_mb": 1137.2
+    },
+    "adapter_perch": {
+      "input_shape": [
+        23,
+        160000
+      ],
+      "s_per_audio_minute_44k": 0.051,
+      "dtype": "float32",
+      "mb_per_window": 0.64
+    },
+    "adapter_panns_cnn14": {
+      "input_shape": [
+        23,
+        160000
+      ],
+      "s_per_audio_minute_44k": 0.062,
+      "dtype": "float32",
+      "mb_per_window": 0.64
+    },
+    "adapter_ast": {
+      "input_shape": [
+        10,
+        1024,
+        128
+      ],
+      "s_per_audio_minute_44k": 0.067,
+      "dtype": "float32",
+      "mb_per_window": 0.524
+    }
+  },
+  "elapsed_s": 60.9
+}

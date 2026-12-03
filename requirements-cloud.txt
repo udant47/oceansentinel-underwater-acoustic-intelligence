@@ -1,0 +1,21 @@
+# OceanSentinel - Streamlit Community Cloud dependencies (precomputed-results dashboard only).
+# Pinned to the versions the frozen scikit-learn/joblib models were saved with (Phase 4B/5/7) and that
+# the Phase 9/10 dashboard was verified on. Do NOT add torch, tensorflow or transformers: Perch inference
+# (uploads, on-demand explanations) needs the full local installation described in the README.
+# deploy/requirements.txt must stay identical (Streamlit Cloud reads the file next to the entrypoint);
+# tests/test_cloud_deployment.py checks this.
+streamlit==1.52.2
+plotly==6.5.0
+pandas==2.3.3
+numpy==2.4.6
+scipy==1.17.1
+scikit-learn==1.9.1
+joblib==1.6.0
+threadpoolctl==3.8.0
+h5py==3.16.0
+soundfile==0.14.0
+matplotlib==3.11.2
+pillow==12.3.0
+pyarrow==26.0.1
+PyYAML==6.0.4
+psutil==7.2.2

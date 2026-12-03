@@ -1,0 +1,45 @@
+# Phase 3 checkpoints and embedding settings.
+# load_config(overrides=["configs/datasets.yaml", "configs/preprocess.yaml", "configs/models.yaml"])
+
+models:
+  checkpoint_dir: checkpoints
+  embeddings_dir: data/embeddings
+  reports_dir: outputs/reports/embeddings
+  store_dtype: float16          # validated against float32 in the FP16 experiment
+  windows:                       # which Phase 2 window manifest each backbone embeds
+    perch: train_5s
+    panns_cnn14: train_5s
+    ast: train_ast
+
+  perch:
+    framework: tensorflow
+    environment: .venv-tf
+    variant: perch_v2_cpu        # perch_v2 (GPU) needs TF>=2.20 on Linux + GPU: see Kaggle notebook
+    source: https://www.kaggle.com/api/v1/models/google/bird-vocalization-classifier/tensorFlow2/perch_v2_cpu/1/download
+    version: "google/bird-vocalization-classifier/tensorFlow2/perch_v2_cpu v1"
+    license: Apache-2.0
+    files: {archive: perch_v2_cpu_v1.tar.gz}
+    embedding_dim: 1536
+
+  panns_cnn14:
+    framework: pytorch
+    environment: .venv
+    source: https://zenodo.org/records/3987831/files/Cnn14_mAP%3D0.431.pth?download=1
+    zenodo_record: 3987831
+    zenodo_key: Cnn14_mAP=0.431.pth
+    version: "Cnn14_mAP=0.431.pth (Zenodo 3987831)"
+    license: "code MIT, weights CC-BY-4.0"
+    files: {weights: Cnn14_mAP=0.431.pth}
+    embedding_dim: 2048
+    layers: [embedding, pooled]   # fc1 output (official 'embedding') and the pooled conv features before fc1
+
+  ast:
+    framework: pytorch
+    environment: .venv
+    repo_id: MIT/ast-finetuned-audioset-10-10-0.4593
+    revision: main
+    version: "MIT/ast-finetuned-audioset-10-10-0.4593"
+    license: BSD-3-Clause
+    files: {weights: model.safetensors, config: config.json}
+    embedding_dim: 768
+    layers: [pooler, patch_mean]  # HF pooler ((CLS + distillation)/2) and mean of patch tokens

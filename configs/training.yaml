@@ -1,0 +1,58 @@
+# Phase 4A: label policy, task-specific eligibility, evaluation design and baseline budget.
+# load_config(overrides=["configs/datasets.yaml", "configs/preprocess.yaml", "configs/models.yaml",
+#                        "configs/training.yaml"])
+
+training:
+  policy_version: "lp1.0"
+  output_dir: data/processed/eligibility
+  reports_dir: outputs/reports/phase4a
+  model_dir: outputs/models/phase4a          # small fitted baselines (joblib), no large checkpoints
+  backbones:                                 # backbone -> (embedding dir, layer)
+    perch: {layer: embedding}
+    ast: {layer: pooler}
+    panns_cnn14: {layer: pooled}             # reference only (cheap logistic-regression run)
+  dev_splits: [train, val]                   # the test split is never loaded by Phase 4A code
+
+  # Eligibility statuses (per window and task):
+  #   positive, negative, partial_positive, weak, uncertain, unannotated, excluded, not_applicable,
+  #   unknown_eval, unlabeled_exploratory
+  tasks:
+    srkw_detection:
+      level: window
+      description: "SRKW call present vs no SRKW call, Pod.Cast recordings only (verified negatives)"
+      sources: [orcasound_podcast]
+      positive_label: toothed_whale
+      negatives_from_scopes: [srkw_call]     # README: unlabelled Pod.Cast time is negative for SRKW calls
+      partial_policy: exclude                # partial overlap (< 0.5 s) is ambiguous; excluded, not negative
+      exclude_uncertain_flag: true
+    call_species:
+      level: window
+      description: "Humpback call vs SRKW call among confirmed call windows (no negatives involved)"
+      sources: [orcasound_humpback, orcasound_podcast]
+      classes: [baleen_whale, toothed_whale]
+      partial_policy: exclude
+      exclude_uncertain_flag: true
+    vessel_recording:
+      level: recording
+      description: "Vessel-passage recording vs other supervised recordings (vessel absence NOT verified)"
+      positive_label: vessel
+      negative_sources: [orcasound_podcast, orcasound_humpback]   # weak negatives: vessel status unknown
+      aggregation: mean                      # mean-pooled window embeddings per recording
+    humpback_detection:
+      level: window
+      description: "Humpback call vs no humpback call"
+      supported: false
+      reason: "No verified humpback negatives exist: gaps between Raven selections are not stated to be exhaustive and Pod.Cast windows were only annotated for SRKW."
+
+  cv:
+    folds: 5
+    method: stratified_group_kfold           # sklearn StratifiedGroupKFold over Phase 1 recording groups
+    seed: 1337
+  bootstrap: {n: 2000, seed: 7, level: group}
+
+  models:
+    logreg: {C: [0.01, 0.1, 1.0], class_weight: [balanced, none]}
+    linear_svm: {C: [0.001, 0.01, 0.1], class_weight: [balanced]}
+    mlp: {hidden: [64, 256], dropout: 0.3, weight_decay: [1.0e-3], lr: 1.0e-3, max_epochs: 200,
+          patience: 15, batch_size: 128}
+  threshold: {criterion: f1, grid: 101}
